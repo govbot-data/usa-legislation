@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">
+<bill bill-stage="Introduced-in-House" dms-id="H3964901F2CE74E3B98C4BB98E6ADF7BB" public-private="public" key="H" bill-type="olc"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 10645 IH: Strengthening Medicaid Analytics to Reduce Theft Act</dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-10-01</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<form>
+<distribution-code display="yes">I</distribution-code><congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session><legis-num display="yes">H. R. 10645</legis-num><current-chamber>IN THE HOUSE OF REPRESENTATIVES</current-chamber><action display="yes"><action-date date="20261001">October 1, 2026</action-date><action-desc><sponsor name-id="B001306">Mr. Balderson</sponsor> (for himself, <cosponsor name-id="B001257">Mr. Bilirakis</cosponsor>, <cosponsor name-id="H001086">Mrs. Harshbarger</cosponsor>, <cosponsor name-id="J000302">Mr. Joyce of Pennsylvania</cosponsor>, and <cosponsor name-id="P000048">Mr. Pfluger</cosponsor>) introduced the following bill; which was referred to the <committee-name committee-id="HIF00">Committee on Energy and Commerce</committee-name></action-desc></action><legis-type>A BILL</legis-type><official-title display="yes">To amend title XIX of the Social Security Act to require the Secretary of Health and Human Services to make uniformly available to States certain standardized data analytic technologies to identify and prevent fraud, waste, and abuse under Medicaid.</official-title></form><legis-body id="HC4DBEA348ABA418B9DBE37D2EE3E3227" style="OLC"> 
+<section id="H3F42C8858C61457F8A9237D54B07CD3A" section-type="section-one"><enum>1.</enum><header>Short title</header><text display-inline="no-display-inline">This Act may be cited as the <quote><short-title>Strengthening Medicaid Analytics to Reduce Theft Act</short-title></quote> or the <quote><short-title>SMART Act</short-title></quote>.</text></section> <section id="H672CC98B1B064324A8B00DA93472472E"><enum>2.</enum><header>Requiring the availability of certain standardized data analytic technologies under Medicaid</header><text display-inline="no-display-inline">Section 1903 of the Social Security Act (<external-xref legal-doc="usc" parsable-cite="usc/42/1396b">42 U.S.C. 1396b</external-xref>) is amended by adding at the end the following new subsection:</text> 
+<quoted-block style="OLC" id="HC46A2B93E196461687F4F92C07F797C4" display-inline="no-display-inline"> 
+<subsection id="HD7F70551275B445186216644FA55E0CE">
+          <enum>(cc)</enum>
+          <header>Availability of standardized data analytic technologies To identify fraud</header>
+          <paragraph id="HEABC543E082543BBBAC36DB74F0D67BE">
+            <enum>(1)</enum>
+            <header>In general</header>
+ <text display-inline="yes-display-inline">Beginning not later than 180 days after the date of the enactment of this subsection, the Secretary shall make available to each State standardized data analytic technologies for purposes of identifying and preventing fraud, waste, and abuse under the State plan (or waiver of such plan) of such State under this title. In making such technologies available, the Secretary shall—</text>
+            <subparagraph id="H275279E394CA4CA89F8B74384D5D40B5">
+              <enum>(A)</enum>
+ <text display-inline="yes-display-inline">ensure that such technologies are interoperable with the mechanized claims processing and information retrieval systems described in subsection (a)(3)(A)(i), including Medicaid Management Information Systems and State eligibility and enrollment systems, and any other systems relevant to program integrity under this title, as determined by the Secretary;</text>
+            </subparagraph>
+            <subparagraph id="H769E2F847D34432FAF0A1CC660D3B3FD">
+              <enum>(B)</enum>
+ <text>ensure that each State has the ability, through the use of such technologies, to—</text>
+              <clause id="H677D0318D0EE422192798F85FDB8EDE6">
+                <enum>(i)</enum>
+ <text display-inline="yes-display-inline">review the risk indicators described in <internal-xref idref="HA8EA286AD1FF4940891EDA6172042259" legis-path="(cc)(1)(C)(i)">subparagraph (C)(i)</internal-xref> and receive alerts regarding fraud, waste, and abuse vulnerabilities;</text>
+              </clause>
+              <clause id="HCD7EFE1A0A4F46C9872D910980580B20">
+                <enum>(ii)</enum>
+ <text>access datasets and analytic outputs for purposes of identifying potentially improper billing, utilization, or enrollment patterns;</text>
+              </clause>
+              <clause id="H77C6DDAD523F4EBF916CD81DF1B2A140">
+                <enum>(iii)</enum>
+ <text>use any dashboard or other investigative tools made available by the Secretary for the purposes of program integrity under this title;</text>
+              </clause>
+              <clause id="HD6C89FBC911B4DB3BFC1CF795577FFB1">
+                <enum>(iv)</enum>
+ <text>receive any program integrity alerts that apply across more than 1 State or program;</text>
+              </clause>
+              <clause id="H8F9ADA2E0FAC427C9F00090737F1FD14">
+                <enum>(v)</enum>
+ <text>conduct State-specific analyses and generate State-level reports; and</text> </clause> <clause id="H5493D6FDC1274EBB98DEF873C8128177" commented="no"> <enum>(vi)</enum> <text>integrate analytic outputs from such technologies into existing State program integrity activities; and</text>
+              </clause>
+            </subparagraph>
+            <subparagraph id="H5B92883A3B0C4DD5BEACF77C39DED31F">
+              <enum>(C)</enum>
+ <text>use such technologies to—</text> <clause id="HA8EA286AD1FF4940891EDA6172042259"> <enum>(i)</enum> <text display-inline="yes-display-inline">establish risk indicators that reflect the extent to which providers, suppliers, and other entities participating in more than 1 State plan under this title (or waiver of such plan), or participating in multiple Federal health care programs, may present a risk for fraud, waste, or abuse, based on—</text>
+                <subclause id="HDCD82138BCAB4F1693F65DA41AA3C62E">
+                  <enum>(I)</enum>
+ <text>billing data;</text> </subclause> <subclause id="HE7AC5B6B95E14ABA815CD53B2E130F6C"> <enum>(II)</enum> <text>utilization data;</text>
+                </subclause>
+                <subclause id="H7C8EC46FB48148E08B169A9B645B8E2C">
+                  <enum>(III)</enum>
+ <text>enrollment data; and</text> </subclause> <subclause id="HB7EF62043A244AD190600BD7FB32D280"> <enum>(IV)</enum> <text>any other relevant data related to a Federal health care program (as determined by the Secretary); and</text>
+                </subclause>
+              </clause>
+              <clause id="HE9AF67BA552E4086A5E0AE0825C418A3">
+                <enum>(ii)</enum>
+ <text>provide States with actionable alerts based on such risk indicators.</text> </clause> </subparagraph> </paragraph> <paragraph id="H1DCE42A3343640609BDDF667C4D66647"> <enum>(2)</enum> <header>Technical assistance</header> <text>The Secretary shall provide technical assistance and training to States on how to use the technologies made available under <internal-xref idref="HEABC543E082543BBBAC36DB74F0D67BE" legis-path="(cc)(1)">paragraph (1)</internal-xref>.</text>
+          </paragraph>
+          <paragraph id="H59650CAB7EE5476B9B5B2FE7652996B2">
+            <enum>(3)</enum>
+            <header>Report</header>
+ <text>Not later than 1 year after the date of enactment of this subsection, and annually thereafter, the Secretary shall submit to Congress a report on the technologies described in <internal-xref idref="HEABC543E082543BBBAC36DB74F0D67BE" legis-path="(cc)(1)">paragraph (1)</internal-xref>. Each such report shall include the following information:</text>
+            <subparagraph id="H92B21C243D7A4F82BB3ADCF00A0347CD">
+              <enum>(A)</enum>
+ <text>The number of States with access to the technologies made available under <internal-xref idref="HEABC543E082543BBBAC36DB74F0D67BE" legis-path="(cc)(1)" >paragraph (1)</internal-xref>, and a description of any barriers to such access.</text>
+            </subparagraph>
+            <subparagraph id="H3005E17D83654F88B2642CD7F410231E">
+              <enum>(B)</enum>
+ <text>The rate of utilization of such technologies by each State, and a description of any barriers to such utilization.</text>
+            </subparagraph>
+            <subparagraph id="HC098D186F8B14487BEDE40C026FB8AC0">
+              <enum>(C)</enum>
+ <text>The number of instances of possible fraud, waste, and abuse identified through the use of such technologies, and an estimate of the amount of overpayments identified and collected in connection with such instances.</text>
+            </subparagraph>
+          </paragraph>
+        </subsection><after-quoted-block>.</after-quoted-block></quoted-block> </section> 
+</legis-body></bill>
+

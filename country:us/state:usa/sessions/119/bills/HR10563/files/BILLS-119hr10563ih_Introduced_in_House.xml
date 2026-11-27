@@ -1,0 +1,126 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">
+<bill bill-stage="Introduced-in-House" dms-id="H5B4BBD1B433345CC84EEA6C8F9F889C9" public-private="public" key="H" bill-type="olc"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 10563 IH: Facial Recognition and Biometric Technology Moratorium Act of 2026</dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-09-24</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<form>
+<distribution-code display="yes">I</distribution-code><congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session><legis-num display="yes">H. R. 10563</legis-num><current-chamber>IN THE HOUSE OF REPRESENTATIVES</current-chamber><action display="yes"><action-date date="20260924">September 24, 2026</action-date><action-desc><sponsor name-id="J000298">Ms. Jayapal</sponsor> (for herself, <cosponsor name-id="T000481">Ms. Tlaib</cosponsor>, <cosponsor name-id="P000617">Ms. Pressley</cosponsor>, <cosponsor name-id="C001131">Mr. Casar</cosponsor>, <cosponsor name-id="C001080">Ms. Chu</cosponsor>, <cosponsor name-id="M000312">Mr. McGovern</cosponsor>, <cosponsor name-id="N000147">Ms. Norton</cosponsor>, <cosponsor name-id="R000617">Mrs. Ramirez</cosponsor>, and <cosponsor name-id="S001145">Ms. Schakowsky</cosponsor>) introduced the following bill; which was referred to the <committee-name committee-id="HJU00">Committee on the Judiciary</committee-name>, and in addition to the Committee on <committee-name committee-id="HGO00">Oversight and Government Reform</committee-name>, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned</action-desc></action><legis-type>A BILL</legis-type><official-title display="yes">To prohibit biometric surveillance by the Federal Government without explicit statutory authorization and to withhold certain Federal public safety grants from State and local governments that engage in biometric surveillance.</official-title></form><legis-body id="H1FF8C8D6889B4A0E86D3036D262F70B5" style="OLC">
+<section id="H3B099194491A4C52A77DFA74580135EB" section-type="section-one"><enum>1.</enum><header>Short title</header><text display-inline="no-display-inline">This Act may be cited as the <quote><short-title>Facial Recognition and Biometric Technology Moratorium Act of 2026</short-title></quote>.</text></section> <section id="H5EFCC3C6DC664E3CAB065923922A2FBB"><enum>2.</enum><header>Definitions</header><text display-inline="no-display-inline">In this Act:</text>
+<paragraph id="HC9CC48BAB8EF4FFA83826AE3D16CEA38"><enum>(1)</enum><header>Biometric surveillance system</header><text>The term <quote>biometric surveillance system</quote> means any computer software that performs facial recognition or other biometric recognition in real time or on a recording or photograph.</text></paragraph> <paragraph id="H21D8389EFA084E86817191FA372F6DA0"><enum>(2)</enum><header>Byrne grant program</header><text>The term <quote>Byrne grant program</quote> means the grant program authorized under subpart 1 of part E of title I of the Omnibus Crime Control and Safe Streets Act of 1968 (<external-xref legal-doc="usc" parsable-cite="usc/34/10151">34 U.S.C. 10151 et seq.</external-xref>), whether characterized as the Edward Byrne Memorial State and Local Law Enforcement Assistance Programs, the Local Government Law Enforcement Block Grants Program, the Edward Byrne Memorial Justice Assistance Grant Program, or otherwise.</text></paragraph>
+<paragraph id="HBF16079C367540A197FC2E70DE90E301"><enum>(3)</enum><header>Facial recognition</header><text>The term <quote>facial recognition</quote> means an automated or semi-automated process that—</text> <subparagraph id="H30873AA1B0D24CEC958F91C289C96F26"><enum>(A)</enum><text>assists in identifying an individual, capturing information about an individual, matching an individual to a list, or otherwise generating or assisting in generating surveillance or identification information about an individual based on the physical characteristics of the individual’s face; or</text></subparagraph>
+<subparagraph id="H8EE6713F92174A97A4CFD81918B9715E"><enum>(B)</enum><text>logs characteristics of an individual’s face, head, or body to infer emotion, associations, activities, or the location of an individual.</text></subparagraph></paragraph> <paragraph id="HF034E11A4BB94E8391B37F5E49166302"><enum>(4)</enum><header>Federal official</header><text>The term <quote>Federal official</quote> means any officer, employee, agent, contractor, or subcontractor of the United States Government.</text></paragraph>
+<paragraph id="HC3F06A3CB2CC4922BB2923C6A05588FD"><enum>(5)</enum><header>In the united states</header><text>The term <quote>in the United States</quote> means all areas within the external boundary of the United States, its territories and possessions, including airports, ports of entry, and border zones.</text></paragraph> <paragraph id="H0F76C9B25D714221A819700227562C65"><enum>(6)</enum><header>Other biometric recognition</header><text>The term <quote>other biometric recognition</quote>—</text>
+<subparagraph id="H68FD969D279949E48F5FAFBFD3B1ACCC"><enum>(A)</enum><text>means an automated or semi-automated process that—</text> <clause id="HD088750414DA4D07A2A3FD570ADF087A"><enum>(i)</enum><text>assists in identifying an individual, capturing information about an individual, matching an individual to a list, or otherwise generating or assisting in generating surveillance or identification information about an individual based on the characteristics of the individual’s gait or other immutable characteristic ascertained from a distance;</text></clause>
+<clause id="HD07DDD38AEC8437E9A7E53364E55FED2"><enum>(ii)</enum><text>uses voice recognition technology; or</text></clause> <clause id="H2DC0DF6E54804436A653828791DB19C6"><enum>(iii)</enum><text>logs such characteristics to infer emotion, associations, activities, or the location of an individual; and</text></clause></subparagraph>
+<subparagraph id="HBE47136370A94E75A0FDF91E5F40A93F"><enum>(B)</enum><text>does not include identification based on fingerprints or palm prints not ascertained from a distance.</text></subparagraph></paragraph> <paragraph id="H48A6B4F1578D44E795677807B80E8C52"><enum>(7)</enum><header>Voice recognition technology</header><text>The term <quote>voice recognition technology</quote> means the automated or semi-automated process that assists in identifying or verifying an individual based on the characteristics of an individual’s voice.</text></paragraph></section>
+<section id="H10217E4006CA4F1C9DE5412A6E43768D">
+      <enum>3.</enum>
+      <header>Prohibition on Federal government use of biometric surveillance</header>
+      <subsection id="HA7A610AD05BF48119D6256384E7A7204">
+        <enum>(a)</enum>
+        <header>In general</header>
+ <text>Except as provided in subsection (b), it shall be unlawful for any Federal agency or Federal official, in an official capacity, to acquire, possess, access, or use in the United States—</text>
+        <paragraph id="HE2517385D43D41E49189FA5B38169249">
+          <enum>(1)</enum>
+ <text>any biometric surveillance system; or</text> </paragraph> <paragraph id="HB060E80B272847AAA243590E78C8F69A"> <enum>(2)</enum> <text>information derived from a biometric surveillance system operated by another entity.</text>
+        </paragraph>
+      </subsection>
+      <subsection id="H04AA6DF97A0A444FBE67D4EA2C79CF74">
+        <enum>(b)</enum>
+        <header>Exception</header>
+ <text>The prohibition set forth in subsection (a) does not apply to activities explicitly authorized by an Act of Congress that describes, with particularity—</text>
+        <paragraph id="H1F5C415DDE5646699B36B2CF470860D4">
+          <enum>(1)</enum>
+ <text>the entities permitted to use the biometric surveillance system, the specific type of biometric authorized, the purposes for such use, and any prohibited uses;</text>
+        </paragraph>
+        <paragraph id="H91483E2962ED405DA82D3C555DE909A8">
+          <enum>(2)</enum>
+ <text>standards for use and management of information derived from the biometric surveillance system, including data retention, sharing, access, and audit trails;</text>
+        </paragraph>
+        <paragraph id="HB41B64DF1EE04EDC9F7E3185C630008A">
+          <enum>(3)</enum>
+ <text>auditing requirements to ensure the accuracy of biometric surveillance system technologies, standards for minimum accuracy rates, and accuracy rates by gender, skin color, and age;</text>
+        </paragraph>
+        <paragraph id="HD8CED5696B2F491886000D8E8AE9B298">
+          <enum>(4)</enum>
+ <text>rigorous protections for due process, privacy, free speech and association, and racial, gender, and religious equity; and</text>
+        </paragraph>
+        <paragraph id="H862D1B838BB84B2E907A965AFAE90F97">
+          <enum>(5)</enum>
+ <text>mechanisms to ensure compliance with the provisions of the Act.</text> </paragraph> </subsection> <subsection id="HF6C97C804093457CA8A770139E589E1B"> <enum>(c)</enum> <header>Judicial investigations and proceedings</header> <paragraph id="HAB5D37D2245C463AB571ABDCE918F6E8"> <enum>(1)</enum> <header>Admissibility</header> <text>Except in a judicial investigation or proceeding alleging a violation of this section, information obtained in violation of this section is not admissible by the Federal Government in any criminal, civil, administrative, or other investigation or proceeding.</text>
+        </paragraph>
+        <paragraph id="H9A74672A4019463B876E9B229B8CE5C7">
+          <enum>(2)</enum>
+          <header>Cause of action</header>
+          <subparagraph id="HDBC0D76723F94DEAAE0B25D71D7D4874">
+            <enum>(A)</enum>
+            <header>In general</header>
+ <text>A violation of this section constitutes an injury to any individual aggrieved by a violation of this Act.</text>
+          </subparagraph>
+          <subparagraph id="H7FA8BF2D839B40F2841B903CF2EADACC">
+            <enum>(B)</enum>
+            <header>Right to sue</header>
+ <text>An individual described in subparagraph (A) may institute proceedings against the Federal Government whose official is alleged to have violated this section for the relief described in subparagraph (D) in any court of competent jurisdiction.</text>
+          </subparagraph>
+          <subparagraph id="H016D9F638A784CD6867BDB9BD84E0812">
+            <enum>(C)</enum>
+            <header>Enforcement by state attorneys general</header>
+ <text>The chief law enforcement officer of a State, or any other State officer authorized by law to bring actions on behalf of the residents of a State, may bring a civil action, as parens patriae, on behalf of the residents of that State in an appropriate district court of the United States to enforce this Act, whenever the chief law enforcement officer or other State officer has reason to believe that the interests of the residents of the State have been or are being threatened or adversely affected by a violation of this Act.</text>
+          </subparagraph>
+          <subparagraph id="H3C1E3050AFB94171B915DACE0FD1E60D">
+            <enum>(D)</enum>
+            <header>Relief</header>
+ <text>In a civil action brought under subparagraph (B) in which the plaintiff prevails, the court may award—</text>
+            <clause id="HBAA94F68F4B6449B9A7AFFE6B826BBF9">
+              <enum>(i)</enum>
+ <text>actual damages;</text> </clause> <clause id="HBED6218EE44F43B0A15626BDE5446451"> <enum>(ii)</enum> <text>punitive damages;</text>
+            </clause>
+            <clause id="H819295B12854405393BCF924B8F34E68">
+              <enum>(iii)</enum>
+ <text>reasonable attorneys’ fees and costs; and</text> </clause> <clause id="HC3B56CD75B15442CBBE592C63297DF14"> <enum>(iv)</enum> <text>any other relief, including injunctive relief, that the court determines to be appropriate.</text>
+            </clause>
+          </subparagraph>
+        </paragraph>
+      </subsection>
+      <subsection id="HB688FF742E5D4348A10C77B2B13058E9">
+        <enum>(d)</enum>
+        <header>Civil penalties</header>
+ <text>Any Federal official who is found to have violated this section may be subject to retraining, suspension, termination, or any other penalty, as determined in an appropriate tribunal, subject to applicable due process requirements.</text>
+      </subsection>
+      <subsection id="HAF0DFE580A0C42ECAEECD513BC7EB5E4">
+        <enum>(e)</enum>
+        <header>Federal funding</header>
+        <paragraph id="H418442F5AA664425AD64170F4D08E15F">
+          <enum>(1)</enum>
+          <header>In general</header>
+ <text>No Federal funds may be obligated or expended by a Federal law enforcement agency for the purchase or use of a biometric surveillance system.</text>
+        </paragraph>
+        <paragraph id="HE62FECFCCF354ECA84B2E33A4E6C9BBB">
+          <enum>(2)</enum>
+          <header>Unallocated funds</header>
+ <text>No Federal agency may use any unallocated funds appropriated to the agency for the purchase or use of a biometric surveillance system.</text>
+        </paragraph>
+      </subsection>
+      <subsection id="H8E9922D912114C37AE370C8F0C059BB7">
+        <enum>(f)</enum>
+        <header>Rules of construction</header>
+ <text>Nothing in this section may be construed—</text> <paragraph id="HB919A1C9DACF4B62B204B9D5A4A4147E"> <enum>(1)</enum> <text>to prohibit the National Institute of Standards and Technology (NIST) from testing or researching biometric surveillance systems or other biometric recognition technologies in commercial use; or</text>
+        </paragraph>
+        <paragraph id="HC948C8BD66A84F79A830E5BAE9C663F7">
+          <enum>(2)</enum>
+ <text>to preempt or supersede any Federal, State, or local law that imposes a more stringent limitation than the limitations described in this section.</text>
+        </paragraph>
+      </subsection>
+    </section>
+<section id="H6913970978B64369A4FC2E9E9951C104"><enum>4.</enum><header>Moratorium on state and local government use of biometric surveillance systems</header>
+<subsection id="H650231C966CA4008A978C65352F79334"><enum>(a)</enum><header>Federal financial assistance</header><text>Beginning on the first day of the first fiscal year beginning after the date of the enactment of this Act, a State or unit of local government is ineligible to receive Federal financial assistance under the Byrne grant program unless the State or unit of local government is complying with a law or policy that is substantially similar to the prohibition set forth in section 3(a).</text></subsection> <subsection id="H7AB3BEA722AB47F3A340407CBE8532B6"><enum>(b)</enum><header>Rule of construction</header><text>Nothing in this section may be construed to preempt or supersede any Federal, State, or local law that imposes a more stringent limitation than the prohibition set forth in section 3(a).</text></subsection></section> 
+</legis-body></bill>
+

@@ -1,0 +1,89 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">
+<bill bill-stage="Introduced-in-House" dms-id="H62BC95DF903246559D364629AA8078E8" public-private="public" key="H" bill-type="olc"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 10467 IH: Data Center Fairness Fee Act of 2026</dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-09-16</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<form>
+<distribution-code display="yes">I</distribution-code><congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session><legis-num display="yes">H. R. 10467</legis-num><current-chamber>IN THE HOUSE OF REPRESENTATIVES</current-chamber><action display="yes"><action-date date="20260916">September 16, 2026</action-date><action-desc><sponsor name-id="T000469">Mr. Tonko</sponsor> introduced the following bill; which was referred to the <committee-name committee-id="HIF00">Committee on Energy and Commerce</committee-name></action-desc></action><legis-type>A BILL</legis-type><official-title display="yes">To amend the Clean Air Act to require the Environmental Protection Agency to impose and collect a charge on the total annual electricity consumption by certain facilities from the owners or operators of such facilities.</official-title></form><legis-body id="H55C95A7CD9A74473874660F10E63BD71" style="OLC"> 
+<section id="H6715899CA89F4643BBCF151D8CE6203A" section-type="section-one"><enum>1.</enum><header>Short title</header><text display-inline="no-display-inline">This Act may be cited as the <quote><short-title>Data Center Fairness Fee Act of 2026</short-title></quote>.</text></section> <section id="H295C832E637A41E49A3DE2C3B62DF198"><enum>2.</enum><header>Charge on data center electricity use</header><text display-inline="no-display-inline">Part A of title I of the Clean Air Act (<external-xref legal-doc="usc" parsable-cite="usc/42/7401">42 U.S.C. 7401 et seq.</external-xref>) is amended by adding at the end the following:</text> 
+<quoted-block id="HC423F438AD4D4567A50E520C9C29CC9F" style="OLC"> 
+<section id="HB2B5EE89C39948BA9AA5317902463974" commented="no"><enum>139.</enum><header>Electricity charge on applicable facilities</header> 
+<subsection id="H1519B48F1B2D4D68AE28C2BC19E56D03" commented="no"><enum>(a)</enum><header>Applicable facility electricity charge</header> 
+<paragraph id="H65A0EB5704A04E8F8AAEE635197F08A9" commented="no"><enum>(1)</enum><header>In general</header><text>For each calendar year, beginning with calendar year 2027, the Administrator shall impose and collect a charge on the total electricity consumption for such calendar year by an applicable facility from the owner or operator of such applicable facility.</text> </paragraph> <paragraph id="HB3341722366D40DCA51FC47CA1149002" commented="no"><enum>(2)</enum><header>Charge amount</header><text>The amount of a charge imposed and collected under paragraph (1) for a calendar year for an applicable facility shall be equal to the product obtained by multiplying—</text> 
+<subparagraph id="H71144550FCC0425AA18E8DAD3E6135E6" commented="no"><enum>(A)</enum><text>the number of kilowatt-hours of electricity consumed by the applicable facility during the calendar year, including electricity consumed from electricity generation assets located behind the power meter of the applicable facility; and</text></subparagraph> <subparagraph id="H3D259B992CF84F75AB23C1FAE1944EAC" commented="no"><enum>(B)</enum><text display-inline="yes-display-inline">$0.01.</text></subparagraph></paragraph></subsection> 
+<subsection id="H6A83E402438C451C8BD6B500CC962265" commented="no">
+            <enum>(b)</enum>
+            <header>Additional charge for high-Pollution applicable facilities</header>
+            <paragraph id="HBFCC1500A002436CB61ECEA92A7BB0C2" commented="no">
+              <enum>(1)</enum>
+              <header>In general</header>
+ <text display-inline="yes-display-inline">For each calendar year, beginning with calendar year 2028, the Administrator shall, in addition to the charge imposed and collected under subsection (a), impose and collect a charge on each applicable facility that consumes electricity that has an average carbon intensity greater than 0.10, from the owner or operator of such applicable facility.</text>
+            </paragraph>
+            <paragraph id="HC7CFE99A9E0E447FBF86F5D6E65B6E3D" commented="no">
+              <enum>(2)</enum>
+              <header>Charge amount</header>
+ <text>The amount of a charge imposed and collected under paragraph (1) for a calendar year for an applicable facility shall be equal to the product obtained by multiplying—</text>
+              <subparagraph id="H2242515E6F674FECB58E9D4AA7211352" commented="no">
+                <enum>(A)</enum>
+ <text>the number of kilograms of greenhouse gas emissions, measured in carbon dioxide equivalent emissions, associated with the total electricity consumed by the applicable facility, measured in kilowatt-hours, during the calendar year; and</text>
+              </subparagraph>
+              <subparagraph id="HDF86E8C0C82E49A6A40850D28E319DC0" commented="no">
+                <enum>(B)</enum>
+ <text display-inline="yes-display-inline">$0.05.</text> </subparagraph> </paragraph> <paragraph id="HE31D0536E3B6449785A5B8288FDCC8A0" commented="no"> <enum>(3)</enum> <header>Calculation of greenhouse gas emissions</header> <subparagraph id="HD7250ADF0744483B85CA4A5073E6BD41" commented="no"> <enum>(A)</enum> <header>Requirements</header> <text>The Administrator shall determine the requirements and methods for monitoring, reporting, and calculating the greenhouse gas emissions associated with the electricity consumed by each applicable facility.</text>
+              </subparagraph>
+              <subparagraph id="H96C6F5ABEB0E401EBA51B2C63C48B3F9" commented="no">
+                <enum>(B)</enum>
+                <header>Inclusions</header>
+ <text display-inline="yes-display-inline">The Administrator shall ensure that requirements and methods determined under subparagraph (A) address and account for the total annual electricity consumption by the applicable facility and the greenhouse gas emissions associated with electricity consumed by the applicable facility, including addressing and accounting for the following:</text>
+                <clause id="H2C40D2E808264D5089821C09285976F8" commented="no">
+                  <enum>(i)</enum>
+ <text>Electricity produced at the applicable facility or provided directly to the applicable facility.</text>
+                </clause>
+                <clause id="H1B4EB7E0C41D4F46AEB42C080614C51D" commented="no">
+                  <enum>(ii)</enum>
+ <text>Electricity produced by the owner or operator of the applicable facility, or a third-party under a power purchase agreement or bilateral agreement with the owner or operator of the applicable facility, provided that such electricity is—</text>
+                  <subclause id="H0E9D0B8F383346598B2BB2DA55962C4D" commented="no">
+                    <enum>(I)</enum>
+ <text>time-matched to the electricity consumed by the applicable facility;</text>
+                  </subclause>
+                  <subclause id="HCDC002920BF8427DBE578A4A4360B1C4" commented="no">
+                    <enum>(II)</enum>
+ <text>located in the same region as the applicable facility, as determined by the Administrator; and</text>
+                  </subclause>
+                  <subclause id="HDB554873DD0742B89084D68628895559" commented="no">
+                    <enum>(III)</enum>
+ <text>produced by an electric generating unit that was placed into service not more than two years before the applicable facility was placed into service.</text>
+                  </subclause>
+                </clause>
+                <clause id="H0151B5C0F1734DD1901EE5CF35BB624C" commented="no">
+                  <enum>(iii)</enum>
+ <text display-inline="yes-display-inline">Electricity supplied to the applicable facility through the electric grid, accounting for the time-matched, average carbon intensity of all electricity transmitted through the electric grid in the region in which the applicable facility is located, as determined by the Administrator.</text>
+                </clause>
+              </subparagraph>
+            </paragraph>
+            <paragraph id="H0BC245445F6848DFBE52F94CCA155114" commented="no">
+              <enum>(4)</enum>
+              <header>Incomplete or unverified data</header>
+ <text>In instances where the Administrator is unable to verify reported data provided by the owner or operator of an applicable facility to ensure such data are accurate, complete, and consistent, the Administrator shall assume that the carbon intensity of an electric generating unit supplying the applicable facility electricity is equal to the highest carbon intensity of an electric generating unit operating in the United States in the relevant calendar year.</text>
+            </paragraph>
+          </subsection> 
+<subsection id="HA5F354E0754549F283343EA35299E025" commented="no"><enum>(c)</enum><header>Reporting</header><text>Not later than 1 year after the date of enactment of this section, the Administrator shall issue regulations establishing an applicable facility reporting program, which shall require monitoring, reporting, and recordkeeping by owners and operators of applicable facilities in a manner prescribed by the Administrator that ensures the completeness, consistency, transparency, accuracy, precision, and reliability of data related to electricity consumption (including electricity consumption from electricity generation units located behind the power meter of the applicable facility), water consumption, greenhouse gas emissions, and other metrics determined appropriate by the Administrator related to such applicable facilities.</text></subsection> <subsection id="H4570496D164E4FC6A45796495322036B" commented="no"><enum>(d)</enum><header>Use of funds</header> <paragraph id="HFBE256BB3421486193AD82842F8F6014" commented="no"><enum>(1)</enum><header>In general</header><text>Charges collected pursuant to this section shall be allocated by the Administrator to each State and Indian Tribe.</text></paragraph> 
+<paragraph id="HB050A76F0E89491E9559A1530A1260C7" commented="no"><enum>(2)</enum><header>Allocation to States and Indian Tribes</header><text display-inline="yes-display-inline">The Administrator, in consultation with the Secretary of Energy, shall allocate funds made available under this subsection in accordance with the distribution formula used to distribute amounts made available to carry out part D of title III of the Energy Policy and Conservation Act.</text> </paragraph> <paragraph id="H211CADCC486A47F3B2C0140A207F2349" commented="no"><enum>(3)</enum><header>Eligible uses of funds</header><text>Funding allocated to each State or Indian Tribe under this section shall be used for—</text> 
+<subparagraph id="HBD7ABF69C7524853BF147CA3186DC953" commented="no"><enum>(A)</enum><text>a program administered by such State or Indian Tribe pursuant to the Low-Income Home Energy Assistance Act of 1981 (<external-xref legal-doc="usc" parsable-cite="usc/42/8621">42 U.S.C. 8621 et seq.</external-xref>);</text></subparagraph> <subparagraph id="HF537099A71754B7A9D2F00BE184BA82A" commented="no"><enum>(B)</enum><text display-inline="yes-display-inline">a program administered by such State or Indian Tribe as described in section 50121(c) or section 50122(c) of <external-xref legal-doc="public-law" parsable-cite="pl/117/169">Public Law 117–169</external-xref> (commonly known as the <quote>Inflation Reduction Act</quote>);</text></subparagraph> 
+<subparagraph id="HFF6009E61A7A4A5198CC941AA8C1E568" commented="no"><enum>(C)</enum><text display-inline="yes-display-inline">a program administrated by such State or Indian Tribe pursuant to part A of title IV of the Energy Conservation and Production Act (<external-xref legal-doc="usc" parsable-cite="usc/42/6861">42 U.S.C. 6861 et seq.</external-xref>); or</text></subparagraph> <subparagraph id="H0257840EF1F34D628940B6D44B3918A7" commented="no"><enum>(D)</enum><text>a program administrated by such State or Indian Tribe, as approved by the Administrator, that reduces peak electricity demand, improves energy efficiency, including the efficiency of transmission and distribution grid infrastructure, or reduces residential utility bills.</text></subparagraph></paragraph></subsection> 
+<subsection id="H1A2ED32949524B88B3809E9A8A0255DB" commented="no"><enum>(e)</enum><header>Definitions</header><text>For purposes of this section:</text> <paragraph id="HD4535512236040DA9637DCC89DEE39C0" commented="no"><enum>(1)</enum><header>Applicable facility</header><text display-inline="yes-display-inline">The term <term>applicable facility</term> means any facility located in the United States, or 2 or more facilities owned or operated by the same entity or group of entities that are located in the United States within 10 miles of each other, that—</text> 
+<subparagraph id="H36FC65A8192A40C7ADFD5B5F0B00D70E" commented="no"><enum>(A)</enum><text>in the aggregate have more than 50 megawatts of installed information technology nameplate capacity; and</text> </subparagraph> <subparagraph id="HBF0D3547EAEE43C28D1733B9C1812D5B" commented="no"><enum>(B)</enum> <clause id="H73B49A2E0D0647E6B5F4EDD993CCC3A9" display-inline="yes-display-inline" commented="no"><enum>(i)</enum><text>primarily contain electronic equipment used to process, store, and transmit digital information, each of which may be—</text> 
+<subclause id="H7A49D750E0DF43D4B94EA9D6A41CA1E9" indent="up1" commented="no"><enum>(I)</enum><text>a free-standing structure; or</text></subclause> <subclause id="H7918ED564AE646EF9C16FDBB5D058D5C" indent="up1" commented="no"><enum>(II)</enum><text>a facility within a larger structure, that uses environmental control equipment to maintain the proper conditions for the operation of electronic equipment; or</text> </subclause></clause> 
+<clause id="HD21E52E05297423ABCF54042DCDD9B5F" commented="no" indent="up1"><enum>(ii)</enum><text>is or are used to mine or create cryptocurrencies or other blockchain based digital assets, each of which may be—</text> <subclause id="HE25B5B5A0006489C8F738AA4F0CE9C7D" commented="no"><enum>(I)</enum><text>a freestanding structure; or</text></subclause> 
+<subclause id="H7414CFAA0F974CBB90EBB5D517C7134F" commented="no"><enum>(II)</enum><text>a facility within a larger structure that uses environmental control equipment to maintain the proper conditions for the operation of electronic equipment.</text></subclause> </clause></subparagraph> </paragraph> <paragraph id="H32E811D7805E4C65AA5F2F347D498AB3" commented="no"><enum>(2)</enum><header>Carbon dioxide equivalent emissions</header><text>The term <term>carbon dioxide equivalent emissions</term> means, with respect to a greenhouse gas, the number of metric tons of carbon dioxide emissions with the same global warming potential over a 20-year period as 1 metric ton of emissions of the greenhouse gas, as determined by the Administrator taking into consideration relevant methods and information described in assessment reports prepared by the Intergovernmental Panel on Climate Change.</text></paragraph> 
+<paragraph id="HFFF29071A0CD48009FF04EB28AF1D271" commented="no"><enum>(3)</enum><header>Carbon intensity</header><text>The term <term>carbon intensity</term> means the carbon dioxide equivalent emissions released into the atmosphere from the generation of 1 megawatt-hour of electricity by an electric generating unit, as determined by the Administrator.</text></paragraph> <paragraph id="H5BA83634AD264C098E2215AECE8344F3" commented="no"><enum>(4)</enum><header>Greenhouse gas</header><text>The term <term>greenhouse gas</term> means the air pollutants carbon dioxide, hydrofluorocarbons, methane, nitrous oxide, perfluorocarbons, and sulfur hexafluoride.</text></paragraph></subsection></section><after-quoted-block>.</after-quoted-block></quoted-block></section> 
+</legis-body></bill>
+

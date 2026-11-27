@@ -1,0 +1,354 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">
+<bill bill-stage="Introduced-in-House" dms-id="H886FE2C48BCE419896E334EDA8B82C09" public-private="public" key="H" bill-type="olc"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 10364 IH: American Copyright Protection Act of 2026</dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-09-14</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<form>
+<distribution-code display="yes">I</distribution-code><congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session><legis-num display="yes">H. R. 10364</legis-num><current-chamber>IN THE HOUSE OF REPRESENTATIVES</current-chamber><action display="yes"><action-date date="20260914">September 14, 2026</action-date><action-desc><sponsor name-id="I000056">Mr. Issa</sponsor> introduced the following bill; which was referred to the <committee-name committee-id="HJU00">Committee on the Judiciary</committee-name></action-desc></action><legis-type>A BILL</legis-type><official-title display="yes">To amend title 17, United States Code, to establish procedures for blocking access to foreign online locations engaged in copyright piracy, and for other purposes.</official-title></form><legis-body id="HFF1EA478D6014CAE9BCB78D0A12DEC0B" style="OLC"> 
+<section id="HBDF10491A0BF4EEAB0A554FE68B4BCD0" section-type="section-one"><enum>1.</enum><header>Short title</header><text display-inline="no-display-inline">This Act may be cited as the <quote><short-title>American Copyright Protection Act of 2026</short-title></quote>.</text></section> <section id="H825A6F005DB04BC6997FCD53F9AA2CBC"><enum>2.</enum><header>Blocking foreign piracy sites</header> <subsection id="H33F423FFFC614C5E936FF57D15082260"><enum>(a)</enum><header>Amendment</header> <paragraph id="H17B4C585175C4B789A7996620732A381"><enum>(1)</enum><header>In general</header><text>Title 17, United States Code, is amended by adding at the end the following:</text> 
+<quoted-block style="USC" id="H4DD92885EDF84D548AAF7809C5C95C6D" display-inline="no-display-inline"> 
+<chapter id="H21629731FC514242AC3AB8943EF7B561"><enum>16</enum><header>Foreign Piracy Site Blocking</header> 
+<toc container-level="quoted-block-container" quoted-block="no-quoted-block" lowest-level="section" idref="H4DD92885EDF84D548AAF7809C5C95C6D" regeneration="yes-regeneration" lowest-bolded-level="division-lowest-bolded"> 
+<toc-entry idref="H21629731FC514242AC3AB8943EF7B561" level="chapter">Chapter 16—Foreign Piracy Site Blocking</toc-entry> 
+<toc-entry idref="HC2AC4E93FE51481A94B09D96CDFFBBCE" level="section">1601. Definitions.</toc-entry> 
+<toc-entry idref="HD90ED2621D504DFE90FFFFB1CF0C47B9" level="section">1602. Judicial determination of foreign piracy sites.</toc-entry> 
+<toc-entry idref="H0EDA34D4B2074FFABB0FB680223AEB59" level="section">1603. Motion to rescind by operator of an accused online service.</toc-entry> 
+<toc-entry idref="HB576F1A591B0427EAF2407847EFEE25C" level="section">1604. Petitions for judicial order blocking foreign piracy site.</toc-entry> 
+<toc-entry idref="H7D5597E84980406B862D25EED263DA77" level="section">1605. Enforcement of judicial order blocking foreign piracy site.</toc-entry> 
+<toc-entry idref="HC5FFC65485C14E47AC2D867EB74E5802" level="section">1606. Motions with respect to judicial order blocking foreign piracy site.</toc-entry> 
+<toc-entry idref="HFB0E7177A94C4D1EA030167949E483D6" level="section">1607. Venue.</toc-entry> 
+<toc-entry idref="HD0915A5517B04A1D878D475CA739D5EF" level="section">1608. Miscellaneous provisions.</toc-entry> 
+<toc-entry idref="H8F200223AC2E4A098A763AA0C0A9DC95" level="section">1609. Cost reimbursement.</toc-entry> 
+<toc-entry idref="H91B225B0580F4A46995864C8987D59DD" level="section">1610. Protections from liability.</toc-entry> 
+<toc-entry idref="H688F76A48A8D494ABAA6E34A39007C94" level="section">1611. Relation to other statutes and rules of construction.</toc-entry> </toc> 
+<section id="HC2AC4E93FE51481A94B09D96CDFFBBCE"><enum>1601.</enum><header>Definitions</header><text display-inline="no-display-inline">In this chapter:</text> <paragraph id="HC16F514133EE4896A25550D33C4F137E"><enum>(1)</enum><header>Accused online service</header><text>The term <term>accused online service</term> means a foreign online location that is identified and alleged to be a foreign piracy site in an action under section 1602(a).</text></paragraph> 
+<paragraph id="H419B7FBC675843278BC44A46992A9457"><enum>(2)</enum><header>Copyright owner</header><text>The term <term>copyright owner</term> means an owner or exclusive licensee of an exclusive right described in section 106.</text></paragraph> <paragraph id="H054F98C4A1514C9CA5881AC7F8AF5E94"><enum>(3)</enum><header>Foreign piracy site</header><text>The term <term>foreign piracy site</term> means a foreign online location that a district court of the United States has determined to be a foreign piracy site in a declaration under section 1602(b).</text></paragraph> 
+<paragraph id="HA325085054604951A70011F7E0E4F86C"><enum>(4)</enum><header>Named service provider</header><text>The term <term>named service provider</term> means a service provider that is identified in an order issued under section 1604(d).</text></paragraph> <paragraph id="H74682B0E474B4D09BA07F1A5D7604499"><enum>(5)</enum><header>Foreign online location</header><text>The term <term>foreign online location</term> means a website or uniquely identifiable online location that is—</text> 
+<subparagraph id="H2A226677571C4C04B48772EB4D1CF626"><enum>(A)</enum><text>accessible to the public;</text></subparagraph> <subparagraph id="H36A92E818EC542088B905A2992252483"><enum>(B)</enum><text>operated by an individual or entity located outside the United States (or the location of which cannot be determined to be within the United States following a reasonable investigation); and</text></subparagraph> 
+<subparagraph id="H69B19427F6E0412798910DD07FF19C53"><enum>(C)</enum><text>identifiable by 1 or more Internet Protocol addresses, fully qualified domains, or other similar online identifiers.</text></subparagraph></paragraph> <paragraph id="H7EF25AF2E01A4DF0A11DE6629D5BE570"><enum>(6)</enum><header>Service provider</header> <subparagraph id="H83165B5CCBE64FDD8CFAC8B7D3370EC5"><enum>(A)</enum><header>In general</header><text>The term <term>service provider</term> means an entity offering the transmission, routing, or providing of connections for digital online communications, between or among points specified by a user, of material of the user’s choosing, without modification to the content of the material as sent or received.</text></subparagraph> 
+<subparagraph id="H54F331479FE740DE943DE282EF13D65E"><enum>(B)</enum><header>Inclusions</header><text>The term <term>service provider</term> includes providers of broadband internet access services, providers of domain name resolution services, and virtual private networks, but excludes root nameserver operators and top level domain registries.</text></subparagraph> <subparagraph id="H9F3A1C5A14D448108B32F12D18990AB5"><enum>(C)</enum><header>Exclusions</header><text>The term <term>service provider</term> excludes—</text> 
+<clause id="H3EC8F8A8051D4F05B135D17F776A701A"><enum>(i)</enum><text>any entity that provides services to fewer than 100,000 monthly users or subscribers in the United States; and</text></clause> <clause id="H484FF1EFC0BD47CB868037E8BD962F2B"><enum>(ii)</enum><text>any premises operator that acquires internet services from another entity to enable patrons or employees to access the internet while on the premises of the premises operator’s establishment, such as an airport, carrier, library, university, restaurant, retail store, or other such business or organization.</text></clause></subparagraph></paragraph> 
+<paragraph id="H1A59CEB1B5A7486BB9A97BE2DCE8881B"><enum>(7)</enum><header>Time-sensitive event</header><text>The term <term>time-sensitive event</term> means a work that is first publicly distributed, performed, or displayed contemporaneously with, or not more than 24 hours after, the first authorized public performance to a general audience or distribution to the public of the work in the United States.</text></paragraph></section> <section id="HD90ED2621D504DFE90FFFFB1CF0C47B9"><enum>1602.</enum><header>Judicial determination of foreign piracy sites</header> <subsection id="H125DF33E4DB3483BB3574B270BFFF1D7"><enum>(a)</enum><header>Right of action</header><text>A copyright owner may bring an action in a district court of the United States, subject to section 1607, for a declaration that an accused online service is a foreign piracy site.</text></subsection> 
+<subsection id="H02C61B6D83C44CE4B03862B88ECFD5CA"><enum>(b)</enum><header>Requirements for declaration</header><text>In an action under subsection (a), the court shall issue a declaration, with accompanying findings, that the accused online location is a foreign piracy site if the copyright owner shows by a preponderance of the evidence that—</text> <paragraph id="HCF4FD93BD93748BDBD0FD578D4263E82"><enum>(1)</enum><text>the operator of the accused online location is violating or will violate an exclusive right or protection afforded the copyright owner under this title due to material accessible at the accused online location;</text></paragraph> 
+<paragraph id="H6B61AE8EB37440A3BF07502A1F12A68D"><enum>(2)</enum><text>the copyright owner provided, or made good faith efforts to provide, notice of the infringement to—</text> <subparagraph id="HD13C0676644B4E979AD62FBF21538C57"><enum>(A)</enum><text>the operator of the accused online service; and</text></subparagraph> 
+<subparagraph id="HE69BCCD45B4A4396B0D4FEF4AB4E46F9"><enum>(B)</enum><text>the domain name registrar of the accused online service;</text></subparagraph></paragraph> <paragraph id="H8740229105F54DB49A81324165C68F63"><enum>(3)</enum><text>the copyright owner has been injured or will be injured by the violation;</text></paragraph> 
+<paragraph id="HD6525079B28340B19C7693ED6991D074"><enum>(4)</enum><text>the operator of the accused online service is outside of the United States, or could not be located within the United States following a reasonable investigation; and</text></paragraph> <paragraph id="H791F2254716F49C19162980CAF06DF01"><enum>(5)</enum><text>the accused online service—</text> 
+<subparagraph id="H4E10F4C59B62489DA1409DC5B9578B9C"><enum>(A)</enum><text>is primarily designed or provided for the purpose of providing access to material that violates an exclusive right or protection afforded under this title;</text></subparagraph> <subparagraph id="H077F906CE9A0482D8060D9754CF7F558"><enum>(B)</enum><text>has only limited commercially significant purpose or use other than providing access to material that violates an exclusive right or protection afforded under this title; or</text></subparagraph> 
+<subparagraph id="H6477756AD43C475DA253A0859F9DBB57"><enum>(C)</enum><text>is marketed by or at the direction of the operator of the accused online service to promote the use of the foreign online service in committing a violation of an exclusive right or protection afforded under this title.</text></subparagraph></paragraph></subsection> <subsection id="H27793D0151594D3BBBEBEF469D6FC993"><enum>(c)</enum><header>Special master</header><text>In an action under subsection (a), the court may appoint a special master under Rule 53 of the Federal Rules of Civil Procedure to assist the court in ensuring that the copyright owner has met its burden under subsection (b).</text></subsection></section> 
+<section id="H0EDA34D4B2074FFABB0FB680223AEB59"><enum>1603.</enum><header>Motion to rescind by operator of an accused online service</header> 
+<subsection id="H20C4544D72FF4673A5E99F928606D1FF">
+                  <enum>(a)</enum>
+                  <header>Motion To rescind declaration or blocking order</header>
+ <text>At any time while an action under section 1602(a) is pending, or an order under section 1604(d) is in force, the operator of the accused online service may move the court to rescind a declaration issued under section 1602(b) or an order issued under section 1604(d).</text>
+                </subsection> 
+<subsection id="H81E0B871E87C4A74A41085613B8D3D8B"><enum>(b)</enum><header>Requirements for rescission</header><text>The court shall grant the motion to rescind the declaration or order if the operator of the accused online service—</text> <paragraph id="HA53C2C7EE9AC494D856A038BA0D3778C"><enum>(1)</enum><text>concurrently with its motion—</text> 
+<subparagraph id="H371A3DF7BFDD4006B9C0EA811C46C46E"><enum>(A)</enum><text>submits to the jurisdiction of the court for all claims arising from or related to the alleged violative activity at the foreign online location;</text></subparagraph> <subparagraph id="H14F33BA62C10489AB23ED1A66E5C19DF"><enum>(B)</enum><text>waives all objections with respect to jurisdiction, venue, service of process, and forum non conveniens, except for purposes of a motion to transfer under sections 1404(a), 1406(a), or 1631 of title 28;</text></subparagraph> 
+<subparagraph id="H2469F971C8844F038716382497F1A0D7"><enum>(C)</enum><text>posts a bond in an amount determined by the court to be sufficient to ensure compliance with any judgment of the court related to the alleged violative activity at the foreign online location; and</text></subparagraph> <subparagraph id="H944BC6CC9371492982D5EEBC1353CFED"><enum>(D)</enum><text>is in compliance with any other order of the court to cease the violative activity; or</text></subparagraph></paragraph> 
+<paragraph id="HC6ED12ED4D5248FABAA25B51956B867A"><enum>(2)</enum><text>demonstrates that a preponderance of the evidence does not support the findings of the court under section 1602(b).</text></paragraph></subsection> <subsection id="HB614D7818E76450AB889BE2F2A0F7005"> <enum>(c)</enum> <header>Leave To assert copyright infringement</header> <text>If a court grants the motion under subsection (b), the court shall grant leave for the copyright owner to amend its pleadings to add at least 1 claim of a violation under this title.</text>
+                </subsection> 
+<subsection id="H688A7257DB0C44648201F2B2BE6428DD"><enum>(d)</enum><header>Stay of declaration or blocking order</header><text>The court, at its discretion and upon motion filed by the operator of the accused online service, may stay a declaration under section 1602(b) or an order issued under section 1604(d) while a motion under subsection (a) of this section is pending before the court.</text></subsection></section> <section id="HB576F1A591B0427EAF2407847EFEE25C"><enum>1604.</enum><header>Petitions for judicial order blocking foreign piracy site</header> <subsection id="H65DEB2ECE5894B94869B64EB40E001C2"><enum>(a)</enum><header>Petition for blocking order</header><text>In an action where a court has issued a declaration under section 1602(b), and the court has not rescinded the declaration under section 1603(b), the copyright owner may petition the court for an order enjoining each service provider named in the order consistent with subsection (d) of this section.</text></subsection> 
+<subsection id="H0F2B4EB3D6D443A4ABCFEFBF3FEEED17"><enum>(b)</enum><header>Requirements for petition</header><text>In a petition under subsection (a), the copyright owner shall—</text> <paragraph id="H61F2DF89794544E9BC7555A683B8BCE7"><enum>(1)</enum><text>name all service providers that the copyright owner reasonably believes must be included to, in the aggregate, effectively reduce access to the foreign piracy site from the United States by a commercially significant amount; and</text></paragraph> 
+<paragraph id="H1D3B8F1B657C4FCE97BBD6EA0159E79F"><enum>(2)</enum><text>certify that the copyright owner—</text> <subparagraph id="HD790E24DA9484679A62FF94A27F3AD59"><enum>(A)</enum><text>provided a copy of the petition and the declaration of the court of the foreign piracy site to each named service provider;</text></subparagraph> 
+<subparagraph id="H52226028CEF94CF6A1F7A7D312A867E0"><enum>(B)</enum><text>informed each named service provider about its ability to contest its inclusion in any order under this section; and</text></subparagraph> <subparagraph id="H7F1F6E617D5243189B2F35C173147C8C"><enum>(C)</enum><text>filed a notice of the action at the United States Copyright Office, to be published in the Federal Register.</text></subparagraph></paragraph></subsection> 
+<subsection id="H3865EA26C68143C9A34D7B819B500DC1"><enum>(c)</enum><header>Deadline for service provider response</header><text>Subject to section 1608(a), the court shall set a date, not less than 14 days after the filing of the petition, before which a named service provider may enter an appearance and respond to the petition, and no order on the petition may be issued before that date.</text></subsection> <subsection id="H09099C0F8A454F579A26B0F0D9925DC0"><enum>(d)</enum><header>Issuance of blocking order</header><text>Upon a determination by the court that the copyright owner has satisfied the requirements of subsection (b), the court shall issue an order that—</text> 
+<paragraph id="HDFB565F0EC724504BE9A8EEDB34B7598"><enum>(1)</enum><text>identifies the foreign piracy site that is the subject of the order;</text></paragraph> <paragraph id="H5A757803867F4F2386AAD64DF947F21C"><enum>(2)</enum><text>names each service provider that is subject to the order, subject to subsection (f);</text></paragraph> 
+<paragraph id="H2FF9CB78AD2A4924AC2147D225765FD3"><enum>(3)</enum><text>requires each named service provider to take all commercially reasonable steps to prevent users or subscribers from using its systems or networks to access the foreign piracy site from the United States;</text></paragraph> <paragraph id="H24E6D911F50B4CEAB9650DA17FB3FC3C"><enum>(4)</enum><text>sets a date by which each named service provider is required to implement the order that is not less than 14 days and no more than 30 days after the service provider receives notice of the order, subject to section 1608(a);</text></paragraph> 
+<paragraph id="HFB6EEC30F04B4BBAA5895D756E73EB18"><enum>(5)</enum><text>sets a date on which the order will expire that is not later than necessary to address the infringement, and not later than 12 months after issuance of the order; and</text></paragraph> <paragraph id="H2351EF75464A452B950CDFD02C2BA4D7"><enum>(6)</enum><text>requires the copyright owner to post a bond in an amount determined by the court to be sufficient to pay the costs and damages sustained by any service provider found to have been wrongfully enjoined.</text></paragraph></subsection> 
+<subsection id="HB60924467CFA4E928E8C5006E15BB208"><enum>(e)</enum><header>Duties of copyright owner</header><text>When an order under subsection (d) is issued, the copyright owner shall—</text> <paragraph id="HC438B09FD97945B190D81A976AF5B3CC"><enum>(1)</enum><text>provide, or make a good faith effort to provide, a copy of the order to each named service provider and the operator of the foreign piracy site, to the extent the court does not do so;</text></paragraph> 
+<paragraph id="H1D7642ADE49D475FB3A34F96A1FFF7AA"><enum>(2)</enum><text>file with the Register of Copyrights a copy of the order, and notify the Register if the order is modified, expired, rescinded, or terminated within 10 days of the modification, expiration, rescission, or termination; and</text></paragraph> <paragraph id="HC63522409FFF47AA84FF97F3C1BC676D"><enum>(3)</enum><text>make reasonable efforts to—</text> 
+<subparagraph id="HEA895BFA03D84734A69C2C91076052C9"><enum>(A)</enum><text>periodically monitor the foreign piracy site;</text></subparagraph> <subparagraph id="H26CBD396FA654B46BED914F900E51A7E"><enum>(B)</enum><text>verify the continuing accuracy of the information submitted by the copyright owner on which the foreign piracy site declaration was based, including, where applicable, domain names, internet protocol addresses, and uniform resource locators; and</text></subparagraph> 
+<subparagraph id="HAB215AE6A8A146B3987E6E8E86E618A0"><enum>(C)</enum><text>notify the court and all named service providers of any material change to the information as soon as reasonably practicable after becoming aware of the change.</text></subparagraph></paragraph></subsection> <subsection id="HF662418F378241B4B99FD4AD4FA976EF"><enum>(f)</enum><header>Limitations and entitlements</header> <paragraph id="HB61F595A8B7449A58BFD2D406791B6BD"><enum>(1)</enum><header>Limitations on naming service providers</header><text>The court may not name a service provider in an order under subsection (d) unless—</text> 
+<subparagraph id="HBC71A1A988CC49868D93317E928ADDFC"><enum>(A)</enum><text>the service provider was named in the petition under subsection (a); and</text> </subparagraph> <subparagraph id="H9A9A3384A23B41439A0E5B0C135BAD70" display-inline="no-display-inline"><enum>(B)</enum> <clause id="H67851F840ABF42B69C9B0E4341C58717" display-inline="yes-display-inline"><enum>(i)</enum><text>the service provider consents to its inclusion in the order; or</text></clause> 
+<clause id="H0B126A1AAC324F92A81795C4F771BC58" display-inline="no-display-inline">
+                        <enum>(ii)</enum>
+ <text>the court determines that the following factors, when the totality of the circumstances is considered, weigh in favor of including the service provider:</text>
+                        <subclause id="H341478FBB66142F5B5887D69F3A704D9">
+                          <enum>(I)</enum>
+ <text>The burden on the service provider or the operation of its systems or networks to implement the order.</text>
+                        </subclause>
+                        <subclause id="HC849D5C90EDE46BE9B04EB32D745570F">
+                          <enum>(II)</enum>
+ <text>The technical feasibility and efficacy of the service provider implementing the order.</text>
+                        </subclause>
+                        <subclause id="HBAF1E414A0B1460FBB730BCA2747FDBD">
+                          <enum>(III)</enum>
+ <text>The harm likely to be suffered by the copyright owner if the service provider is not included in the order.</text>
+                        </subclause>
+                        <subclause id="H69926C4590054BBC86CC1D82AF4A2C82">
+                          <enum>(IV)</enum>
+ <text>The potential for incidental harm or interference with online services, or users of online services, other than the foreign piracy site.</text>
+                        </subclause>
+                        <subclause id="HF236717410C447FF9B8C27A94AF0415F">
+                          <enum>(V)</enum>
+ <text>Whether including the service provider in the order is likely to impede access by users and subscribers in the United States to infringing material on the foreign piracy site as compared to not including the service provider in the order.</text>
+                        </subclause>
+                        <subclause id="H938A4155AA9D42BEA6B7EA115F4ABFF8">
+                          <enum>(VI)</enum>
+ <text>Any benefit or harm to the public in the United States from including the service provider.</text>
+                        </subclause>
+                      </clause></subparagraph> </paragraph> 
+<paragraph id="HE699AE3B9187422EAC580B15B8450CF9"><enum>(2)</enum><header>Other limitations</header><text>Except as expressly set forth in this chapter, an order under section 1604(d) may not—</text> <subparagraph id="HCC33EF22AB954C1C8EE83E8651333449"><enum>(A)</enum><text>prescribe, recommend, or require specific methods, techniques, equipment, or other specific technical measures or actions to implement the order, or be construed to do so; or</text></subparagraph> 
+<subparagraph id="HC5759147BB4142CFA1183D7BC3E2D3B7"><enum>(B)</enum><text>restrict, regulate, or bar the use of specific methods, techniques, equipment, or other specific technical measures or actions chosen by a service provider to implement the order, or be construed to do so.</text></subparagraph></paragraph> <paragraph id="H0825AF697AF445A2A9E4A68A49540649"><enum>(3)</enum><header>Entitlements</header><text>A service provider named in an order issued under section 1604(d)—</text> 
+<subparagraph id="HA9C5BE0331514EE29E634A12A7952B75"><enum>(A)</enum><text>shall be entitled to rely on the accuracy of the information presented in the order, the declaration under 1602(b), and any other information provided by the copyright owner to the court in an action under section 1602(a), and shall not have any duty or obligation to investigate or verify said information; and</text></subparagraph> <subparagraph id="HB7C771DCE8EB4CF982CCFCF4F4AC0B7C"><enum>(B)</enum><text>shall be entitled to provide information to its users, subscribers, employees, investors, or the public about the order, but shall not be required or obligated to do so, and may not be held liable for failing to do so.</text></subparagraph></paragraph></subsection></section> 
+<section id="H7D5597E84980406B862D25EED263DA77"><enum>1605.</enum><header>Enforcement of judicial order blocking foreign piracy site</header> 
+<subsection id="H2A7F1BDCD69C4CBA9E685428D9B31C39"><enum>(a)</enum><header>Contempt motion</header><text>A copyright owner may file a motion with the court that issued an order under section 1604(d) with respect to the copyright owner, seeking an order pursuant to the inherent civil contempt powers of the court to compel compliance with the order by a service provider named in the order, subject to the provisions of this chapter.</text></subsection> <subsection id="H01E6929FE008440E9CBC86FC1D17FA09"><enum>(b)</enum><header>Exemptions</header><text>A named service provider shall not be deemed to be in violation of an order under section 1604(d), or otherwise subject to enforcement of the order, if—</text> 
+<paragraph id="H9BE599EDAAFA4A559868FC8C7829EE7F"><enum>(1)</enum><text>the conduct of the named service provider constituted good faith efforts to implement the order; or</text></paragraph> <paragraph id="H50AED48179CA41159A8E5F1BC5630149"><enum>(2)</enum><text>the named service provider temporarily delayed or suspended implementation of the order when reasonably necessary at that time, and for no longer than necessary, and where the delay or suspension was reasonable in scope and timing considering any notification by the copyright owner of a time-sensitive event, to—</text> 
+<subparagraph id="HE07F11F9D5654DB4960D511B73F4F009"><enum>(A)</enum><text>correct or investigate restricting access to an online service other than the foreign piracy site;</text></subparagraph> <subparagraph id="H2C431A00E7024D6BAC61D588DCBB54E1"><enum>(B)</enum><text>maintain, repair, update, or upgrade the integrity or quality of its network, systems, or operations;</text></subparagraph> 
+<subparagraph id="H5F577F4E6B4E4B2D8CF8F1ACBF3D44AB"><enum>(C)</enum><text>prevent or respond to an actual or potential security threat to its network, systems, or operations; or</text></subparagraph> <subparagraph id="H92F3C95C58024DBDA6804425BE43AF19"><enum>(D)</enum><text>comply with law enforcement requests or other court orders.</text></subparagraph></paragraph></subsection></section> 
+<section id="HC5FFC65485C14E47AC2D867EB74E5802"><enum>1606.</enum><header>Motions with respect to judicial order blocking foreign piracy site</header> 
+<subsection id="HF0A94340DE94423595925865413C70E8">
+                  <enum>(a)</enum>
+                  <header>Motion by copyright owner To terminate order</header>
+                  <paragraph id="H0DE6495787984502BB5C414B135727E1">
+                    <enum>(1)</enum>
+                    <header>In general</header>
+ <text>A copyright owner may file a motion with the court that issued an order under section 1604(d) with respect to the copyright owner, requesting termination of the order.</text>
+                  </paragraph>
+                  <paragraph id="H5C0F0CBA9CA44F0DAA2B2CA4213A1724">
+                    <enum>(2)</enum>
+                    <header>Grant</header>
+ <text>The court shall grant the motion.</text> </paragraph> <paragraph id="H93F13B7928D047269AC9089E79B0F288"> <enum>(3)</enum> <header>Notice</header> <text>The copyright owner shall provide, or make a good faith effort to provide, notice of the termination to each named service provider, the operator of the foreign piracy site, and the Register of Copyrights, to the extent the court does not do so.</text>
+                  </paragraph>
+                </subsection> 
+<subsection id="H7A90DD1641B946FCB2B99E3711C1A619">
+                  <enum>(b)</enum>
+                  <header>Motion by copyright owner To extend order</header>
+ <text>A copyright owner may file a motion with the court that issued an order under section 1604(d) with respect to the copyright owner, requesting that the term of the order be extended by up to, but not more than, an additional 12 months, subject to subsequent renewal pursuant to the process described in this subsection.</text>
+                  <paragraph id="HC5FB3CF9FC264FFE9B79802CE826950D">
+                    <enum>(1)</enum>
+                    <header>Requirements</header>
+ <text>The court may grant the motion if—</text> <subparagraph id="H075CB0536F8C46A6BEF63FDA723D6537"> <enum>(A)</enum> <text>the order has not expired and will not expire for at least 60 days from the date the motion is filed;</text>
+                    </subparagraph>
+                    <subparagraph id="H2A65AD15C0014B59B8CEBB59B95D2AA9">
+                      <enum>(B)</enum>
+ <text>in the motion, the copyright owner certified that it provided, or made a good faith effort to provide, a copy of the motion to each named service provider and the operator of the foreign piracy site;</text>
+                    </subparagraph>
+                    <subparagraph id="HD5BD7482BB0148DEBAAD71662046130D">
+                      <enum>(C)</enum>
+ <text>at least 30 days has elapsed since the motion was filed to provide an opportunity for the named service providers and the operator of the foreign piracy site to respond;</text>
+                    </subparagraph>
+                    <subparagraph id="HFF98A0198D6B4123BC8D6BE88D12346D">
+                      <enum>(D)</enum>
+ <text>the copyright owner shows that, if the order is not extended—</text> <clause id="HFF5AB6D5BBB548AEACE361BDA98B7445"> <enum>(i)</enum> <text>the operator of the foreign piracy site is likely to violate an exclusive right or protection afforded the copyright owner under this title due to material accessible on the foreign piracy site;</text>
+                      </clause>
+                      <clause id="H6338D875116B417194827DE30C20A7CE">
+                        <enum>(ii)</enum>
+ <text>the violation would injure the copyright owner; and</text> </clause> <clause id="HD71755E98E8C4A489E978A9CA227C50D"> <enum>(iii)</enum> <text>the requested extension is reasonable and proportionate to the likelihood of injury; and</text>
+                      </clause>
+                    </subparagraph>
+                    <subparagraph id="HAC92AE6794B84FED8D48B2DB571FC6F4">
+                      <enum>(E)</enum>
+ <text>the copyright owner certifies that it will continue to adhere to its obligations under the order and under section 1604(e).</text>
+                    </subparagraph>
+                  </paragraph>
+                  <paragraph id="H29603AF81A9641DF930CE639C82B7C81">
+                    <enum>(2)</enum>
+                    <header>Additional matters when motions granted</header>
+ <text>If the court grants the motion to extend—</text> <subparagraph id="H4B7C2C53F0814E67A8DABEDE0FD86D17"> <enum>(A)</enum> <text>except as ordered by the court, all other terms of the original order shall remain in force; and</text>
+                    </subparagraph>
+                    <subparagraph id="H26382C1D82644C93ADCEA8B68AC75E95">
+                      <enum>(B)</enum>
+ <text>the copyright owner shall provide, or make a good faith effort to provide, notice of the new term of the order of the court to each named service provider, the operator of the foreign piracy site, and the Register of Copyrights, to the extent the court does not do so.</text>
+                    </subparagraph>
+                  </paragraph>
+                </subsection> 
+<subsection id="H199FC0C8AF9D4C2586382CAEC9751A6D">
+                  <enum>(c)</enum>
+                  <header>Motion by copyright owner To add or remove service providers</header>
+                  <paragraph id="HA91531B4E6D84482B87848779E25F28E" display-inline="no-display-inline">
+                    <enum>(1)</enum>
+                    <header>In general</header>
+ <text>A copyright owner may file a motion with the court that issued an order under section 1604(d) with respect to the copyright owner, requesting that the order be modified to name 1 or more additional service providers to be subject to the order, or to remove 1 or more named service providers from the order.</text>
+                  </paragraph>
+                  <paragraph id="HBCF8C752F7CC4C67A3C60C80AC5723C5">
+                    <enum>(2)</enum>
+                    <header>Requirements for adding additional provider</header>
+ <text>Subject to section 1604(f)(1), the court shall grant the motion to add an additional service provider if—</text>
+                    <subparagraph id="H675A7F4A7CB5493A9076827593BBF47F">
+                      <enum>(A)</enum>
+ <text>in the motion, the copyright owner made the certifications required under section 1604(b)(2)(A) and (B) with respect to the additional service provider, and certified that it provided a copy of its motion to the additional service provider; and</text>
+                    </subparagraph>
+                    <subparagraph id="HC7372E4C56C74F9D99BA67625A81BF6A">
+                      <enum>(B)</enum>
+ <text>at least 14 days has elapsed since the motion was filed to provide an opportunity for the additional service provider to appear and respond.</text>
+                    </subparagraph>
+                  </paragraph>
+                  <paragraph id="H338D1D74FC0D4263B9488B528F06C3AF">
+                    <enum>(3)</enum>
+                    <header>Requirements for removing named service provider</header>
+ <text>The court shall grant the motion to remove a named service provider if the copyright owner certifies that it provided a copy of its motion to the service provider, and that it will provide a copy of the order of the court granting the motion to the service provider within 10 days of issuance.</text>
+                  </paragraph>
+                </subsection> 
+<subsection id="H6E4B604DEE8A42C08C238A44E05C4BA3"><enum>(d)</enum><header>Motion by service provider for removal</header> 
+<paragraph id="HFD08DF52573A4277AB4C3148D5709862" display-inline="no-display-inline"><enum>(1)</enum><header>In general</header><text>A service provider named in an order under section 1604(d) may file a motion with the court that issued the order, requesting that the order be modified to remove the service provider from the order.</text></paragraph> <paragraph id="H020D3C16F90A49EE90865067EAF164B4"><enum>(2)</enum><header>Requirements</header><text>The court may grant the motion if—</text> 
+<subparagraph id="H954BD7F1512C43FB8793D4BC6D8F3D18"><enum>(A)</enum><text>at least 14 days has elapsed since the motion was filed to provide an opportunity for the copyright owner to respond; and</text></subparagraph> <subparagraph id="H7575D5CAE2C74B31A9A63A13ACF87B7A"><enum>(B)</enum><text>the service provider shows that a material change in circumstances relating to the limitations set forth in section 1604(f)(1) justifies removal of the service provider from the order.</text></subparagraph></paragraph> 
+<paragraph id="H991F336E2D214BDE946E7E2A70D82940"><enum>(3)</enum><header>Waiting period</header><text>If the court grants the motion, the copyright owner may not file a motion under subsection (c) to modify the order to again add the same service provider to the order for at least 6 months.</text></paragraph></subsection> <subsection id="H80988340509C4BE68BFBCE68FF52F84A"> <enum>(e)</enum> <header>Motion To modify order To cure defect</header> <paragraph id="H3C9862C97AAD4821A35DA4AEF19FB51B" display-inline="no-display-inline"> <enum>(1)</enum> <header>In general</header> <text>A copyright owner or named service provider may file a motion with the court that issued an order under section 1604(d) with respect to the copyright owner, requesting that the order be modified to cure a defect in the operation of the order.</text>
+                  </paragraph>
+                  <paragraph id="H15BB6B82158F44EAA02FC66AC75DD3B9">
+                    <enum>(2)</enum>
+                    <header>Requirements</header>
+ <text>The court shall grant the motion if—</text> <subparagraph id="H06E0EA4845964825BD44BF8E8FE68CC7"> <enum>(A)</enum> <text>based on available information, the identification of the foreign piracy site is no longer accurate or complete, or otherwise interferes with implementation of the order;</text>
+                    </subparagraph>
+                    <subparagraph id="HDF4939E670BE4D30B0A3169EA603A779">
+                      <enum>(B)</enum>
+ <text>the modification would cure the defect, including that the same foreign piracy site would be correctly and accurately identified;</text>
+                    </subparagraph>
+                    <subparagraph id="HB96D1CFA82364652835943971A463F55">
+                      <enum>(C)</enum>
+ <text>in the motion, the movant certified that it provided, or made a good faith effort to provide, a copy of the motion to each named service provider, and the operator of the foreign piracy site; and</text>
+                    </subparagraph>
+                    <subparagraph id="HB3FFD2E989124D00B0A49C703B8E9850">
+                      <enum>(D)</enum>
+ <text>subject to subsections (a) and (d) of section 1608, at least 14 days has elapsed since the motion was filed to provide an opportunity for the named service providers and operator of the foreign piracy site to respond.</text>
+                    </subparagraph>
+                  </paragraph>
+                  <paragraph id="HD57CAD8C56C741E29514DD5BB4395BA2">
+                    <enum>(3)</enum>
+                    <header>Court-initiated action</header>
+ <text>A court may issue an order sua sponte modifying its prior order under section 1604(d) to cure a defect in the operation of the prior order if—</text>
+                    <subparagraph id="HB7B645D0020548C89660AC1FCE4E13DE">
+                      <enum>(A)</enum>
+ <text>the court finds that subparagraphs (A) and (B) of paragraph (2) are satisfied;</text>
+                    </subparagraph>
+                    <subparagraph id="H8CDD137DE5DE46609FBF8EBEE736EF1D">
+                      <enum>(B)</enum>
+ <text>the court provides notice to the copyright owner and each named service provider of its order under this paragraph; and</text>
+                    </subparagraph>
+                    <subparagraph id="HC16C0918B75844DB8FCF9EA4A0D3FE39">
+                      <enum>(C)</enum>
+ <text>subject to subsections (a) and (d) of section 1608, the order under this paragraph is held in abeyance for at least 14 days after the notice in subparagraph (B) of this paragraph to provide an opportunity for the copyright owner and named service providers to respond.</text>
+                    </subparagraph>
+                  </paragraph>
+                  <paragraph id="HF93D0ACF24D7438F97FB5C1A15749F92">
+                    <enum>(4)</enum>
+                    <header>Deadlines</header>
+ <text>The court shall set appropriate deadlines, where applicable, to implement any modification ordered under this subsection.</text>
+                  </paragraph>
+                </subsection> 
+<subsection id="H8054982058864935BF47BF8C85580613">
+                  <enum>(f)</enum>
+                  <header>Motion by third party To modify order</header>
+                  <paragraph id="HF812F2E51B8B4F4A98E74CE8AA32D001" display-inline="no-display-inline">
+                    <enum>(1)</enum>
+                    <header>In general</header>
+ <text>An operator or user of a third party online service may file a motion with the court that issued an order under section 1604(b), requesting that the order be modified to cure a defect in the operation of the order.</text>
+                  </paragraph>
+                  <paragraph id="H865BFBAD0B854757B28AF8CF0311BF34">
+                    <enum>(2)</enum>
+                    <header>Requirements</header>
+ <text>The court shall grant the motion if—</text> <subparagraph id="HCC69845B3D8149D38BE5209878E2F6DA"> <enum>(A)</enum> <text>the movant enters an appearance before the court and submits to the court’s jurisdiction for purposes of the motion;</text>
+                    </subparagraph>
+                    <subparagraph id="H1D16B81A77E7498BA1A93FD1FD072279">
+                      <enum>(B)</enum>
+ <text>in its motion, the movant certified that it provided a copy of its motion to the copyright owner and each relevant named service provider;</text>
+                    </subparagraph>
+                    <subparagraph id="H3007C72A41CF4C2C83E1B5356F497D89">
+                      <enum>(C)</enum>
+ <text>at least 14 days has elapsed since the motion was filed to provide an opportunity for the copyright owner and named service providers to respond;</text>
+                    </subparagraph>
+                    <subparagraph id="H8E93599E42C84349A3D94E6CC3C2A86B">
+                      <enum>(D)</enum>
+ <text>the movant certifies—</text> <clause id="HC1954837657247C6B47963A1B13FC4A2"> <enum>(i)</enum> <text>the movant is the operator or a user of the third party online service;</text>
+                      </clause>
+                      <clause id="H3C93CB84511746798276F4C7A6B03D8A">
+                        <enum>(ii)</enum>
+ <text>the movant is not the operator of the foreign piracy site, and is not affiliated with the foreign piracy site or its operator;</text>
+                      </clause>
+                      <clause id="H05BD51A2CC224170B0136EB93703A7E9">
+                        <enum>(iii)</enum>
+ <text>the third party online service is not the foreign piracy site and is not affiliated with the foreign piracy site; and</text>
+                      </clause>
+                      <clause id="H8379196733BB46F480B624204E0B03D8">
+                        <enum>(iv)</enum>
+ <text>the third party online service has not been determined to be a foreign piracy site under this chapter in any other proceeding; and</text>
+                      </clause>
+                    </subparagraph>
+                    <subparagraph id="HECE6573671DC498FA0476FBC75DC3E33">
+                      <enum>(E)</enum>
+ <text>the movant shows—</text> <clause id="HD45C46DEDBAF4D7DBEB4A9ADA065B1DD"> <enum>(i)</enum> <text>the order has caused access to the third party online service from the United States to be restricted for users or subscribers of at least 1 service provider named in the order;</text>
+                      </clause>
+                      <clause id="H370F63BF80C2443EB3AC1A9A0C7B444D">
+                        <enum>(ii)</enum>
+ <text>the movant has suffered an injury in fact by the restriction in access to the third party online service; and</text>
+                      </clause>
+                      <clause id="H8C453756CF554AD9B451C412AE3CF2E0">
+                        <enum>(iii)</enum>
+ <text>the modification is necessary to restore access to the third party online service.</text>
+                      </clause>
+                    </subparagraph>
+                  </paragraph>
+                  <paragraph id="H9ACB83B7C7234853A21CB56DBDB73305">
+                    <enum>(3)</enum>
+                    <header>Preserving the order</header>
+ <text>The court shall consider any alternative modification presented that would comparably restore access to the third party online service, but would be less disruptive to the implementation of the order.</text>
+                  </paragraph>
+                  <paragraph id="H9E5FEF8913F94A8CA1847C2E317AB2CA">
+                    <enum>(4)</enum>
+                    <header>Additional matters related to grant of motion</header>
+ <text>If the court grants the motion to modify—</text> <subparagraph id="H24C59D68F3C3428AB81D0B2388A702C9"> <enum>(A)</enum> <text>except as ordered by the court, all other terms of the original order shall remain in force; and</text>
+                    </subparagraph>
+                    <subparagraph id="H083B5BE2CA4A4129B0E4C23BD7E19D35">
+                      <enum>(B)</enum>
+ <text>the copyright owner shall provide, or make a good faith effort to provide, a copy of the court’s order granting the motion to each named service provider, the operator of the foreign piracy site, and the Register of Copyrights, to the extent the court does not do so.</text>
+                    </subparagraph>
+                  </paragraph>
+                  <paragraph id="H8DF73A56597B4004BF7FE22B924302FA">
+                    <enum>(5)</enum>
+                    <header>Deadlines</header>
+ <text>The court shall set appropriate deadlines, where applicable, to implement any modification ordered under this subsection.</text>
+                  </paragraph>
+                  <paragraph id="H73252B4B90D445A7B14AE611296F1916">
+                    <enum>(6)</enum>
+                    <header>Compensation</header>
+ <text>If the court grants the motion to modify, the movant may request, and the court may award to the movant, a monetary award to be paid by the copyright owner sufficient to compensate the movant for any proven injury and costs for the motion, except that—</text>
+                    <subparagraph id="H7EC9BDF9D1BD4BB8BA6FEF7B3EB49580">
+                      <enum>(A)</enum>
+ <text>the monetary award may not exceed $250,000; and</text> </subparagraph> <subparagraph id="HDFFCD19B1F0A40EA8CB5E1B582544DE2"> <enum>(B)</enum> <text>the movant must show that the copyright owner caused an error that resulted in the injury to the movant.</text>
+                    </subparagraph>
+                  </paragraph>
+                </subsection></section> 
+<section id="HFB0E7177A94C4D1EA030167949E483D6"><enum>1607.</enum><header>Venue</header> 
+<subsection id="H65D91E9E64E047A2B1DBBB9C3AF3A042"><enum>(a)</enum><header>Limitations on venue</header><text>An action under this chapter may only be filed in a district court of the United States designated under this section by the Judicial Conference of the United States.</text></subsection> <subsection id="H89F082A69E254F15B09B55D09460C620"><enum>(b)</enum><header>Designation of district courts</header><text>The Judicial Conference of the United States shall designate district courts, and maintain a list of designated district courts, according to the following:</text> 
+<paragraph id="H43B6741135C7469D9CF9AE4AB494C6CD"><enum>(1)</enum><text>The Judicial Conference shall determine every 5 years the number of United States district judges necessary to adjudicate all cases arising under this chapter.</text></paragraph> <paragraph id="HAF5FC632280E44BE936C3743D7B82A3E"><enum>(2)</enum><text>The Judicial Conference shall maintain a list of district judges that meets or exceeds the most recent determination under paragraph (1).</text></paragraph> 
+<paragraph id="HE2BBB41D89594C519809515E478B36A4"><enum>(3)</enum><text>The list under paragraph (2) shall include at least 1 district judge from each regional judicial circuit except the District of Columbia Circuit.</text></paragraph> <paragraph id="H1D28137F6C7E450ABF033DC68D45D798"><enum>(4)</enum><text>The list under paragraph (2) shall include all district judges who request to be included on the list, as well as additional judges designated by the Judicial Conference as necessary.</text></paragraph> 
+<paragraph id="H9B399FC46DC249C48CC4F261FBD1FCD9"><enum>(5)</enum><text>The list of designated district courts under this subsection shall comprise the district courts on which the judges on the list under paragraph (2) serve.</text></paragraph></subsection> <subsection id="HE7116E3ACB81427E92648674BB1796B7"><enum>(c)</enum><header>Public accessibility</header><text>The list of designated courts under subsection (b) and the list of designated judges under subsection (b)(2) shall be publicly accessible on a website maintained by the Administrative Office of the United States Courts.</text></subsection> 
+<subsection id="H9EEB1A36A3CF4BF8B35CB2F47659E9BD"><enum>(d)</enum><header>Assignment of cases</header> 
+<paragraph id="H16BA7B7FAB98495AA97C16E5DC7EAAE7"><enum>(1)</enum><header>In general</header><text>If an action under this chapter is filed in a district court that has been designated under this section, the case shall be randomly assigned to a judge of that court who is on the list of designated judges under subsection (b)(2).</text></paragraph> <paragraph id="H6DBADE987B2D4FB482A0B5901AA873CD"><enum>(2)</enum><header>Transfer</header><text>If an action under this chapter is filed in a district court that has not been designated under this section, the case shall be transferred to the designated judicial district within the same judicial circuit that is geographically closest, and assigned to a judge on the list of designated judges under subsection (b)(2).</text></paragraph></subsection></section> 
+<section id="HD0915A5517B04A1D878D475CA739D5EF"><enum>1608.</enum><header>Miscellaneous provisions</header> 
+<subsection id="HB5758DD3F5FF4656B0AC8FD92F82CE91">
+                  <enum>(a)</enum>
+                  <header>Discretion of the court To modify deadlines</header>
+ <text>Notwithstanding any provision of this chapter, the court in an action under section 1602(a) shall have the discretion to modify any deadline or time period specified in this chapter, if it finds good cause for the modification and the modification is consistent with due process, including to address time-sensitive events.</text>
+                </subsection> 
+<subsection id="H3DC8772CC00944F190384A1E2FA59AA8"><enum>(b)</enum><header>Continuing jurisdiction</header><text>In any action under section 1602(a) in which an order was issued under section 1604(d), the court that issued the order shall retain jurisdiction over any proceedings under sections 1605 and 1606.</text></subsection> <subsection id="HC097903EE4324019A14B0EB0F0B71572"><enum>(c)</enum><header>Electronic copies and notice</header><text>Except as directed by a court, any requirement in this chapter to provide documents, copies of documents, notices, or notifications may be done electronically.</text></subsection> 
+<subsection id="H1C48CE16AE214995B70FB01026ACF426"><enum>(d)</enum><header>Emergency relief</header><text>A court in an action filed under section 1602(a) may grant temporary emergency relief only in the form of a temporary restraining order, consistent with Rule 65(b) of the Federal Rules of Civil procedure, which may only provide a remedy on a temporary emergency basis that is otherwise expressly set forth in this chapter, and only when the court determines that its discretion under subsection (a) is insufficient, including to address time-sensitive events.</text></subsection> <subsection id="H5CE74548E97249D6863BCDAAA53F2A5B"><enum>(e)</enum><header>Real parties in interest</header><text>Any real party in interest who controls or directs a copyright owner in initiating or engaging in a proceeding under this chapter, and all agents controlled or directed by the copyright owner, shall be bound by the same limitations set forth in this chapter as the copyright owner.</text></subsection> 
+<subsection id="H35A514F8C9A14220BE4EDDD8A3C06739"><enum>(f)</enum><header>Public registry at the copyright office</header><text>The Register of Copyrights shall maintain a public registry of all orders issued by any court under section 1604(d) that have not expired and have not been terminated, and—</text> <paragraph id="H78AD3284A7B94390833C4AD216E74F2D"><enum>(1)</enum><text>the registry shall be made publicly accessible on a website provided by the Register;</text></paragraph> 
+<paragraph id="H83EEC01288084DBBA9DBB80DB25DBC7E"><enum>(2)</enum><text>no service provider shall have a duty to monitor the registry, or to implement any order on the registry in which the service provider is not named; and</text></paragraph></subsection> <subsection id="HA1B17F0D036E4FF8AB4FFC84331433FD"><enum>(g)</enum><header>Rule of construction</header><text>Nothing in this chapter shall be construed as authorizing the Register to exercise any regulatory authority or powers, or imposing any duty or responsibility other than as expressly set forth in this section, with respect to matters arising under this chapter.</text></subsection></section> 
+<section id="H8F200223AC2E4A098A763AA0C0A9DC95"><enum>1609.</enum><header>Cost reimbursement</header> 
+<subsection id="H90CE3A55212C4B2D8417872F56EE73BE"><enum>(a)</enum><header>Motion for reimbursement</header><text>A service provider named in an order under section 1604(d) may file a motion with the court that issued the order, requesting reimbursement by the copyright owner for certain costs incurred to implement the order.</text></subsection> <subsection id="H997E64BBD1F846559F25F1C824A757CB"><enum>(b)</enum><header>Detailed accounting required</header><text>Concurrent with its motion, the named service provider shall provide the court and the copyright owner with a detailed accounting of the costs for which the named service provider seeks reimbursement, and certify that the information presented is accurate.</text></subsection> 
+<subsection id="HF61C75FB103343EEBA0227CAD4DC84B5"><enum>(c)</enum><header>Requirements</header><text>To determine whether the named service provider has established incurred costs eligible for reimbursement, the court shall consider the following:</text> <paragraph id="H4263FF1B29DD44A29D54BA0CAA308765"><enum>(1)</enum><text>The reimbursement awarded may include any commercially reasonable cost actually and directly incurred by the named service provider to implement the order, including portions of overhead costs directly incurred specifically to implement the order, such as portions of salary costs for specialized personnel directly attributable to time spent on implementing the specific order at issue and not other orders or other tasks.</text></paragraph> 
+<paragraph id="H245FE457BF564FDFA2B41E86C9C55CE1"><enum>(2)</enum><text>The reimbursement awarded may not include any projected or future cost, depreciation, or other cost not actually and directly incurred already by the named service provider, or any commercially unreasonable cost.</text></paragraph> <paragraph id="HAFF62280C0F748E3A26317C917885292"> <enum>(3)</enum> <text>The reimbursement awarded may not include any systemic, general, overhead, or infrastructure-related costs that relate to the operations of the named service provider generally and not specifically to implementing the order at issue, including overhead costs for general employees and business units such as human resources, general utility costs, costs for employee benefits, capital expenditures for generally-applicable upgrades or maintenance to the systems and networks of the named service provider, legal fees, insurance costs, or taxes.</text>
+                  </paragraph> 
+<paragraph id="HA92F36AF555247B287166C9C93AA98FF"><enum>(4)</enum><text>The reimbursement awarded may not include any costs dating more than 90 days prior to the filing of the motion.</text></paragraph></subsection> <subsection id="HEB08B9547972497A8A2E119E2AFD786E"><enum>(d)</enum><header>Order</header><text>If the court determines that the named service provider has established incurred costs eligible for reimbursement, the court shall issue an order requiring the copyright owner to provide the reimbursement to the named service provider within a time period set by the court, except that the court may reduce the reimbursement to prevent imposing an undue burden on the copyright owner considering the resources of the copyright owner.</text></subsection></section> 
+<section id="H91B225B0580F4A46995864C8987D59DD"><enum>1610.</enum><header>Protections from liability</header> 
+<subsection id="H9F451C5F0A354168BBFFBA7E31543459"><enum>(a)</enum><header>Protections from liability for all named service providers</header><text>All service providers named in an order under section 1604(d) shall not be liable for any injury alleged by a user of the system or network of the service provider, the petitioner that sought the order issued under 1604(d), the operator, or a user of the foreign piracy site, or any other third party or governmental authority to have resulted from an action taken, or not taken, in good faith by the service provider—</text> <paragraph id="H831CCD6D13C84C5BBF2E91A1A87D50F2"><enum>(1)</enum><text>to implement the order; or</text></paragraph> 
+<paragraph id="HF94B69F0E6E648B58FC8FD3E85F22A99"><enum>(2)</enum><text>in reliance on information described in section 1604(f)(3)(A).</text></paragraph></subsection> <subsection id="HC0B54D19A4774D13BEF06DC324459FC6"><enum>(b)</enum><header>Limitations on monetary relief</header><text>A service provider, whether or not named in an order issued under section 1604(d), shall not be liable for monetary relief for any claim of direct or secondary infringement of copyright arising from the service provider having provided or enabled, or continuing to provide or enable, access to a foreign piracy site, unless the service provider acted or is acting in active concert with the foreign piracy site to infringe the exclusive rights of any copyright owner.</text></subsection> 
+<subsection id="H19E4F69C25034457B6BCD11818239B5A"><enum>(c)</enum><header>Limitations on injunctive and equitable relief</header><text>A copyright owner only shall obtain injunctive or other equitable relief in the form of an order requiring a service provider to block access to a foreign online location—</text> <paragraph id="H261D89B51A854E97B77815AAB3F48D8F"><enum>(1)</enum><text>as provided in section 512(j)(1)(B)(ii), or</text></paragraph> 
+<paragraph id="HF49530889CD94C3189DDDBEBA84152AF"><enum>(2)</enum><text>in the case of a foreign online location designated as a foreign piracy site under section 1602(b), as provided in section 1604.</text></paragraph></subsection></section> <section id="H688F76A48A8D494ABAA6E34A39007C94"><enum>1611.</enum><header>Relation to other statutes and rules of construction</header> <subsection id="H35F572D77C6E42D9B7C6F959BA755090"><enum>(a)</enum><header>Admissibility in other proceedings</header><text>Except as necessary to enforce an order issued by a court pursuant to sections 1602 and 1604, the following shall not be admissible as evidence in any case or proceeding brought by any party in any court, for any purpose, including in support of a claim that any service provider has engaged in direct or secondary copyright infringement:</text> 
+<paragraph id="HC5471A8C0EB54CB3999EC8DD8830D1AF"><enum>(1)</enum><text>This chapter and the record of any proceeding under this chapter, including all orders, decisions, or determinations issued by a court in any proceeding brought under this chapter, all submissions to the court in any such proceeding, and the existence of any such proceeding or orders in any such proceeding regardless of any subsequent termination, expiration, rescission, extension, or modification of such orders.</text></paragraph> <paragraph id="H6D5441D9AC7F446A864540DD34658083"><enum>(2)</enum><text>The participation, knowledge, performance, success, or failure of a service provider with respect to the implementation of any order under this chapter, or the participation or knowledge of the service provider with respect to any proceeding under this chapter.</text></paragraph></subsection> 
+<subsection id="HF1045F7ADA564181968A0C473AF844B8"><enum>(b)</enum><header>Rules of construction</header><text>Nothing in this chapter may be construed to—</text> <paragraph id="H2659CF3A279F414D9A7C55F233644C81"><enum>(1)</enum><text>create any obligation or duty for a service provider that is not named in an order under section 1604(d) to prevent access to the foreign piracy site whether or not identified in the order, or create any liability for failure to do so;</text></paragraph> 
+<paragraph id="H1C3D98B95065453B96B27643A9EDFCF0"><enum>(2)</enum><text>provide for or modify any liability, obligation, or duty to prevent access to a foreign piracy site outside of this chapter; or</text></paragraph> <paragraph id="H750D1007111247E198505241B18FD187"><enum>(3)</enum><text>modify or affect the applicability or interpretation of any other provision of law, or change or affect any claims, liability, limitation of liability, immunity, or safe harbor arising under or set forth in any other provision of law, including section 512 or any other provision of this title.</text></paragraph></subsection></section></chapter> <after-quoted-block>.</after-quoted-block></quoted-block> </paragraph> 
+<paragraph id="H2F39EC7646534D8E893F59F27EC6BB96"><enum>(2)</enum><header>Table of chapters amendment</header><text>The table of chapters for title 17, United States Code, is amended by inserting at the end the following:</text> <quoted-block style="USC" id="H7E5D0C8F45E74FFEA5479780EED5FBA7" display-inline="no-display-inline"> <toc regeneration="no-regeneration"> <multi-column-toc-entry level="chapter" bold="on"><toc-enum>16.</toc-enum><level-header level="chapter">Foreign piracy site blocking</level-header><target>1601</target></multi-column-toc-entry></toc><after-quoted-block>.</after-quoted-block></quoted-block></paragraph></subsection> <subsection id="HF0EE91AC93834C22A166B08923912CC6"><enum>(b)</enum><header>Copyright office report to congress</header><text>The Register of Copyrights shall provide a report to Congress 2 years after the effective date of this Act, and another report 5 years after the effective date, on the implementation and impact of this Act on foreign digital copyright piracy, the United States copyright system, and the Federal judiciary.</text></subsection> 
+<subsection id="H2C75C6CAEE334E5FB07A636D425C29BF"><enum>(c)</enum><header>Preemption</header><text>This Act shall preempt any State, county, municipal, or other local law or regulation concerning foreign digital copyright piracy online, including those found in copyright law or laws with equivalent rights and remedies.</text></subsection> <subsection id="H369AB6C825D347709792C89B39FF3F13"><enum>(d)</enum><header>Initial judicial designations</header><text>The Judicial Conference of the United States shall, within 6 months of the date of enactment of this Act, conduct the initial determination of the number of United States district judges necessary to adjudicate all cases arising under this Act.</text></subsection> 
+<subsection id="HDF0F32C1675D470D9C351449E4025041"><enum>(e)</enum><header>Severability</header><text>If any provision of this Act, or the application thereof to any person or circumstance, is held invalid, the remainder of the Act, and the application of such provision to other persons or circumstances shall not be affected thereby.</text></subsection> <subsection id="H8B180E43F2F64E04805D46864DE460EB"> <enum>(f)</enum> <header>Effective date</header> <text>The effective date of this Act, and the amendments made by this Act, shall be 6 months after the date of enactment of this Act, except that section 1610(b) and section 1610(c) of title 17, United States Code (as added by section 2), shall be effective as of the date of enactment.</text>
+      </subsection></section> 
+</legis-body></bill>
+
