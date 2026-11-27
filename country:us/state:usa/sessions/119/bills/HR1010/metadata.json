@@ -25,20 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2026-05-21T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Indian and Insular Affairs.",
-      "date": "2026-05-12T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -57,12 +49,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-05T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Indian and Insular Affairs.",
+      "date": "2026-05-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-05-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -127,6 +127,22 @@
       "organization_id": null
     },
     {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Judy Chu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Judy Chu\"}",
+      "organization_id": null
+    },
+    {
       "name": "Teresa Leger Fernandez",
       "classification": "primary",
       "entity_type": "person",
@@ -179,7 +195,9 @@
       "N000147",
       "D000617",
       "Q000023",
-      "V000136"
+      "V000136",
+      "G000606",
+      "C001080"
     ],
     "sponsor_bioguides": [
       "L000273"

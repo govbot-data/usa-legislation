@@ -21,31 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2025-03-11T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-03-10T21:12:18+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1056)",
-      "date": "2025-03-10T21:12:15+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-14T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -53,40 +33,8 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1056)",
-      "date": "2025-03-10T21:12:15+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1374.",
-      "date": "2025-03-10T20:59:54+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Considered under suspension of the rules. (consideration: CR H1056-1057)",
-      "date": "2025-03-10T20:59:52+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Mr. Green (TN) moved to suspend the rules and pass the bill.",
-      "date": "2025-03-10T20:59:41+00:00",
+      "description": "Referred to the Subcommittee on Emergency Management and Technology.",
+      "date": "2025-02-14T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -107,8 +55,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Emergency Management and Technology.",
-      "date": "2025-02-14T05:00:00+00:00",
+      "description": "Mr. Green (TN) moved to suspend the rules and pass the bill.",
+      "date": "2025-03-10T20:59:41+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -117,12 +65,64 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-14T05:00:00+00:00",
+      "description": "Considered under suspension of the rules. (consideration: CR H1056-1057)",
+      "date": "2025-03-10T20:59:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1374.",
+      "date": "2025-03-10T20:59:54+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1056)",
+      "date": "2025-03-10T21:12:15+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1056)",
+      "date": "2025-03-10T21:12:15+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-03-10T21:12:18+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2025-03-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"

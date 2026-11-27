@@ -16,6 +16,16 @@
   ],
   "actions": [
     {
+      "description": "Submitted in House",
+      "date": "2025-01-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-02T12:51:20Z"
+      }
+    },
+    {
       "description": "Referred to the House Committee on Oversight and Government Reform.",
       "date": "2025-01-28T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -25,16 +35,6 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:09Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2025-01-28T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-02T12:51:20Z"
       }
     }
   ],
@@ -456,7 +456,28 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HRES 120",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 890",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 49",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1002",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

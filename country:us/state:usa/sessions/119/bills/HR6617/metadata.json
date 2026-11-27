@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "description": "Introduced in House",
       "date": "2025-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2025-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -431,6 +431,46 @@
       "organization_id": null
     },
     {
+      "name": "Andr\u00e9 Carson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andr\\u00e9 Carson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Frederica S. Wilson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frederica S. Wilson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Andrea Salinas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrea Salinas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Emanuel Cleaver",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emanuel Cleaver\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Marilyn Strickland",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Marilyn Strickland\"}",
+      "organization_id": null
+    },
+    {
       "name": "Donald S. Beyer",
       "classification": "primary",
       "entity_type": "person",
@@ -442,6 +482,11 @@
   "related_bills": [
     {
       "identifier": "S 3448",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10421",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -524,7 +569,12 @@
       "K000391",
       "M001227",
       "V000138",
-      "H001094"
+      "H001094",
+      "C001072",
+      "W000808",
+      "S001226",
+      "C001061",
+      "S001159"
     ],
     "sponsor_bioguides": [
       "B001292"

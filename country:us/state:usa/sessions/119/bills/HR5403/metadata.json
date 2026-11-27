@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2025-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2025-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -143,6 +143,14 @@
       "organization_id": null
     },
     {
+      "name": "Troy A. Carter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Troy A. Carter\"}",
+      "organization_id": null
+    },
+    {
       "name": "Greg Landsman",
       "classification": "primary",
       "entity_type": "person",
@@ -194,7 +202,8 @@
       "M001237",
       "B001326",
       "S001226",
-      "S001216"
+      "S001216",
+      "C001125"
     ],
     "sponsor_bioguides": [
       "L000601"

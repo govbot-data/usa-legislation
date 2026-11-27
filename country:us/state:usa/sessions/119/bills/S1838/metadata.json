@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Public Health Service Act to authorize the Secretary of Health and Human Services to carry out a program of research, training, and investigation related to Down syndrome, and for other purposes."
+      "title": "DeOndra Dixon INCLUDE Project Act of 2025"
     },
     {
       "note": "",
-      "title": "DeOndra Dixon INCLUDE Project Act of 2025"
+      "title": "A bill to amend the Public Health Service Act to authorize the Secretary of Health and Human Services to carry out a program of research, training, and investigation related to Down syndrome, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,39 +25,39 @@
   ],
   "actions": [
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-08-10T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-05-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:10Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2025-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-12T07:38:36Z"
+        "log_file_created": "2026-07-22T08:35:10Z"
       }
     },
     {
-      "description": "Held at the desk.",
-      "date": "2026-08-10T15:10:39+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
+      "date": "2026-08-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-12T07:38:36Z"
+        "log_file_created": "2026-08-09T06:21:09Z"
       }
     },
     {
-      "description": "Received in the House.",
-      "date": "2026-08-10T15:02:23+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "receipt"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-12T07:38:36Z"
-      }
-    },
-    {
-      "description": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S4495-4496)",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S4495-4498)",
       "date": "2026-08-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -79,7 +79,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S4495-4498)",
+      "description": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S4495-4496)",
       "date": "2026-08-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -89,35 +89,35 @@
       }
     },
     {
-      "description": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
-      "date": "2026-08-06T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-08-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:09Z"
+        "log_file_created": "2026-08-12T07:38:36Z"
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2025-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:10Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2026-08-10T15:02:23+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:10Z"
+        "log_file_created": "2026-08-12T07:38:36Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-08-10T15:10:39+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-12T07:38:36Z"
       }
     }
   ],
@@ -203,7 +203,23 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 1768",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 891",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3491",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Engrossed in Senate",

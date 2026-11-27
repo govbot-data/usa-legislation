@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10576",
-  "title": "To amend the Leech Lake Band of Ojibwe Reservation Restoration Act to provide for the transfer of additional Federal land to the Leech Lake Band of Ojibwe, and for other purposes.",
+  "title": "Leech Lake Reservation Restoration Amendments Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend the Leech Lake Band of Ojibwe Reservation Restoration Act to provide for the transfer of additional Federal land to the Leech Lake Band of Ojibwe, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10576"
@@ -16,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Natural Resources.",
+      "description": "Introduced in House",
       "date": "2026-09-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Natural Resources.",
       "date": "2026-09-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -50,6 +55,14 @@
       "organization_id": null
     },
     {
+      "name": "Kelly Morrison",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kelly Morrison\"}",
+      "organization_id": null
+    },
+    {
       "name": "Betty McCollum",
       "classification": "primary",
       "entity_type": "person",
@@ -58,8 +71,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "S 622",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10576ih/xml/BILLS-119hr10576ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10576ih/pdf/BILLS-119hr10576ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-24",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -74,7 +109,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "C001119"
+      "C001119",
+      "M001234"
     ],
     "sponsor_bioguides": [
       "M001143"

@@ -16,12 +16,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Sponsor introductory remarks on measure. (CR E1161)",
       "date": "2025-12-09T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
@@ -40,10 +38,12 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR E1161)",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2025-12-09T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"

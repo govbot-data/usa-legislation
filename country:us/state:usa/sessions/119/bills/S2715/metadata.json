@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-09-04T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-09-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2025-09-04T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:53Z"
@@ -105,6 +105,14 @@
       "organization_id": null
     },
     {
+      "name": "Ben R. Luj\u00e1n",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ben R. Luj\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steve Daines",
       "classification": "primary",
       "entity_type": "person",
@@ -157,7 +165,8 @@
       "T000278",
       "S001232",
       "S001181",
-      "O000174"
+      "O000174",
+      "L000570"
     ],
     "sponsor_bioguides": [
       "D000618"

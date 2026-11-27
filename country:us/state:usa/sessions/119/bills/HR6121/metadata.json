@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -119,6 +119,22 @@
       "organization_id": null
     },
     {
+      "name": "Daniel Meuser",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Daniel Meuser\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James R. Walkinshaw",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James R. Walkinshaw\"}",
+      "organization_id": null
+    },
+    {
       "name": "Blake D. Moore",
       "classification": "primary",
       "entity_type": "person",
@@ -173,7 +189,9 @@
       "B001298",
       "M001241",
       "P000048",
-      "V000138"
+      "V000138",
+      "M001204",
+      "W000831"
     ],
     "sponsor_bioguides": [
       "M001213"

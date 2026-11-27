@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Immigration and Nationality Act to require the Secretary of Homeland Security to parole into the United States certain relatives of current and former members of the Armed Forces, and for other purposes."
+      "title": "Parole Relief Offering Troops Expedited Compassionate Treatment of Military Families Act"
     },
     {
       "note": "",
-      "title": "Parole Relief Offering Troops Expedited Compassionate Treatment of Military Families Act"
+      "title": "To amend the Immigration and Nationality Act to require the Secretary of Homeland Security to parole into the United States certain relatives of current and former members of the Armed Forces, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2026-01-07T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2026-01-07T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -64,6 +64,30 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Gabe Vasquez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Deborah K. Ross",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Deborah K. Ross\"}",
+      "organization_id": null
+    },
+    {
+      "name": "J. Luis Correa",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J. Luis Correa\"}",
       "organization_id": null
     },
     {
@@ -114,7 +138,10 @@
   "extras": {
     "cosponsor_bioguides": [
       "C001112",
-      "V000136"
+      "V000136",
+      "G000583",
+      "R000305",
+      "C001110"
     ],
     "sponsor_bioguides": [
       "C001123"

@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2025-04-28T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-04-28T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2025-04-28T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
@@ -125,6 +125,22 @@
       "organization_id": null
     },
     {
+      "name": "John F. Reed",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John F. Reed\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ruben Gallego",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ruben Gallego\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeanne Shaheen",
       "classification": "primary",
       "entity_type": "person",
@@ -180,7 +196,9 @@
       "G000555",
       "F000479",
       "K000377",
-      "W000790"
+      "W000790",
+      "R000122",
+      "G000574"
     ],
     "sponsor_bioguides": [
       "S001181"

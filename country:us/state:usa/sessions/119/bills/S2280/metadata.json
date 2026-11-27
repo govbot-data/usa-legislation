@@ -16,21 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2026-05-04T14:33:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:00Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2026-05-04T14:32:43+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-07-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -38,8 +28,8 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-05-01T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2025-07-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -48,7 +38,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S2100; text: CR S2100)",
+      "description": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
       "date": "2026-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -70,7 +60,7 @@
       }
     },
     {
-      "description": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S2100; text: CR S2100)",
       "date": "2026-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -80,8 +70,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2025-07-15T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-05-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -90,12 +80,22 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-07-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2026-05-04T14:32:43+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:00Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-05-04T14:33:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"

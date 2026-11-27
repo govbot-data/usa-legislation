@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Under authority of the order of the Senate of September 30, 2026, ordered read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2026-10-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-17T09:51:33Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-10-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-17T09:51:33Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Energy and Natural Resources under authority of the order of the Senate of 09/30/2026.",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-17T09:51:33Z"
@@ -53,7 +53,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10831",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",
@@ -96,7 +102,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-17T09:51:33Z",
+    "logs_latest_update": "2026-11-27T21:22:29Z",
     "text_extraction_latest_update": "2026-10-17T09:53:54.695357Z"
   }
 }

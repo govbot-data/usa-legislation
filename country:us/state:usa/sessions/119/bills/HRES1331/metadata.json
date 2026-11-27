@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Submitted in House",
       "date": "2026-06-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-06-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"
@@ -45,6 +45,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"John Joyce\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kevin Mullin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin Mullin\"}",
       "organization_id": null
     },
     {
@@ -88,7 +96,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "J000302"
+      "J000302",
+      "M001225"
     ],
     "sponsor_bioguides": [
       "D000624"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Optimizing Participant Tax Incentives through Optional Noncash Selections Act"
+      "title": "To amend the Internal Revenue Code of 1986 to establish that employers may offer employees a choice among tax-favored employer contributions."
     },
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to establish that employers may offer employees a choice among tax-favored employer contributions."
+      "title": "Optimizing Participant Tax Incentives through Optional Noncash Selections Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Introduced in House",
       "date": "2026-04-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2026-04-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -67,7 +67,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5707",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

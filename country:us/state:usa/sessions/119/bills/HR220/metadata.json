@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2025-02-11T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-07T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-07T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2025-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -713,6 +713,14 @@
       "organization_id": null
     },
     {
+      "name": "Emily Randall",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emily Randall\"}",
+      "organization_id": null
+    },
+    {
       "name": "Julia Brownley",
       "classification": "primary",
       "entity_type": "person",
@@ -834,7 +842,8 @@
       "M001188",
       "P000614",
       "V000138",
-      "D000096"
+      "D000096",
+      "R000621"
     ],
     "sponsor_bioguides": [
       "B001285"

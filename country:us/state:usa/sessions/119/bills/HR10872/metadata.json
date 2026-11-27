@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10872",
-  "title": "To establish a National Auto Theft Bureau within the Department of Justice.",
+  "title": "Combatting Auto Robbery at the Source Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To establish a National Auto Theft Bureau within the Department of Justice."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10872"
@@ -16,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2026-10-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2026-10-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -58,8 +63,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 8585",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10872ih/xml/BILLS-119hr10872ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10872ih/pdf/BILLS-119hr10872ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-22",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

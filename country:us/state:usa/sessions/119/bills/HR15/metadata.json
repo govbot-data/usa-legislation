@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on the Judiciary, and in addition to the Committees on Education and Workforce, Financial Services, House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "description": "Introduced in House",
       "date": "2025-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Committee on the Judiciary, and in addition to the Committees on Education and Workforce, Financial Services, House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2025-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -1783,6 +1783,22 @@
       "organization_id": null
     },
     {
+      "name": "Everton Blair",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Everton Blair\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Aisha Wahab",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Aisha Wahab\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark Takano",
       "classification": "primary",
       "entity_type": "person",
@@ -2050,7 +2066,9 @@
       "W000831",
       "G000606",
       "M001245",
-      "M001246"
+      "M001246",
+      "B001328",
+      "W000832"
     ],
     "sponsor_bioguides": [
       "T000472"

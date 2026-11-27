@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Education and Workforce.",
+      "description": "Introduced in House",
       "date": "2026-05-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Education and Workforce.",
       "date": "2026-05-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -82,6 +82,11 @@
   "related_bills": [
     {
       "identifier": "S 4504",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10421",
       "legislative_session": "119",
       "relation_type": "companion"
     }

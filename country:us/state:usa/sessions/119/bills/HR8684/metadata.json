@@ -21,40 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 652.",
-      "date": "2026-07-13T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-05-07T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-748.",
-      "date": "2026-07-13T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 34 - 0.",
-      "date": "2026-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -73,12 +45,40 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-05-07T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 34 - 0.",
+      "date": "2026-05-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-748.",
+      "date": "2026-07-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 652.",
+      "date": "2026-07-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -103,7 +103,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 4509",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Reported in House",
@@ -136,7 +142,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-748",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt748/CRPT-119hrpt748.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

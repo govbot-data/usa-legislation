@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Rules and Administration.",
-      "date": "2026-01-29T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:10Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-01-29T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:10Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Rules and Administration.",
+      "date": "2026-01-29T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"
@@ -433,6 +433,14 @@
       "organization_id": null
     },
     {
+      "name": "Darline Graham",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Darline Graham\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Lee",
       "classification": "primary",
       "entity_type": "person",
@@ -459,6 +467,11 @@
     },
     {
       "identifier": "HR 8206",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8595",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -541,7 +554,8 @@
       "C001047",
       "S001184",
       "W000437",
-      "S001198"
+      "S001198",
+      "G000608"
     ],
     "sponsor_bioguides": [
       "L000577"

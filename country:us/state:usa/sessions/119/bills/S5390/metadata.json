@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5390",
-  "title": "A bill to terminate and refund certain duties imposed by the President, and for other purposes.",
+  "title": "End Trump\u2019s Tariff Tax Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to terminate and refund certain duties imposed by the President, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5390"
@@ -16,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2026-09-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:49Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-09-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:49Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Finance. (text: CR S4673-4674)",
+      "date": "2026-09-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-16T10:40:49Z"
@@ -264,6 +269,22 @@
       "organization_id": null
     },
     {
+      "name": "Raphael Warnock",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Raphael Warnock\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lisa Blunt Rochester",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Blunt Rochester\"}",
+      "organization_id": null
+    },
+    {
       "name": "Charles E. Schumer",
       "classification": "primary",
       "entity_type": "person",
@@ -272,8 +293,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "S 4049",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5390is/xml/BILLS-119s5390is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5390is/pdf/BILLS-119s5390is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-14",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -315,7 +358,9 @@
       "L000570",
       "S001194",
       "S001150",
-      "D000622"
+      "D000622",
+      "W000790",
+      "B001303"
     ],
     "sponsor_bioguides": [
       "S000148"

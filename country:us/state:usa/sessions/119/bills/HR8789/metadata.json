@@ -21,18 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Financial Services.",
-      "date": "2026-05-13T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
       "description": "Introduced in House",
       "date": "2026-05-13T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -43,9 +31,29 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on Financial Services.",
+      "date": "2026-05-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Michael Lawler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Lawler\"}",
+      "organization_id": null
+    },
     {
       "name": "Andrew R. Garbarino",
       "classification": "primary",
@@ -92,7 +100,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "L000599"
+    ],
     "sponsor_bioguides": [
       "G000597"
     ]

@@ -21,35 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Became Public Law No: 119-52.",
-      "date": "2025-12-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "became-law"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Signed by President.",
-      "date": "2025-12-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "executive-signature"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Presented to President.",
-      "date": "2025-12-10T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-10-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "executive-receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -57,8 +33,122 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-12-04T05:00:00+00:00",
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-10-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 879 Reported to House. Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate on each measure. The resolution also provides for one motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one motion to commit S.J. Res. 80.",
+      "date": "2025-11-18T01:02:19+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 879. (consideration: CR H4750-4753)",
+      "date": "2025-11-18T22:22:47+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate on each measure. The resolution also provides for one motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one motion to commit S.J. Res. 80.",
+      "date": "2025-11-18T22:22:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H.J. Res. 131.",
+      "date": "2025-11-18T22:23:07+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-11-18T22:44:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.J. Res. 131, the Chair put the question on passage of the joint resolution and by voice vote announced the ayes had prevailed. Mr. Huffman demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "date": "2025-11-18T22:44:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H4760)",
+      "date": "2025-11-19T01:46:47+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 217 - 209 (Roll no. 295). (text: CR H4750)",
+      "date": "2025-11-19T01:52:55+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "On passage Passed by the Yeas and Nays: 217 - 209 (Roll no. 295). (text: CR H4750)",
+      "date": "2025-11-19T01:52:55+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-11-19T01:52:56+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Received in the Senate, read twice.",
+      "date": "2025-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -67,7 +157,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Yea-Nay Vote. 49 - 45. Record Vote Number: 632.",
+      "description": "Measure laid before Senate by motion. (consideration: CR S8500)",
       "date": "2025-12-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -89,7 +179,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by motion. (consideration: CR S8500)",
+      "description": "Passed Senate without amendment by Yea-Nay Vote. 49 - 45. Record Vote Number: 632.",
       "date": "2025-12-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -99,8 +189,8 @@
       }
     },
     {
-      "description": "Received in the Senate, read twice.",
-      "date": "2025-11-19T05:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-12-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -109,31 +199,11 @@
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-11-19T01:52:56+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "On passage Passed by the Yeas and Nays: 217 - 209 (Roll no. 295). (text: CR H4750)",
-      "date": "2025-11-19T01:52:55+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 217 - 209 (Roll no. 295). (text: CR H4750)",
-      "date": "2025-11-19T01:52:55+00:00",
+      "description": "Presented to President.",
+      "date": "2025-12-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "executive-receipt"
       ],
       "related_entities": [],
       "_processing": {
@@ -141,81 +211,11 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H4760)",
-      "date": "2025-11-19T01:46:47+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.J. Res. 131, the Chair put the question on passage of the joint resolution and by voice vote announced the ayes had prevailed. Mr. Huffman demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
-      "date": "2025-11-18T22:44:14+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-11-18T22:44:09+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.J. Res. 131.",
-      "date": "2025-11-18T22:23:07+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate on each measure. The resolution also provides for one motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one motion to commit S.J. Res. 80.",
-      "date": "2025-11-18T22:22:52+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 879. (consideration: CR H4750-4753)",
-      "date": "2025-11-18T22:22:47+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 879 Reported to House. Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate on each measure. The resolution also provides for one motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one motion to commit S.J. Res. 80.",
-      "date": "2025-11-18T01:02:19+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-10-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Signed by President.",
+      "date": "2025-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "referral-committee"
+        "executive-signature"
       ],
       "related_entities": [],
       "_processing": {
@@ -223,11 +223,11 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-10-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Became Public Law No: 119-52.",
+      "date": "2025-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "introduction"
+        "became-law"
       ],
       "related_entities": [],
       "_processing": {

@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "date": "2025-07-24T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-07-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-07-23T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "date": "2025-07-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -341,6 +341,30 @@
       "organization_id": null
     },
     {
+      "name": "Paul Tonko",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Paul Tonko\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Diana DeGette",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Diana DeGette\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Salud O. Carbajal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Salud O. Carbajal\"}",
+      "organization_id": null
+    },
+    {
       "name": "Vicente Gonzalez",
       "classification": "primary",
       "entity_type": "person",
@@ -421,7 +445,10 @@
       "C001068",
       "H001066",
       "S001223",
-      "V000138"
+      "V000138",
+      "T000469",
+      "D000197",
+      "C001112"
     ],
     "sponsor_bioguides": [
       "G000581"

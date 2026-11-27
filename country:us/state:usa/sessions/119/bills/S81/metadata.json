@@ -21,18 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 250.",
-      "date": "2025-11-03T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-01-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
       }
     },
     {
-      "description": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.",
-      "date": "2025-11-03T05:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2025-01-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -51,8 +53,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2025-01-13T05:00:00+00:00",
+      "description": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.",
+      "date": "2025-11-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -61,12 +63,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-01-13T05:00:00+00:00",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 250.",
+      "date": "2025-11-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -111,6 +111,26 @@
     {
       "identifier": "HR 2409",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1508",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 108",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 4428",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 533",
+      "legislative_session": "117",
       "relation_type": "companion"
     }
   ],

@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
-      "date": "2026-10-14T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-10-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-27T11:21:10Z"
+        "log_file_created": "2026-10-03T05:02:15Z"
       }
     },
     {
@@ -47,15 +49,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-10-01T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
+      "date": "2026-10-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-03T05:02:15Z"
+        "log_file_created": "2026-10-27T11:21:10Z"
       }
     }
   ],
@@ -149,6 +149,14 @@
       "organization_id": null
     },
     {
+      "name": "Emily Randall",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emily Randall\"}",
+      "organization_id": null
+    },
+    {
       "name": "Herbert C. Conaway",
       "classification": "primary",
       "entity_type": "person",
@@ -199,7 +207,8 @@
       "W000808",
       "A000381",
       "V000081",
-      "C001072"
+      "C001072",
+      "R000621"
     ],
     "sponsor_bioguides": [
       "C001136"

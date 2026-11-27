@@ -21,23 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-18T13:28:30Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-18T13:28:30Z"
+        "log_file_created": "2026-09-12T12:22:59Z"
       }
     },
     {
@@ -53,15 +45,23 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-09-10T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-12T12:22:59Z"
+        "log_file_created": "2026-09-18T13:28:30Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-18T13:28:30Z"
       }
     }
   ],
@@ -72,6 +72,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Jimmy Panetta\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blake D. Moore",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Blake D. Moore\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Terri A. Sewell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Terri A. Sewell\"}",
       "organization_id": null
     },
     {
@@ -115,7 +131,9 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "P000613"
+      "P000613",
+      "M001213",
+      "S001185"
     ],
     "sponsor_bioguides": [
       "E000298"

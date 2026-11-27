@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "description": "Introduced in House",
       "date": "2025-02-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
       "date": "2025-02-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -553,6 +553,14 @@
       "organization_id": null
     },
     {
+      "name": "J. Luis Correa",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J. Luis Correa\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Thompson",
       "classification": "primary",
       "entity_type": "person",
@@ -561,7 +569,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10508",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -654,7 +668,8 @@
       "M001237",
       "V000130",
       "S001226",
-      "G000607"
+      "G000607",
+      "C001110"
     ],
     "sponsor_bioguides": [
       "T000460"

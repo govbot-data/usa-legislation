@@ -21,8 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Committee on Veterans' Affairs. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-      "date": "2025-07-30T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-02-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "date": "2025-02-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -41,22 +53,10 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Veterans' Affairs.",
-      "date": "2025-02-19T05:00:00+00:00",
+      "description": "Committee on Veterans' Affairs. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "date": "2025-07-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-02-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -90,6 +90,16 @@
     {
       "identifier": "HR 2268",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9354",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1828",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

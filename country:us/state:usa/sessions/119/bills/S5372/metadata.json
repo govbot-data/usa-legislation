@@ -1,30 +1,25 @@
 {
   "legislative_session": "119",
   "identifier": "S 5372",
-  "title": "A bill to amend title 18, United States Code, to provide for the issuance of natural lifetime injunctions for certain victims.",
+  "title": "Kayleigh\u2019s Law Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend title 18, United States Code, to provide for the issuance of natural lifetime injunctions for certain victims."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5372"
     }
   ],
   "actions": [
-    {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2026-08-07T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
-      }
-    },
     {
       "description": "Introduced in Senate",
       "date": "2026-08-07T04:00:00+00:00",
@@ -36,9 +31,27 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:13Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2026-08-07T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:13Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
+      "organization_id": null
+    },
     {
       "name": "Mike Lee",
       "classification": "primary",
@@ -48,8 +61,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 8481",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5372is/xml/BILLS-119s5372is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5372is/pdf/BILLS-119s5372is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-07",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -63,7 +98,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "M001243"
+    ],
     "sponsor_bioguides": [
       "L000577"
     ]

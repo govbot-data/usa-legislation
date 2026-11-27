@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-      "date": "2025-06-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-06-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "date": "2025-06-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"
@@ -129,6 +129,16 @@
     {
       "identifier": "HR 4362",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3666",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7131",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

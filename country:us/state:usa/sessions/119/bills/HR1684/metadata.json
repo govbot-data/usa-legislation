@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Horse Protection Act to designate additional unlawful acts under the Act, strengthen penalties for violations of the Act, improve Department of Agriculture enforcement of the Act, and for other purposes."
+      "title": "Prevent All Soring Tactics Act of 2025"
     },
     {
       "note": "",
-      "title": "Prevent All Soring Tactics Act of 2025"
+      "title": "To amend the Horse Protection Act to designate additional unlawful acts under the Act, strengthen penalties for violations of the Act, improve Department of Agriculture enforcement of the Act, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-02-27T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-02-27T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -1707,6 +1707,14 @@
       "organization_id": null
     },
     {
+      "name": "John W. Mannion",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John W. Mannion\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brian K. Fitzpatrick",
       "classification": "primary",
       "entity_type": "person",
@@ -1715,7 +1723,28 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 2295",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5441",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3090",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4004",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -1953,7 +1982,8 @@
       "W000831",
       "T000491",
       "I000056",
-      "L000560"
+      "L000560",
+      "M001231"
     ],
     "sponsor_bioguides": [
       "F000466"

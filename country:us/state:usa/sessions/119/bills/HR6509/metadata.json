@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -195,6 +195,22 @@
       "organization_id": null
     },
     {
+      "name": "Donald G. Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald G. Davis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Derrick Van Orden",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Derrick Van Orden\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rudy Yakym",
       "classification": "primary",
       "entity_type": "person",
@@ -258,7 +274,9 @@
       "M001233",
       "E000246",
       "M001214",
-      "S001188"
+      "S001188",
+      "D000230",
+      "V000135"
     ],
     "sponsor_bioguides": [
       "Y000067"

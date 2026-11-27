@@ -25,21 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2025-08-01T14:02:14+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2025-08-01T14:02:04+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-05-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -47,8 +37,8 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-08-01T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2025-05-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -57,8 +47,28 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S4796; text: CR S4797)",
-      "date": "2025-07-29T04:00:00+00:00",
+      "description": "Committee on the Judiciary. Ordered to be reported without amendment favorably.",
+      "date": "2025-05-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Committee on the Judiciary. Reported by Senator Grassley without amendment. Without written report.",
+      "date": "2025-05-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 84.",
+      "date": "2025-05-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -79,8 +89,8 @@
       }
     },
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 84.",
-      "date": "2025-05-20T04:00:00+00:00",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S4796; text: CR S4797)",
+      "date": "2025-07-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -89,8 +99,8 @@
       }
     },
     {
-      "description": "Committee on the Judiciary. Reported by Senator Grassley without amendment. Without written report.",
-      "date": "2025-05-20T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-08-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -99,32 +109,22 @@
       }
     },
     {
-      "description": "Committee on the Judiciary. Ordered to be reported without amendment favorably.",
-      "date": "2025-05-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2025-05-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-05-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2025-08-01T14:02:04+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2025-08-01T14:02:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"

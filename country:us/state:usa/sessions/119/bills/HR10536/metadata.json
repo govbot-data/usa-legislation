@@ -1,32 +1,25 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10536",
-  "title": "To direct the Administrator of the National Oceanic and Atmospheric Administration to study the impacts of the dumping of certain waste in the San Pedro Basin, and for other purposes.",
+  "title": "Ocean Protection and DDT Reduction Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To direct the Administrator of the National Oceanic and Atmospheric Administration to study the impacts of the dumping of certain waste in the San Pedro Basin, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10536"
     }
   ],
   "actions": [
-    {
-      "description": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2026-09-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-25T11:01:23Z"
-      }
-    },
     {
       "description": "Introduced in House",
       "date": "2026-09-24T04:00:00+00:00",
@@ -38,9 +31,29 @@
       "_processing": {
         "log_file_created": "2026-09-25T11:01:23Z"
       }
+    },
+    {
+      "description": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-25T11:01:23Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Ted Lieu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ted Lieu\"}",
+      "organization_id": null
+    },
     {
       "name": "Salud O. Carbajal",
       "classification": "primary",
@@ -50,8 +63,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "S 5563",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10536ih/xml/BILLS-119hr10536ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10536ih/pdf/BILLS-119hr10536ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-24",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -65,7 +100,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "L000582"
+    ],
     "sponsor_bioguides": [
       "C001112"
     ]

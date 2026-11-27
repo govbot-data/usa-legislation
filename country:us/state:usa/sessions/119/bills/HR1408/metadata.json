@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Introduced in House",
       "date": "2025-02-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2025-02-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -103,6 +103,14 @@
       "organization_id": null
     },
     {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sharice Davids",
       "classification": "primary",
       "entity_type": "person",
@@ -149,7 +157,8 @@
       "S001225",
       "C001112",
       "N000147",
-      "A000381"
+      "A000381",
+      "G000606"
     ],
     "sponsor_bioguides": [
       "D000629"

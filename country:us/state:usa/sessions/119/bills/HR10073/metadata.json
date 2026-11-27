@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10073",
-  "title": "To assist in the conservation of critically endangered species in foreign countries, and for other purposes.",
+  "title": "Critically Endangered Animals Conservation Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To assist in the conservation of critically endangered species in foreign countries, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10073"
@@ -16,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Natural Resources.",
+      "description": "Introduced in House",
       "date": "2026-08-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Natural Resources.",
       "date": "2026-08-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -74,6 +79,30 @@
       "organization_id": null
     },
     {
+      "name": "Kevin Mullin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin Mullin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Frank Pallone",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frank Pallone\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Salud O. Carbajal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Salud O. Carbajal\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jared Huffman",
       "classification": "primary",
       "entity_type": "person",
@@ -82,8 +111,35 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 1569",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10219",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10073ih/xml/BILLS-119hr10073ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10073ih/pdf/BILLS-119hr10073ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -101,7 +157,10 @@
       "B001260",
       "F000466",
       "C001117",
-      "K000391"
+      "K000391",
+      "M001225",
+      "P000034",
+      "C001112"
     ],
     "sponsor_bioguides": [
       "H001068"

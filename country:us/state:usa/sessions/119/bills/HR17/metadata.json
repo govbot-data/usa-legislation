@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "description": "Introduced in House",
       "date": "2025-03-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2025-03-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -1807,6 +1807,14 @@
       "organization_id": null
     },
     {
+      "name": "Everton Blair",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Everton Blair\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rosa L. DeLauro",
       "classification": "primary",
       "entity_type": "person",
@@ -1819,6 +1827,16 @@
     {
       "identifier": "HR 2219",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 17",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -2072,7 +2090,8 @@
       "W000831",
       "G000606",
       "M001245",
-      "M001246"
+      "M001246",
+      "B001328"
     ],
     "sponsor_bioguides": [
       "D000216"

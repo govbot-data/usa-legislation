@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Submitted in House",
       "date": "2025-10-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-10-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -55,6 +55,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Nick LaLota\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Lawler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Lawler\"}",
       "organization_id": null
     },
     {
@@ -99,7 +107,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "G000583",
-      "L000598"
+      "L000598",
+      "L000599"
     ],
     "sponsor_bioguides": [
       "G000597"

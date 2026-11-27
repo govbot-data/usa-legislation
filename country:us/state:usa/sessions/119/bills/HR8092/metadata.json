@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Sponsor introductory remarks on measure. (CR H3080)",
-      "date": "2026-04-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2026-03-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:08Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-26T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "description": "Sponsor introductory remarks on measure. (CR H3080)",
+      "date": "2026-04-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:08Z"
@@ -441,6 +441,38 @@
       "organization_id": null
     },
     {
+      "name": "Steven Horsford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steven Horsford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Val T. Hoyle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Val T. Hoyle\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sean Casten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sean Casten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Troy Downing",
       "classification": "primary",
       "entity_type": "person",
@@ -528,7 +560,11 @@
       "M001236",
       "G000606",
       "W000804",
-      "H001081"
+      "H001081",
+      "H001066",
+      "L000397",
+      "H001094",
+      "C001117"
     ],
     "sponsor_bioguides": [
       "D000634"

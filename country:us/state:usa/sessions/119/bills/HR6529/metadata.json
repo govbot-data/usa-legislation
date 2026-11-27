@@ -21,38 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported by the Yeas and Nays: 44 - 0.",
-      "date": "2026-07-21T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:06Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-07-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:06Z"
-      }
-    },
-    {
-      "description": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
-      "date": "2026-06-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
       }
     },
     {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2026-06-24T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Energy.",
+      "date": "2025-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -73,8 +55,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Energy.",
-      "date": "2025-12-09T05:00:00+00:00",
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -83,15 +65,33 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-09T05:00:00+00:00",
+      "description": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
+      "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:06Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by the Yeas and Nays: 44 - 0.",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:06Z"
       }
     }
   ],
@@ -249,6 +249,54 @@
       "organization_id": null
     },
     {
+      "name": "Henry Cuellar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Henry Cuellar\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Suzan K. DelBene",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Suzan K. DelBene\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Shontel M. Brown",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shontel M. Brown\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Val T. Hoyle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Val T. Hoyle\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jennifer L. McClellan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jennifer L. McClellan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jim Costa",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Costa\"}",
+      "organization_id": null
+    },
+    {
       "name": "Greg Landsman",
       "classification": "primary",
       "entity_type": "person",
@@ -275,7 +323,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 6529, Protecting Families from AI Data Center Energy Costs Act",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62767",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -307,7 +367,13 @@
       "S001156",
       "D000623",
       "V000138",
-      "G000568"
+      "G000568",
+      "C001063",
+      "D000617",
+      "B001313",
+      "H001094",
+      "M001227",
+      "C001059"
     ],
     "sponsor_bioguides": [
       "L000601"

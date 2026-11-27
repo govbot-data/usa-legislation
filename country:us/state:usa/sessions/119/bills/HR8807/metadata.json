@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2026-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -583,6 +583,14 @@
       "organization_id": null
     },
     {
+      "name": "Troy A. Carter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Troy A. Carter\"}",
+      "organization_id": null
+    },
+    {
       "name": "Lauren Underwood",
       "classification": "primary",
       "entity_type": "person",
@@ -599,6 +607,11 @@
     },
     {
       "identifier": "S 4550",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5283",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -700,7 +713,8 @@
       "W000788",
       "T000469",
       "T000474",
-      "M000687"
+      "M000687",
+      "C001125"
     ],
     "sponsor_bioguides": [
       "U000040"

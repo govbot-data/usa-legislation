@@ -16,6 +16,16 @@
   ],
   "actions": [
     {
+      "description": "Submitted in House",
+      "date": "2025-01-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-02T12:51:10Z"
+      }
+    },
+    {
       "description": "Referred to the House Committee on Oversight and Government Reform.",
       "date": "2025-01-24T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -25,16 +35,6 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2025-01-24T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-02T12:51:10Z"
       }
     }
   ],
@@ -320,6 +320,22 @@
       "organization_id": null
     },
     {
+      "name": "Jason Crow",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jason Crow\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adam Smith",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam Smith\"}",
+      "organization_id": null
+    },
+    {
       "name": "Shri Thanedar",
       "classification": "primary",
       "entity_type": "person",
@@ -394,7 +410,9 @@
       "K000389",
       "D000530",
       "J000310",
-      "O000176"
+      "O000176",
+      "C001121",
+      "S000510"
     ],
     "sponsor_bioguides": [
       "T000488"

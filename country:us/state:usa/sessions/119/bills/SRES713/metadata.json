@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Foreign Relations. (text: CR S2176-2177)",
+      "description": "Submitted in Senate",
       "date": "2026-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -26,7 +26,7 @@
       }
     },
     {
-      "description": "Submitted in Senate",
+      "description": "Referred to the Committee on Foreign Relations. (text: CR S2176-2177)",
       "date": "2026-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -54,7 +54,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SRES 460",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

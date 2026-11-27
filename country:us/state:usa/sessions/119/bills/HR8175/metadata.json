@@ -16,11 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Armed Services.",
+      "description": "Introduced in House",
       "date": "2026-04-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +28,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Armed Services.",
       "date": "2026-04-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -338,6 +338,22 @@
       "organization_id": null
     },
     {
+      "name": "Suzanne Bonamici",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Suzanne Bonamici\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
       "name": "Chrissy Houlahan",
       "classification": "primary",
       "entity_type": "person",
@@ -346,7 +362,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5189",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -414,7 +436,9 @@
       "K000389",
       "M001196",
       "L000560",
-      "C001136"
+      "C001136",
+      "B001278",
+      "L000397"
     ],
     "sponsor_bioguides": [
       "H001085"

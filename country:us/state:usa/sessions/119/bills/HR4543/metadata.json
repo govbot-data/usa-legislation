@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-07-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-07-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -279,6 +279,14 @@
       "organization_id": null
     },
     {
+      "name": "Jahana Hayes",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jahana Hayes\"}",
+      "organization_id": null
+    },
+    {
       "name": "Maxine Waters",
       "classification": "primary",
       "entity_type": "person",
@@ -347,7 +355,8 @@
       "H001103",
       "T000482",
       "M001237",
-      "M001238"
+      "M001238",
+      "H001081"
     ],
     "sponsor_bioguides": [
       "W000187"

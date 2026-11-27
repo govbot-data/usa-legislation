@@ -21,9 +21,43 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2026-05-21T20:14:11+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2026-05-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:16Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2452-2454; text: CR S2452-2454)",
+      "date": "2026-05-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:16Z"
+      }
+    },
+    {
+      "description": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2452-2454; text: CR S2452-2454)",
+      "date": "2026-05-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:16Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-05-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -43,44 +77,10 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Held at the desk.",
+      "date": "2026-05-21T20:14:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
-      }
-    },
-    {
-      "description": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2452-2454; text: CR S2452-2454)",
-      "date": "2026-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2452-2454; text: CR S2452-2454)",
-      "date": "2026-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2026-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"

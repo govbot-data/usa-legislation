@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Introduced in House",
       "date": "2025-10-28T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2025-10-28T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -1071,6 +1071,14 @@
       "organization_id": null
     },
     {
+      "name": "Joe Neguse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Neguse\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Thompson",
       "classification": "primary",
       "entity_type": "person",
@@ -1244,7 +1252,8 @@
       "R000606",
       "D000631",
       "K000391",
-      "B001318"
+      "B001318",
+      "N000191"
     ],
     "sponsor_bioguides": [
       "T000460"

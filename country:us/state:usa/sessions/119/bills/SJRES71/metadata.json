@@ -16,8 +16,20 @@
   ],
   "actions": [
     {
-      "description": "Failed of passage in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 554.",
-      "date": "2025-10-08T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-07-31T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "date": "2025-07-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -26,7 +38,7 @@
       }
     },
     {
-      "description": "Failed of passage/not agreed to in Senate: Failed of passage in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 554.",
+      "description": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
       "date": "2025-10-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -46,7 +58,7 @@
       }
     },
     {
-      "description": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+      "description": "Failed of passage/not agreed to in Senate: Failed of passage in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 554.",
       "date": "2025-10-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -56,22 +68,10 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2025-07-31T04:00:00+00:00",
+      "description": "Failed of passage in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 554.",
+      "date": "2025-10-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-07-31T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"

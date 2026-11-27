@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Certified Help Options in Claims Expertise for Veterans Act of 2025"
+      "title": "To amend title 38, United States Code, to allow for certain fee agreements for services rendered in the preparation, presentation, and prosecution of initial claims and supplemental claims for benefits under laws administered by the Secretary of Veterans Affairs, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to allow for certain fee agreements for services rendered in the preparation, presentation, and prosecution of initial claims and supplemental claims for benefits under laws administered by the Secretary of Veterans Affairs, and for other purposes."
+      "title": "Certified Help Options in Claims Expertise for Veterans Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,20 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported by the Yeas and Nays: 12 - 11.",
-      "date": "2025-05-06T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-05-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-05-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -57,12 +49,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-05-01T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-05-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by the Yeas and Nays: 12 - 11.",
+      "date": "2025-05-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -543,6 +543,22 @@
       "organization_id": null
     },
     {
+      "name": "Paul A. Gosar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Paul A. Gosar\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ronny Jackson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ronny Jackson\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jack Bergman",
       "classification": "primary",
       "entity_type": "person",
@@ -653,7 +669,9 @@
       "B001291",
       "M001224",
       "T000165",
-      "P000622"
+      "P000622",
+      "G000565",
+      "J000304"
     ],
     "sponsor_bioguides": [
       "B001301"

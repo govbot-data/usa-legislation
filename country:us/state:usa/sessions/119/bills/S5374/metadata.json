@@ -16,23 +16,15 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
-      "date": "2026-09-30T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-08-07T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-03T05:02:18Z"
-      }
-    },
-    {
-      "description": "Committee on Energy and Natural Resources. Hearings held.",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-17T13:14:40Z"
+        "log_file_created": "2026-08-09T06:21:08Z"
       }
     },
     {
@@ -46,15 +38,23 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-08-07T04:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources. Hearings held.",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:08Z"
+        "log_file_created": "2026-09-17T13:14:40Z"
+      }
+    },
+    {
+      "description": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+      "date": "2026-09-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:18Z"
       }
     }
   ],
@@ -100,7 +100,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: S. 5374, a bill to facilitate the conveyance of certain land in Bonners Ferry, Idaho, platted under section 2387 of the Revised Statutes, and for other purposes",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62919",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

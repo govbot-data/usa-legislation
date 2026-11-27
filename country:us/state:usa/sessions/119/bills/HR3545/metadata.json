@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Fair Labor Standards Act of 1938 to expand working hours for employees between the ages of 14 and 16 years during periods in which schools are in session, and for other purposes."
+      "title": "Teenagers Earning Everyday Necessary Skills Act"
     },
     {
       "note": "",
-      "title": "Teenagers Earning Everyday Necessary Skills Act"
+      "title": "To amend the Fair Labor Standards Act of 1938 to expand working hours for employees between the ages of 14 and 16 years during periods in which schools are in session, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Education and Workforce.",
+      "description": "Introduced in House",
       "date": "2025-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Education and Workforce.",
       "date": "2025-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -64,6 +64,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Tracey Mann\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Glenn Grothman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Glenn Grothman\"}",
       "organization_id": null
     },
     {
@@ -108,7 +116,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "N000026",
-      "M000871"
+      "M000871",
+      "G000576"
     ],
     "sponsor_bioguides": [
       "J000301"

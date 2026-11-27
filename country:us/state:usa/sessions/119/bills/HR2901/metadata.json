@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+      "description": "Introduced in House",
       "date": "2025-04-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
       "date": "2025-04-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -137,6 +137,14 @@
       "organization_id": null
     },
     {
+      "name": "Lizzie Fletcher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lizzie Fletcher\"}",
+      "organization_id": null
+    },
+    {
       "name": "Bennie G. Thompson",
       "classification": "primary",
       "entity_type": "person",
@@ -186,7 +194,8 @@
       "M001229",
       "H001103",
       "C001125",
-      "G000598"
+      "G000598",
+      "F000468"
     ],
     "sponsor_bioguides": [
       "T000193"

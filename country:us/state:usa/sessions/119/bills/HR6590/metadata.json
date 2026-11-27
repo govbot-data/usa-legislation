@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Sponsor introductory remarks on measure. (CR H5805)",
-      "date": "2025-12-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-10T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "description": "Sponsor introductory remarks on measure. (CR H5805)",
+      "date": "2025-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -62,6 +62,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Jefferson Van Drew\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James Gallagher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Gallagher\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
       "organization_id": null
     },
     {
@@ -105,7 +121,9 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "V000133"
+      "V000133",
+      "G000607",
+      "V000138"
     ],
     "sponsor_bioguides": [
       "R000622"

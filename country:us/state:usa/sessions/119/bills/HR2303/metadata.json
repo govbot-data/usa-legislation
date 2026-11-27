@@ -21,40 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee Hearings Held",
-      "date": "2026-05-20T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-03-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2025-04-09T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2025-04-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
-      "date": "2025-04-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -73,12 +45,40 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-03-24T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
+      "date": "2025-04-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2025-04-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2025-04-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Committee Hearings Held",
+      "date": "2026-05-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -100,6 +100,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Steve Cohen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
       "organization_id": null
     },
     {
@@ -144,7 +152,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "B001257",
-      "C001068"
+      "C001068",
+      "V000138"
     ],
     "sponsor_bioguides": [
       "M001220"

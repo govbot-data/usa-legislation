@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Submitted in House",
       "date": "2025-06-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2025-06-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -106,6 +106,14 @@
       "organization_id": null
     },
     {
+      "name": "Sarah McBride",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah McBride\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christopher H. Smith",
       "classification": "primary",
       "entity_type": "person",
@@ -153,7 +161,8 @@
       "J000307",
       "M001218",
       "K000398",
-      "B001257"
+      "B001257",
+      "M001238"
     ],
     "sponsor_bioguides": [
       "S000522"

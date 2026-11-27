@@ -16,11 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Oversight and Government Reform.",
+      "description": "Introduced in House",
       "date": "2026-05-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +28,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Oversight and Government Reform.",
       "date": "2026-05-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -90,6 +90,30 @@
       "organization_id": null
     },
     {
+      "name": "Kevin Mullin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin Mullin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Flood",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Flood\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brad Finstad",
       "classification": "primary",
       "entity_type": "person",
@@ -135,7 +159,10 @@
       "F000470",
       "M001234",
       "C001119",
-      "M001143"
+      "M001143",
+      "M001225",
+      "M001241",
+      "F000474"
     ],
     "sponsor_bioguides": [
       "F000475"

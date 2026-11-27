@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Water Resources and Environment.",
+      "description": "Introduced in House",
       "date": "2025-02-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Subcommittee on Water Resources and Environment.",
       "date": "2025-02-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -265,6 +265,38 @@
       "organization_id": null
     },
     {
+      "name": "Bill Huizenga",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill Huizenga\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brian Babin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brian Babin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Stephen F. Lynch",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stephen F. Lynch\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Bost",
       "classification": "primary",
       "entity_type": "person",
@@ -277,6 +309,11 @@
     {
       "identifier": "S 570",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2928",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -336,7 +373,11 @@
       "P000622",
       "M001234",
       "G000597",
-      "B001327"
+      "B001327",
+      "H001058",
+      "G000583",
+      "B001291",
+      "L000562"
     ],
     "sponsor_bioguides": [
       "B001295"

@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Introduced in House",
       "date": "2026-03-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2026-03-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -119,6 +119,14 @@
       "organization_id": null
     },
     {
+      "name": "Shri Thanedar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shri Thanedar\"}",
+      "organization_id": null
+    },
+    {
       "name": "J. Luis Correa",
       "classification": "primary",
       "entity_type": "person",
@@ -173,7 +181,8 @@
       "L000397",
       "B001285",
       "G000606",
-      "C001125"
+      "C001125",
+      "T000488"
     ],
     "sponsor_bioguides": [
       "C001110"

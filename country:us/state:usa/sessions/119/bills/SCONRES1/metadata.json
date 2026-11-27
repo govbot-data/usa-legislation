@@ -16,29 +16,21 @@
   ],
   "actions": [
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-01-03T23:21:55+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "description": "Introduced in Senate",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
       }
     },
     {
-      "description": "On agreeing to the resolution Agreed to without objection.",
-      "date": "2025-01-03T23:21:21+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to without objection.",
-      "date": "2025-01-03T23:21:21+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "passage"
       ],
@@ -48,17 +40,7 @@
       }
     },
     {
-      "description": "Considered as privileged matter.",
-      "date": "2025-01-03T23:21:20+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
-      }
-    },
-    {
-      "description": "Message on Senate action sent to the House.",
+      "description": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S7; text: CR S7)",
       "date": "2025-01-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -80,7 +62,7 @@
       }
     },
     {
-      "description": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S7; text: CR S7)",
+      "description": "Message on Senate action sent to the House.",
       "date": "2025-01-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -90,9 +72,19 @@
       }
     },
     {
-      "description": "Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Considered as privileged matter.",
+      "date": "2025-01-03T23:21:20+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to without objection.",
+      "date": "2025-01-03T23:21:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "passage"
       ],
@@ -102,12 +94,20 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "description": "On agreeing to the resolution Agreed to without objection.",
+      "date": "2025-01-03T23:21:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-01-03T23:21:55+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"

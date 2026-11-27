@@ -16,31 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-12-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S8517)",
-      "date": "2025-12-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment by Unanimous Consent.",
-      "date": "2025-12-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Submitted in House",
+      "date": "2025-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -48,18 +28,20 @@
       }
     },
     {
-      "description": "Received in the Senate.",
-      "date": "2025-12-01T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Referred to the House Committee on House Administration.",
+      "date": "2025-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-11-20T22:41:38+00:00",
+      "description": "Mr. Steil asked unanimous consent to discharge from committee and consider.",
+      "date": "2025-11-20T22:40:58+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -68,8 +50,18 @@
       }
     },
     {
-      "description": "On agreeing to the resolution Agreed to without objection. (text: CR H4851)",
-      "date": "2025-11-20T22:41:35+00:00",
+      "description": "Committee on House Administration discharged.",
+      "date": "2025-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Considered by unanimous consent. (consideration: CR H4851)",
+      "date": "2025-11-20T22:41:32+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -90,8 +82,8 @@
       }
     },
     {
-      "description": "Considered by unanimous consent. (consideration: CR H4851)",
-      "date": "2025-11-20T22:41:32+00:00",
+      "description": "On agreeing to the resolution Agreed to without objection. (text: CR H4851)",
+      "date": "2025-11-20T22:41:35+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -100,8 +92,8 @@
       }
     },
     {
-      "description": "Committee on House Administration discharged.",
-      "date": "2025-11-20T05:00:00+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-11-20T22:41:38+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -110,9 +102,9 @@
       }
     },
     {
-      "description": "Mr. Steil asked unanimous consent to discharge from committee and consider.",
-      "date": "2025-11-20T22:40:58+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate.",
+      "date": "2025-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -120,11 +112,11 @@
       }
     },
     {
-      "description": "Referred to the House Committee on House Administration.",
-      "date": "2025-11-18T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment by Unanimous Consent.",
+      "date": "2025-12-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -132,12 +124,20 @@
       }
     },
     {
-      "description": "Submitted in House",
-      "date": "2025-11-18T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "description": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S8517)",
+      "date": "2025-12-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-12-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"

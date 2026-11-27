@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Veterans' Affairs. (text: CR S3534)",
-      "date": "2025-06-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-06-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Veterans' Affairs. (text: CR S3534)",
+      "date": "2025-06-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
@@ -73,6 +73,16 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "S 2043",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1040",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
     {
       "identifier": "HR 3855",
       "legislative_session": "119",

@@ -21,20 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
-      "date": "2026-01-13T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-12-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
-      "date": "2026-01-13T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -53,12 +45,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-10T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+      "date": "2026-01-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
+      "date": "2026-01-13T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -88,6 +88,30 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rosa L. DeLauro",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rosa L. DeLauro\"}",
       "organization_id": null
     },
     {
@@ -139,7 +163,10 @@
     "cosponsor_bioguides": [
       "V000135",
       "H001081",
-      "L000397"
+      "L000397",
+      "V000138",
+      "N000147",
+      "D000216"
     ],
     "sponsor_bioguides": [
       "S001226"

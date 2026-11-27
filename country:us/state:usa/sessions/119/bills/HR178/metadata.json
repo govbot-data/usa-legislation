@@ -16,40 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-429, Part I.",
-      "date": "2026-01-08T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported (Amended) by Voice Vote.",
-      "date": "2025-07-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-07-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
-      "date": "2025-02-07T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -68,12 +40,40 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-03T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "date": "2025-02-07T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-07-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by Voice Vote.",
+      "date": "2025-07-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-429, Part I.",
+      "date": "2026-01-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -162,7 +162,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 934",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

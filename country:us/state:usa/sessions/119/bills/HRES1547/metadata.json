@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HRES 1547",
-  "title": "Recognizing the importance of diapers to infant health and family well- being, and expressing support for the designation of the week of September 14-20, 2026, as \"National Diaper Need Awareness Week\".",
+  "title": "Recognizing the importance of diapers to infant health and family well-being, and expressing support for the designation of the week of September 14-20, 2026, as \"National Diaper Need Awareness Week\".",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Oversight and Government Reform.",
+      "description": "Submitted in House",
       "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Oversight and Government Reform.",
       "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -58,6 +58,14 @@
       "organization_id": null
     },
     {
+      "name": "Rashida Tlaib",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rashida Tlaib\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rosa L. DeLauro",
       "classification": "primary",
       "entity_type": "person",
@@ -66,8 +74,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HRES 736",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1547ih/xml/BILLS-119hres1547ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1547ih/pdf/BILLS-119hres1547ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -83,7 +113,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "W000822",
-      "F000477"
+      "F000477",
+      "T000481"
     ],
     "sponsor_bioguides": [
       "D000216"

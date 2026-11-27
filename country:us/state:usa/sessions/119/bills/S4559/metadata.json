@@ -21,16 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2026-05-18T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-05-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -41,9 +31,27 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "date": "2026-05-18T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Tammy Duckworth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tammy Duckworth\"}",
+      "organization_id": null
+    },
     {
       "name": "Adam B. Schiff",
       "classification": "primary",
@@ -53,7 +61,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10579",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",
@@ -84,7 +98,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "D000622"
+    ],
     "sponsor_bioguides": [
       "S001150"
     ]

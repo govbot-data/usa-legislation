@@ -21,40 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 618.",
-      "date": "2026-06-24T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-04-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-712.",
-      "date": "2026-06-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by the Yeas and Nays: 27 - 24.",
-      "date": "2026-04-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-04-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -73,12 +45,40 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-04-15T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-04-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by the Yeas and Nays: 27 - 24.",
+      "date": "2026-04-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-712.",
+      "date": "2026-06-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 618.",
+      "date": "2026-06-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -166,6 +166,17 @@
     }
   ],
   "documents": [
+    {
+      "note": "CBO: H.R. 8286, Protecting Americans\u2019 Retirement Savings From Politics Act",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62920",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "H. Rept. 119-712",
       "links": [

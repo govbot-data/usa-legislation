@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 3618",
-  "title": "No Fentanyl on Social Media Act",
+  "title": "No Fentanyl on Social Media Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -12,6 +12,10 @@
     {
       "note": "",
       "title": "A bill to require the Federal Trade Commission to submit to Congress a report on the ability of minors to access fentanyl through social media platforms, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "No Fentanyl on Social Media Act"
     }
   ],
   "other_identifiers": [
@@ -21,30 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 561.",
-      "date": "2026-09-14T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-01-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:50Z"
-      }
-    },
-    {
-      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with amendments. With written report No. 119-142.",
-      "date": "2026-09-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:50Z"
-      }
-    },
-    {
-      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with amendments favorably.",
-      "date": "2026-04-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"
@@ -61,15 +47,33 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-01-13T05:00:00+00:00",
+      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with amendments favorably.",
+      "date": "2026-04-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with amendments. With written report No. 119-142.",
+      "date": "2026-09-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:50Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 561.",
+      "date": "2026-09-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:50Z"
       }
     }
   ],
@@ -115,6 +119,14 @@
       "organization_id": null
     },
     {
+      "name": "Ashley Moody",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ashley Moody\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jon Husted",
       "classification": "primary",
       "entity_type": "person",
@@ -131,6 +143,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Reported to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3618rs/xml/BILLS-119s3618rs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3618rs/pdf/BILLS-119s3618rs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-14",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [
@@ -158,6 +185,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S. Rept. 119-142",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/srpt142/CRPT-119srpt142.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -177,7 +215,8 @@
       "B001303",
       "C001075",
       "M001242",
-      "M001243"
+      "M001243",
+      "M001244"
     ],
     "sponsor_bioguides": [
       "H001104"

@@ -21,18 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2025-12-17T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-05-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-12-16T22:06:13+00:00",
+      "description": "Referred to the House Committee on Energy and Commerce.",
+      "date": "2025-05-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Energy.",
+      "date": "2025-06-03T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -41,8 +55,168 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 222 - 202 (Roll no. 342). (text: CR H5927-5928)",
-      "date": "2025-12-16T22:06:10+00:00",
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2025-06-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Forwarded by Subcommittee to Full Committee by the Yeas and Nays: 15 - 14.",
+      "date": "2025-06-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-06-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by the Yeas and Nays: 25 - 21.",
+      "date": "2025-06-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Reported by the Committee on Energy and Commerce. H. Rept. 119-307.",
+      "date": "2025-09-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 261.",
+      "date": "2025-09-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Supplemental report filed by the Committee on Energy and Commerce, H. Rept. 119-307, Part II.",
+      "date": "2025-11-25T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 951 Reported to House. Rule provides for consideration of H.R. 4776, H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632 and H.R. 4371. The resolution provides for consideration of H.R. 4776, under a structured rule and H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632, and H.R. 4371 under a closed rule. The resolution provides one motion to recommit on each bill.",
+      "date": "2025-12-16T14:59:03+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 951. (consideration: CR H5927-5933)",
+      "date": "2025-12-16T20:26:15+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of H.R. 4776, H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632 and H.R. 4371. The resolution provides for consideration of H.R. 4776, under a structured rule and H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632, and H.R. 4371 under a closed rule. The resolution provides one motion to recommit on each bill.",
+      "date": "2025-12-16T20:26:20+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 3632.",
+      "date": "2025-12-16T20:27:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-12-16T21:13:03+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Ms. Scholten moved to recommit to the Committee on Energy and Commerce. (text: CR H5933)",
+      "date": "2025-12-16T21:13:37+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
+      "date": "2025-12-16T21:13:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate H.R. 3632, the Chair put the question on motion to recommit and announced the noes had prevailed. Ms. Scholten demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "date": "2025-12-16T21:14:07+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H5934-5935)",
+      "date": "2025-12-16T21:54:01+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:04Z"
+      }
+    },
+    {
+      "description": "On motion to recommit Failed by the Yeas and Nays: 207 - 218 (Roll no. 341).",
+      "date": "2025-12-16T21:59:33+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -63,8 +237,8 @@
       }
     },
     {
-      "description": "On motion to recommit Failed by the Yeas and Nays: 207 - 218 (Roll no. 341).",
-      "date": "2025-12-16T21:59:33+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 222 - 202 (Roll no. 342). (text: CR H5927-5928)",
+      "date": "2025-12-16T22:06:10+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -73,8 +247,8 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H5934-5935)",
-      "date": "2025-12-16T21:54:01+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-12-16T22:06:13+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -83,184 +257,10 @@
       }
     },
     {
-      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate H.R. 3632, the Chair put the question on motion to recommit and announced the noes had prevailed. Ms. Scholten demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
-      "date": "2025-12-16T21:14:07+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "date": "2025-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
-      "date": "2025-12-16T21:13:52+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Ms. Scholten moved to recommit to the Committee on Energy and Commerce. (text: CR H5933)",
-      "date": "2025-12-16T21:13:37+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-12-16T21:13:03+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 3632.",
-      "date": "2025-12-16T20:27:10+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of H.R. 4776, H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632 and H.R. 4371. The resolution provides for consideration of H.R. 4776, under a structured rule and H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632, and H.R. 4371 under a closed rule. The resolution provides one motion to recommit on each bill.",
-      "date": "2025-12-16T20:26:20+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 951. (consideration: CR H5927-5933)",
-      "date": "2025-12-16T20:26:15+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 951 Reported to House. Rule provides for consideration of H.R. 4776, H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632 and H.R. 4371. The resolution provides for consideration of H.R. 4776, under a structured rule and H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632, and H.R. 4371 under a closed rule. The resolution provides one motion to recommit on each bill.",
-      "date": "2025-12-16T14:59:03+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Supplemental report filed by the Committee on Energy and Commerce, H. Rept. 119-307, Part II.",
-      "date": "2025-11-25T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 261.",
-      "date": "2025-09-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Reported by the Committee on Energy and Commerce. H. Rept. 119-307.",
-      "date": "2025-09-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by the Yeas and Nays: 25 - 21.",
-      "date": "2025-06-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-06-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Forwarded by Subcommittee to Full Committee by the Yeas and Nays: 15 - 14.",
-      "date": "2025-06-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2025-06-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Energy.",
-      "date": "2025-06-03T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Energy and Commerce.",
-      "date": "2025-05-29T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-05-29T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -379,6 +379,28 @@
     }
   ],
   "documents": [
+    {
+      "note": "House Rules Committee Amendment 1 - Castor (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/FL_HR3632_01_xml251215133709115.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Castor (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/FL_HR3632_02_xml251215133758709.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "CBO: H.R. 3632, Power Plant Reliability Act of 2025",
       "links": [

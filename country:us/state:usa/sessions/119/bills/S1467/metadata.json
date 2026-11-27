@@ -21,21 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2025-06-17T15:02:25+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2025-06-17T15:02:14+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-04-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -43,7 +33,17 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (text: CR S3395-3396)",
+      "description": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S2567)",
+      "date": "2025-04-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent. (consideration: CR S3395-3396)",
       "date": "2025-06-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -65,7 +65,7 @@
       }
     },
     {
-      "description": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent. (consideration: CR S3395-3396)",
+      "description": "Passed Senate without amendment by Unanimous Consent. (text: CR S3395-3396)",
       "date": "2025-06-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -75,22 +75,22 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S2567)",
-      "date": "2025-04-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Received in the House.",
+      "date": "2025-06-17T15:02:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-04-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "description": "Held at the desk.",
+      "date": "2025-06-17T15:02:25+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"

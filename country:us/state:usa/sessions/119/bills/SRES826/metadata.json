@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Commerce, Science, and Transportation. (text: CR S4393)",
+      "description": "Submitted in Senate",
       "date": "2026-07-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -26,7 +26,7 @@
       }
     },
     {
-      "description": "Submitted in Senate",
+      "description": "Referred to the Committee on Commerce, Science, and Transportation. (text: CR S4393)",
       "date": "2026-07-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -102,6 +102,14 @@
       "organization_id": null
     },
     {
+      "name": "James Lankford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Lankford\"}",
+      "organization_id": null
+    },
+    {
       "name": "James E. Risch",
       "classification": "primary",
       "entity_type": "person",
@@ -110,7 +118,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SRES 342",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",
@@ -149,7 +163,8 @@
       "B001305",
       "C000880",
       "C001056",
-      "R000618"
+      "R000618",
+      "L000575"
     ],
     "sponsor_bioguides": [
       "R000584"

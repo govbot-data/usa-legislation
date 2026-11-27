@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Submitted in House",
       "date": "2026-09-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-22T10:39:33Z"
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-09-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-22T10:39:33Z"
@@ -176,6 +176,14 @@
       "organization_id": null
     },
     {
+      "name": "Emily Randall",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emily Randall\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nanette Diaz Barrag\u00e1n",
       "classification": "primary",
       "entity_type": "person",
@@ -184,7 +192,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HRES 757",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -232,7 +246,8 @@
       "T000472",
       "T000474",
       "T000482",
-      "V000081"
+      "V000081",
+      "R000621"
     ],
     "sponsor_bioguides": [
       "B001300"

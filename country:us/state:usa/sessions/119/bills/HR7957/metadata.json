@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Natural Resources.",
+      "description": "Introduced in House",
       "date": "2026-03-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Natural Resources.",
       "date": "2026-03-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -231,6 +231,22 @@
       "organization_id": null
     },
     {
+      "name": "Delia C. Ramirez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Delia C. Ramirez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sylvia R. Garcia",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sylvia R. Garcia\"}",
+      "organization_id": null
+    },
+    {
       "name": "Adelita S. Grijalva",
       "classification": "primary",
       "entity_type": "person",
@@ -293,7 +309,9 @@
       "T000491",
       "C001123",
       "S001145",
-      "L000397"
+      "L000397",
+      "R000617",
+      "G000587"
     ],
     "sponsor_bioguides": [
       "G000606"

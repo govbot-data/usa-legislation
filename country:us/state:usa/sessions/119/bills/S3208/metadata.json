@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Foreign Relations.",
-      "date": "2025-11-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Foreign Relations.",
+      "date": "2025-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
@@ -58,6 +58,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Jeanne Shaheen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Todd Young",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Todd Young\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Bennet",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Bennet\"}",
       "organization_id": null
     },
     {
@@ -108,7 +124,9 @@
   "extras": {
     "cosponsor_bioguides": [
       "M001176",
-      "S001181"
+      "S001181",
+      "Y000064",
+      "B001267"
     ],
     "sponsor_bioguides": [
       "C001114"

@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Financial Services.",
+      "description": "Introduced in House",
       "date": "2026-05-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Financial Services.",
       "date": "2026-05-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -76,6 +76,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Darren Soto\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sylvia R. Garcia",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sylvia R. Garcia\"}",
       "organization_id": null
     },
     {
@@ -122,7 +130,8 @@
       "M001137",
       "S000168",
       "L000599",
-      "S001200"
+      "S001200",
+      "G000587"
     ],
     "sponsor_bioguides": [
       "G000597"

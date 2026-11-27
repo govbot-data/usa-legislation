@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-07-31T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-07-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2025-07-31T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -70,6 +70,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Tammy Duckworth\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Shelley Moore Capito",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shelley Moore Capito\"}",
       "organization_id": null
     },
     {
@@ -121,7 +129,8 @@
     "cosponsor_bioguides": [
       "L000570",
       "A000382",
-      "D000622"
+      "D000622",
+      "C001047"
     ],
     "sponsor_bioguides": [
       "J000312"

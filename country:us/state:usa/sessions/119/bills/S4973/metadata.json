@@ -21,16 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2026-07-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -41,9 +31,27 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2026-07-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Tommy Tuberville",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tommy Tuberville\"}",
+      "organization_id": null
+    },
     {
       "name": "Eric S. Schmitt",
       "classification": "primary",
@@ -84,7 +92,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "T000278"
+    ],
     "sponsor_bioguides": [
       "S001227"
     ]

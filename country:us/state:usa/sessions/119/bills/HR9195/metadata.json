@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Education and Workforce.",
+      "description": "Introduced in House",
       "date": "2026-06-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Education and Workforce.",
       "date": "2026-06-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -279,6 +279,14 @@
       "organization_id": null
     },
     {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
       "name": "Morgan McGarvey",
       "classification": "primary",
       "entity_type": "person",
@@ -294,8 +302,18 @@
       "relation_type": "companion"
     },
     {
+      "identifier": "S 2945",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "HR 9196",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5748",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -358,7 +376,8 @@
       "S001185",
       "T000472",
       "T000469",
-      "W000830"
+      "W000830",
+      "G000606"
     ],
     "sponsor_bioguides": [
       "M001220"

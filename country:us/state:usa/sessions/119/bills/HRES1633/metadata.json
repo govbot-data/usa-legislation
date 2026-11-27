@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Education and Workforce.",
+      "description": "Submitted in House",
       "date": "2026-10-19T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-20T10:51:38Z"
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Education and Workforce.",
       "date": "2026-10-19T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-20T10:51:38Z"
@@ -88,6 +88,14 @@
       "organization_id": null
     },
     {
+      "name": "Michael Guest",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Guest\"}",
+      "organization_id": null
+    },
+    {
       "name": "Glenn Thompson",
       "classification": "primary",
       "entity_type": "person",
@@ -96,7 +104,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HRES 826",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -133,7 +147,8 @@
       "V000131",
       "M001230",
       "C001063",
-      "K000398"
+      "K000398",
+      "G000591"
     ],
     "sponsor_bioguides": [
       "T000467"

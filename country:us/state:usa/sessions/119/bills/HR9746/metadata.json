@@ -21,18 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
-      "date": "2026-07-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
       "description": "Introduced in House",
       "date": "2026-07-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -43,9 +31,29 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on Ways and Means.",
+      "date": "2026-07-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "James Gallagher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Gallagher\"}",
+      "organization_id": null
+    },
     {
       "name": "Kevin Kiley",
       "classification": "primary",
@@ -55,7 +63,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10906",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -86,7 +100,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "G000607"
+    ],
     "sponsor_bioguides": [
       "K000401"
     ]

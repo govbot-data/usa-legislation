@@ -21,20 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2025-11-20T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-11-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "date": "2025-11-13T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -53,12 +45,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-11-12T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "date": "2025-11-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:16Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2025-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"

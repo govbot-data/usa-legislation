@@ -16,50 +16,8 @@
   ],
   "actions": [
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-02-12T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S616)",
-      "date": "2026-02-12T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment by Unanimous Consent.",
-      "date": "2026-02-12T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Received in the Senate.",
-      "date": "2026-02-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-02-11T02:58:15+00:00",
+      "description": "Submitted in House",
+      "date": "2026-02-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -68,8 +26,8 @@
       }
     },
     {
-      "description": "On agreeing to the resolution Agreed to without objection. (text: CR H2116-2117)",
-      "date": "2026-02-11T02:58:11+00:00",
+      "description": "Considered as privileged matter. (consideration: CR H2116-2117)",
+      "date": "2026-02-11T02:57:35+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -90,8 +48,8 @@
       }
     },
     {
-      "description": "Considered as privileged matter. (consideration: CR H2116-2117)",
-      "date": "2026-02-11T02:57:35+00:00",
+      "description": "On agreeing to the resolution Agreed to without objection. (text: CR H2116-2117)",
+      "date": "2026-02-11T02:58:11+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -100,9 +58,51 @@
       }
     },
     {
-      "description": "Submitted in House",
-      "date": "2026-02-10T05:00:00+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-02-11T02:58:15+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-02-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment by Unanimous Consent.",
+      "date": "2026-02-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S616)",
+      "date": "2026-02-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-02-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {

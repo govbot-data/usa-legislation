@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Foreign Relations. (text: CR S4862)",
+      "description": "Submitted in Senate",
       "date": "2026-09-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -26,7 +26,7 @@
       }
     },
     {
-      "description": "Submitted in Senate",
+      "description": "Referred to the Committee on Foreign Relations. (text: CR S4862)",
       "date": "2026-09-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -46,6 +46,22 @@
       "organization_id": null
     },
     {
+      "name": "Andy Kim",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andy Kim\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Boozman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Boozman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Cory Booker",
       "classification": "primary",
       "entity_type": "person",
@@ -54,7 +70,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HCONRES 119",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",
@@ -86,7 +108,9 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "T000476"
+      "T000476",
+      "K000394",
+      "B001236"
     ],
     "sponsor_bioguides": [
       "B001288"

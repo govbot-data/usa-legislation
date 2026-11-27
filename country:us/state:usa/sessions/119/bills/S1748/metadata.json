@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 1748",
-  "title": "Kids Online Safety Act",
+  "title": "A bill to protect the safety of children on the internet.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to protect the safety of children on the internet."
+      "title": "Kids Online Safety Act"
     }
   ],
   "other_identifiers": [
@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-      "date": "2026-08-05T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:10Z"
+        "log_file_created": "2026-07-22T08:35:19Z"
       }
     },
     {
@@ -41,15 +43,13 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-05-14T04:00:00+00:00",
+      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "date": "2026-08-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:19Z"
+        "log_file_created": "2026-08-09T06:21:10Z"
       }
     }
   ],
@@ -663,6 +663,14 @@
       "organization_id": null
     },
     {
+      "name": "Jeff Merkley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeff Merkley\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marsha Blackburn",
       "classification": "primary",
       "entity_type": "person",
@@ -778,7 +786,8 @@
       "B001303",
       "B001261",
       "J000312",
-      "M001243"
+      "M001243",
+      "M001176"
     ],
     "sponsor_bioguides": [
       "B001243"

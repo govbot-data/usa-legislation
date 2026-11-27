@@ -21,20 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "date": "2026-02-05T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-02-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:19Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
-      "date": "2026-02-05T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:19Z"
@@ -53,12 +45,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-02-04T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+      "date": "2026-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:19Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "date": "2026-02-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:19Z"
@@ -411,6 +411,22 @@
       "organization_id": null
     },
     {
+      "name": "Paul Tonko",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Paul Tonko\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Stephen F. Lynch",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stephen F. Lynch\"}",
+      "organization_id": null
+    },
+    {
       "name": "Yassamin Ansari",
       "classification": "primary",
       "entity_type": "person",
@@ -493,7 +509,9 @@
       "C001117",
       "C001130",
       "H001094",
-      "M001232"
+      "M001232",
+      "T000469",
+      "L000562"
     ],
     "sponsor_bioguides": [
       "A000381"

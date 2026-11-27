@@ -21,18 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2025-02-10T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-02-07T15:59:36+00:00",
+      "description": "Referred to the Committee on Natural Resources, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 5. (consideration: CR H561-569)",
+      "date": "2025-02-07T14:19:51+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -41,8 +55,48 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 226 - 188 (Roll no. 35). (text: CR H561)",
-      "date": "2025-02-07T15:59:34+00:00",
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 26.",
+      "date": "2025-02-07T14:20:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-02-07T15:18:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Mr. Casten moved to recommit to the Committee on Natural Resources. (text: CR H568)",
+      "date": "2025-02-07T15:19:15+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
+      "date": "2025-02-07T15:19:27+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "On motion to recommit Failed by the Yeas and Nays: 205 - 207 (Roll no. 34).",
+      "date": "2025-02-07T15:51:18+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -63,8 +117,8 @@
       }
     },
     {
-      "description": "On motion to recommit Failed by the Yeas and Nays: 205 - 207 (Roll no. 34).",
-      "date": "2025-02-07T15:51:18+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 226 - 188 (Roll no. 35). (text: CR H561)",
+      "date": "2025-02-07T15:59:34+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -73,8 +127,8 @@
       }
     },
     {
-      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
-      "date": "2025-02-07T15:19:27+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-02-07T15:59:36+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -83,64 +137,10 @@
       }
     },
     {
-      "description": "Mr. Casten moved to recommit to the Committee on Natural Resources. (text: CR H568)",
-      "date": "2025-02-07T15:19:15+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "date": "2025-02-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-02-07T15:18:52+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 26.",
-      "date": "2025-02-07T14:20:21+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 5. (consideration: CR H561-569)",
-      "date": "2025-02-07T14:19:51+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Referred to the Committee on Natural Resources, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -305,6 +305,21 @@
     {
       "identifier": "HR 133",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 751",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1121",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 150",
+      "legislative_session": "118",
       "relation_type": "companion"
     },
     {

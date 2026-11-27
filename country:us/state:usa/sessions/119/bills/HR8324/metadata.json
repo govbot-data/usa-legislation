@@ -11,14 +11,6 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Health Savings Accounts For All Act of 2026"
-    },
-    {
-      "note": "",
-      "title": "Protecting Patient Access to Cancer and Complex Therapies Act"
-    },
-    {
-      "note": "",
       "title": "To amend the Internal Revenue Code of 1986 to increase the limitations on contributions to health savings accounts, to amend the Public Health Service Act to provide for hospital and insurer price transparency, and for other purposes."
     },
     {
@@ -27,7 +19,15 @@
     },
     {
       "note": "",
+      "title": "Health Savings Accounts For All Act of 2026"
+    },
+    {
+      "note": "",
       "title": "Health Marketplace for All Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "Protecting Patient Access to Cancer and Complex Therapies Act"
     }
   ],
   "other_identifiers": [
@@ -37,11 +37,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, Education and Workforce, the Judiciary, Armed Services, Veterans' Affairs, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "description": "Introduced in House",
       "date": "2026-04-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -49,11 +49,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, Education and Workforce, the Judiciary, Armed Services, Veterans' Affairs, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2026-04-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -159,6 +159,30 @@
       "organization_id": null
     },
     {
+      "name": "Anna Paulina Luna",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anna Paulina Luna\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lauren Boebert",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lauren Boebert\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Scott Perry",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott Perry\"}",
+      "organization_id": null
+    },
+    {
       "name": "Eric Burlison",
       "classification": "primary",
       "entity_type": "person",
@@ -200,6 +224,11 @@
     },
     {
       "identifier": "HR 9081",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9117",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -246,7 +275,10 @@
       "C001115",
       "H001077",
       "B001325",
-      "D000634"
+      "D000634",
+      "L000596",
+      "B000825",
+      "P000605"
     ],
     "sponsor_bioguides": [
       "B001316"

@@ -21,31 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2026-07-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-07-13T20:51:24+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4396-4397)",
-      "date": "2026-07-13T20:51:16+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -53,11 +33,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4396-4397)",
-      "date": "2026-07-13T20:51:16+00:00",
+      "description": "Referred to the House Committee on Homeland Security.",
+      "date": "2026-03-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -65,8 +45,8 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8168.",
-      "date": "2026-07-13T20:46:13+00:00",
+      "description": "Referred to the Subcommittee on Counterterrorism and Intelligence.",
+      "date": "2026-03-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -75,47 +55,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules. (consideration: CR H4396-4398)",
-      "date": "2026-07-13T20:46:10+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Mr. Garbarino moved to suspend the rules and pass the bill.",
-      "date": "2026-07-13T20:46:02+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 642.",
-      "date": "2026-07-09T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Reported by the Committee on Homeland Security. H. Rept. 119-738.",
-      "date": "2026-07-09T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by the Yeas and Nays: 28 - 2.",
+      "description": "Subcommittee on Counterterrorism and Intelligence Discharged",
       "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -135,7 +75,7 @@
       }
     },
     {
-      "description": "Subcommittee on Counterterrorism and Intelligence Discharged",
+      "description": "Ordered to be Reported by the Yeas and Nays: 28 - 2.",
       "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -145,8 +85,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Counterterrorism and Intelligence.",
-      "date": "2026-03-31T04:00:00+00:00",
+      "description": "Reported by the Committee on Homeland Security. H. Rept. 119-738.",
+      "date": "2026-07-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -155,11 +95,51 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Homeland Security.",
-      "date": "2026-03-30T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 642.",
+      "date": "2026-07-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Mr. Garbarino moved to suspend the rules and pass the bill.",
+      "date": "2026-07-13T20:46:02+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H4396-4398)",
+      "date": "2026-07-13T20:46:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8168.",
+      "date": "2026-07-13T20:46:13+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4396-4397)",
+      "date": "2026-07-13T20:51:16+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -167,12 +147,32 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-30T04:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4396-4397)",
+      "date": "2026-07-13T20:51:16+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-07-13T20:51:24+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2026-07-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"

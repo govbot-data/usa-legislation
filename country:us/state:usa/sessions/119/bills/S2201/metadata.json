@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2025-06-27T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:06Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-06-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:06Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2025-06-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -166,6 +166,26 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "HR 4432",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2279",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1137",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 2629",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
     {
       "identifier": "HR 4197",
       "legislative_session": "119",

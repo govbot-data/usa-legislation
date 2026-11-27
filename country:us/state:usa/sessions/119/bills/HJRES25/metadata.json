@@ -16,35 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Became Public Law No: 119-5.",
-      "date": "2025-04-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "became-law"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Signed by President.",
-      "date": "2025-04-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "executive-signature"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Presented to President.",
-      "date": "2025-04-01T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "executive-receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -52,8 +28,162 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-03-27T04:00:00+00:00",
+      "description": "Referred to the House Committee on Ways and Means.",
+      "date": "2025-01-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-02-26T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by the Yeas and Nays: 26 - 16.",
+      "date": "2025-02-26T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Reported by the Committee on Ways and Means. H. Rept. 119-7.",
+      "date": "2025-02-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 3.",
+      "date": "2025-02-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 211 Reported to House. Rule provides for consideration of H.J. Res. 25, H.R. 1156 and H.R. 1968. The resolution provides for consideration of H.J. Res. 25, H.R. 1156, and H.R. 1968 under a closed rule. Also, the resolution provides for one hour of general debate and one motion to recommit on each measure.",
+      "date": "2025-03-11T14:09:59+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 211. (consideration: CR H1099-1102)",
+      "date": "2025-03-11T19:07:47+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of H.J. Res. 25, H.R. 1156 and H.R. 1968. The resolution provides for consideration of H.J. Res. 25, H.R. 1156, and H.R. 1968 under a closed rule. Also, the resolution provides for one hour of general debate and one motion to recommit on each measure.",
+      "date": "2025-03-11T19:07:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H.J. Res. 25.",
+      "date": "2025-03-11T19:08:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-03-11T19:34:54+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.J. Res. 25, the Chair put the question on passage of the joint resolution and by voice vote announced that the ayes had prevailed. Mr. Davis (IL) demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "date": "2025-03-11T19:35:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H1126)",
+      "date": "2025-03-11T21:47:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 292 - 132, 1 Present (Roll no. 71). (text: CR H1099)",
+      "date": "2025-03-11T21:53:46+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "On passage Passed by the Yeas and Nays: 292 - 132, 1 Present (Roll no. 71). (text: CR H1099)",
+      "date": "2025-03-11T21:53:46+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-03-11T21:53:48+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 27.",
+      "date": "2025-03-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -62,7 +192,17 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Yea-Nay Vote. 70 - 28. Record Vote Number: 151.",
+      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 70 - 28. Record Vote Number: 150.",
+      "date": "2025-03-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by motion. (consideration: CR S1856-1864)",
       "date": "2025-03-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -84,7 +224,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by motion. (consideration: CR S1856-1864)",
+      "description": "Passed Senate without amendment by Yea-Nay Vote. 70 - 28. Record Vote Number: 151.",
       "date": "2025-03-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -94,8 +234,8 @@
       }
     },
     {
-      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 70 - 28. Record Vote Number: 150.",
-      "date": "2025-03-26T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-03-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -104,41 +244,11 @@
       }
     },
     {
-      "description": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 27.",
-      "date": "2025-03-12T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-03-11T21:53:48+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "On passage Passed by the Yeas and Nays: 292 - 132, 1 Present (Roll no. 71). (text: CR H1099)",
-      "date": "2025-03-11T21:53:46+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 292 - 132, 1 Present (Roll no. 71). (text: CR H1099)",
-      "date": "2025-03-11T21:53:46+00:00",
+      "description": "Presented to President.",
+      "date": "2025-04-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "executive-receipt"
       ],
       "related_entities": [],
       "_processing": {
@@ -146,121 +256,11 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H1126)",
-      "date": "2025-03-11T21:47:31+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.J. Res. 25, the Chair put the question on passage of the joint resolution and by voice vote announced that the ayes had prevailed. Mr. Davis (IL) demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
-      "date": "2025-03-11T19:35:31+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-03-11T19:34:54+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.J. Res. 25.",
-      "date": "2025-03-11T19:08:05+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of H.J. Res. 25, H.R. 1156 and H.R. 1968. The resolution provides for consideration of H.J. Res. 25, H.R. 1156, and H.R. 1968 under a closed rule. Also, the resolution provides for one hour of general debate and one motion to recommit on each measure.",
-      "date": "2025-03-11T19:07:52+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 211. (consideration: CR H1099-1102)",
-      "date": "2025-03-11T19:07:47+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 211 Reported to House. Rule provides for consideration of H.J. Res. 25, H.R. 1156 and H.R. 1968. The resolution provides for consideration of H.J. Res. 25, H.R. 1156, and H.R. 1968 under a closed rule. Also, the resolution provides for one hour of general debate and one motion to recommit on each measure.",
-      "date": "2025-03-11T14:09:59+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 3.",
-      "date": "2025-02-28T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Reported by the Committee on Ways and Means. H. Rept. 119-7.",
-      "date": "2025-02-28T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by the Yeas and Nays: 26 - 16.",
-      "date": "2025-02-26T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-02-26T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Ways and Means.",
-      "date": "2025-01-21T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Signed by President.",
+      "date": "2025-04-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "referral-committee"
+        "executive-signature"
       ],
       "related_entities": [],
       "_processing": {
@@ -268,11 +268,11 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-21T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Became Public Law No: 119-5.",
+      "date": "2025-04-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "introduction"
+        "became-law"
       ],
       "related_entities": [],
       "_processing": {

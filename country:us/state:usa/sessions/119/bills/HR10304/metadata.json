@@ -21,7 +21,41 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported (Amended) by Voice Vote.",
+      "description": "Introduced in House",
+      "date": "2026-09-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-10T10:11:02Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "date": "2026-09-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-10T10:11:02Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Aviation.",
+      "date": "2026-09-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:46Z"
+      }
+    },
+    {
+      "description": "Subcommittee on Aviation Discharged",
       "date": "2026-09-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -41,47 +75,13 @@
       }
     },
     {
-      "description": "Subcommittee on Aviation Discharged",
+      "description": "Ordered to be Reported (Amended) by Voice Vote.",
       "date": "2026-09-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-16T10:40:46Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Aviation.",
-      "date": "2026-09-09T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:46Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
-      "date": "2026-09-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-10T10:11:02Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2026-09-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-10T10:11:02Z"
       }
     }
   ],
@@ -103,7 +103,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 5061",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

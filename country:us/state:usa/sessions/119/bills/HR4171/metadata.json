@@ -25,40 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 492.",
-      "date": "2026-03-25T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-06-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-572.",
-      "date": "2026-03-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by the Yeas and Nays: 26 - 17.",
-      "date": "2026-03-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-03-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -77,12 +49,40 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-06-26T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-03-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by the Yeas and Nays: 26 - 17.",
+      "date": "2026-03-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-572.",
+      "date": "2026-03-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 492.",
+      "date": "2026-03-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"

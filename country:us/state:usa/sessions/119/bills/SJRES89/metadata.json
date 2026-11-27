@@ -16,38 +16,20 @@
   ],
   "actions": [
     {
-      "description": "Indefinitely postponed by Senate by Unanimous Consent. (consideration: CR S8395)",
-      "date": "2025-11-20T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-10-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
       }
     },
     {
-      "description": "Measure laid before Senate by motion.",
-      "date": "2025-11-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 621.",
-      "date": "2025-11-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 270.",
-      "date": "2025-11-18T05:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "date": "2025-10-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -66,8 +48,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2025-10-08T04:00:00+00:00",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 270.",
+      "date": "2025-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -76,12 +58,30 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-10-08T04:00:00+00:00",
+      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 621.",
+      "date": "2025-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by motion.",
+      "date": "2025-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Indefinitely postponed by Senate by Unanimous Consent. (consideration: CR S8395)",
+      "date": "2025-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"

@@ -21,104 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-      "date": "2026-01-13T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-01-12T20:46:21+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H623)",
-      "date": "2026-01-12T20:46:18+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H623)",
-      "date": "2026-01-12T20:46:18+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 909.",
-      "date": "2026-01-12T20:15:25+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Considered under suspension of the rules. (consideration: CR H623-626)",
-      "date": "2026-01-12T20:15:24+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Mrs. Wagner moved to suspend the rules and pass the bill, as amended.",
-      "date": "2026-01-12T20:15:10+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "CHAIR ANNOUNCEMENT - The Chair announced the Speaker's designation, pursuant to clause 7(a)(1) of rule 15, of H.R. 909 as the measure on the Consensus Calendar to be considered this week.",
-      "date": "2026-01-12T20:14:04+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Assigned to the Consensus Calendar, Calendar No. 1.",
-      "date": "2026-01-09T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Motion to place bill on Consensus Calendar filed by Mrs. Wagner.",
-      "date": "2025-09-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -137,12 +45,104 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-04T05:00:00+00:00",
+      "description": "Motion to place bill on Consensus Calendar filed by Mrs. Wagner.",
+      "date": "2025-09-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Assigned to the Consensus Calendar, Calendar No. 1.",
+      "date": "2026-01-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "CHAIR ANNOUNCEMENT - The Chair announced the Speaker's designation, pursuant to clause 7(a)(1) of rule 15, of H.R. 909 as the measure on the Consensus Calendar to be considered this week.",
+      "date": "2026-01-12T20:14:04+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Mrs. Wagner moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-01-12T20:15:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H623-626)",
+      "date": "2026-01-12T20:15:24+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 909.",
+      "date": "2026-01-12T20:15:25+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H623)",
+      "date": "2026-01-12T20:46:18+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H623)",
+      "date": "2026-01-12T20:46:18+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-01-12T20:46:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "date": "2026-01-13T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -2779,6 +2779,11 @@
     {
       "identifier": "S 1892",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8061",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

@@ -21,30 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
-      "date": "2026-02-10T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2026-02-10T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+      "description": "Introduced in House",
       "date": "2025-05-13T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -63,12 +45,30 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
       "date": "2025-05-13T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2026-02-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
+      "date": "2026-02-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -90,6 +90,38 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas H. Kean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas H. Kean\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Robert J. Wittman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert J. Wittman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brad Knott",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brad Knott\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Addison P. McDowell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Addison P. McDowell\"}",
       "organization_id": null
     },
     {
@@ -134,7 +166,11 @@
   "extras": {
     "cosponsor_bioguides": [
       "S001200",
-      "V000138"
+      "V000138",
+      "K000398",
+      "W000804",
+      "K000405",
+      "M001240"
     ],
     "sponsor_bioguides": [
       "M001225"

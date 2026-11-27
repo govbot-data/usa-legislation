@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5482",
-  "title": "A bill to amend title 18, United States Code, to establish an Office of Prison Education, and for other purposes.",
+  "title": "PREP Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Promoting Reentry through Education in Prisons Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "A bill to amend title 18, United States Code, to establish an Office of Prison Education, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5482"
@@ -16,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2026-09-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-25T11:01:22Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-09-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-25T11:01:22Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2026-09-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-25T11:01:22Z"
@@ -144,6 +153,14 @@
       "organization_id": null
     },
     {
+      "name": "Peter Welch",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Peter Welch\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brian Schatz",
       "classification": "primary",
       "entity_type": "person",
@@ -152,8 +169,50 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10543",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5676",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3060",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 6500",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3380",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5482is/xml/BILLS-119s5482is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5482is/pdf/BILLS-119s5482is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-23",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -180,7 +239,8 @@
       "S001203",
       "V000128",
       "W000802",
-      "W000779"
+      "W000779",
+      "W000800"
     ],
     "sponsor_bioguides": [
       "S001194"

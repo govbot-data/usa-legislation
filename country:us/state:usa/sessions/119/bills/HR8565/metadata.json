@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To reauthorize the active transportation infrastructure investment program, and for other purposes."
+      "title": "Active Transportation Infrastructure Investment Program Reauthorization and Improvement Act"
     },
     {
       "note": "",
-      "title": "Active Transportation Infrastructure Investment Program Reauthorization and Improvement Act"
+      "title": "To reauthorize the active transportation infrastructure investment program, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "description": "Introduced in House",
       "date": "2026-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
       "date": "2026-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -72,6 +72,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Henry C. \\\"Hank\\\" Johnson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sean Casten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sean Casten\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Valerie P. Foushee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Valerie P. Foushee\"}",
       "organization_id": null
     },
     {
@@ -117,7 +133,9 @@
     "cosponsor_bioguides": [
       "H001068",
       "Q000023",
-      "J000288"
+      "J000288",
+      "C001117",
+      "F000477"
     ],
     "sponsor_bioguides": [
       "P000614"

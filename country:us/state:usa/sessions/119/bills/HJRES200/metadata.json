@@ -16,11 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Introduced in House",
       "date": "2026-07-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +28,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2026-07-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -138,6 +138,38 @@
       "organization_id": null
     },
     {
+      "name": "Laura Friedman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Laura Friedman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Judy Chu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Judy Chu\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ted Lieu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ted Lieu\"}",
+      "organization_id": null
+    },
+    {
       "name": "Dina Titus",
       "classification": "primary",
       "entity_type": "person",
@@ -189,7 +221,11 @@
       "M001226",
       "P000034",
       "A000380",
-      "G000599"
+      "G000599",
+      "F000483",
+      "C001080",
+      "L000397",
+      "L000582"
     ],
     "sponsor_bioguides": [
       "T000468"

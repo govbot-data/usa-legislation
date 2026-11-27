@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
-      "date": "2026-06-30T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-06-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-26T07:28:03Z"
+        "log_file_created": "2026-07-22T08:35:06Z"
       }
     },
     {
@@ -43,19 +45,25 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-06-09T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "date": "2026-06-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:06Z"
+        "log_file_created": "2026-08-26T07:28:03Z"
       }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Paul A. Gosar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Paul A. Gosar\"}",
+      "organization_id": null
+    },
     {
       "name": "Mike Kennedy",
       "classification": "primary",
@@ -69,6 +77,11 @@
     {
       "identifier": "S 2968",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4553",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -102,7 +115,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "G000565"
+    ],
     "sponsor_bioguides": [
       "K000403"
     ]

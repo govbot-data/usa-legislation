@@ -16,11 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Introduced in House",
       "date": "2025-02-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +28,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2025-02-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -330,6 +330,14 @@
       "organization_id": null
     },
     {
+      "name": "Jamie Raskin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jamie Raskin\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gregory W. Meeks",
       "classification": "primary",
       "entity_type": "person",
@@ -405,7 +413,8 @@
       "M001196",
       "G000559",
       "T000468",
-      "J000310"
+      "J000310",
+      "R000606"
     ],
     "sponsor_bioguides": [
       "M001137"

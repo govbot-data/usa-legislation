@@ -1,32 +1,25 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10124",
-  "title": "To improve coordination and prosecution of organized mail theft and related fraud offenses, to direct the United States Sentencing Commission to review and amend sentencing guidelines applicable to such offenses, and for other purposes.",
+  "title": "Mail Theft and Postal Key Crime Prevention Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To improve coordination and prosecution of organized mail theft and related fraud offenses, to direct the United States Sentencing Commission to review and amend sentencing guidelines applicable to such offenses, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10124"
     }
   ],
   "actions": [
-    {
-      "description": "Referred to the House Committee on the Judiciary.",
-      "date": "2026-08-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-22T06:42:16Z"
-      }
-    },
     {
       "description": "Introduced in House",
       "date": "2026-08-20T04:00:00+00:00",
@@ -38,9 +31,29 @@
       "_processing": {
         "log_file_created": "2026-08-22T06:42:16Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on the Judiciary.",
+      "date": "2026-08-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-22T06:42:16Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Angie Craig",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Angie Craig\"}",
+      "organization_id": null
+    },
     {
       "name": "Josh Harder",
       "classification": "primary",
@@ -51,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10124ih/xml/BILLS-119hr10124ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10124ih/pdf/BILLS-119hr10124ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-20",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -65,7 +94,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "C001119"
+    ],
     "sponsor_bioguides": [
       "H001090"
     ]

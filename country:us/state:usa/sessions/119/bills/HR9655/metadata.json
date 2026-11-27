@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Fair Allocation of Infrastructure Responsibility for Data Act"
+      "title": "To amend the Public Utility Regulatory Policies Act of 1978 to add a standard prohibiting the recovery of costs associated with data centers by certain electric utilities, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Public Utility Regulatory Policies Act of 1978 to add a standard prohibiting the recovery of costs associated with data centers by certain electric utilities, and for other purposes."
+      "title": "Fair Allocation of Infrastructure Responsibility for Data Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2026-07-13T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-07-13T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -56,6 +56,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Jefferson Van Drew\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gabe Vasquez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Vasquez\"}",
       "organization_id": null
     },
     {
@@ -99,7 +107,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "V000133"
+      "V000133",
+      "V000136"
     ],
     "sponsor_bioguides": [
       "R000622"

@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Submitted in House",
       "date": "2026-08-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2026-08-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -66,6 +66,22 @@
       "organization_id": null
     },
     {
+      "name": "Brian K. Fitzpatrick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brian K. Fitzpatrick\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Lawler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Lawler\"}",
+      "organization_id": null
+    },
+    {
       "name": "J. French Hill",
       "classification": "primary",
       "entity_type": "person",
@@ -74,7 +90,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SRES 830",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -108,7 +130,9 @@
     "cosponsor_bioguides": [
       "B001287",
       "V000133",
-      "S000344"
+      "S000344",
+      "F000466",
+      "L000599"
     ],
     "sponsor_bioguides": [
       "H001072"

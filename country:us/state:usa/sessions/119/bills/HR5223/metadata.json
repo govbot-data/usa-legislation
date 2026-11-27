@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
-      "date": "2025-12-05T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-09T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
+      "date": "2025-12-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"
@@ -125,6 +125,38 @@
       "organization_id": null
     },
     {
+      "name": "Bennie G. Thompson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bennie G. Thompson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Marc A. Veasey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Marc A. Veasey\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Everton Blair",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Everton Blair\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Yvette D. Clarke",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yvette D. Clarke\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steve Cohen",
       "classification": "primary",
       "entity_type": "person",
@@ -133,7 +165,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 3479",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -172,7 +210,11 @@
       "M001205",
       "M000312",
       "N000147",
-      "A000370"
+      "A000370",
+      "T000193",
+      "V000131",
+      "B001328",
+      "C001067"
     ],
     "sponsor_bioguides": [
       "C001068"

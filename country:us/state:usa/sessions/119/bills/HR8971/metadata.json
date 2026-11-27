@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-06-12T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:08Z"
+        "log_file_created": "2026-07-22T08:35:17Z"
       }
     },
     {
@@ -43,15 +45,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-05-21T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-06-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
+        "log_file_created": "2026-08-09T06:21:08Z"
       }
     }
   ],
@@ -153,6 +153,30 @@
       "organization_id": null
     },
     {
+      "name": "Troy A. Carter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Troy A. Carter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seth Magaziner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Magaziner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seth Moulton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Moulton\"}",
+      "organization_id": null
+    },
+    {
       "name": "Adelita S. Grijalva",
       "classification": "primary",
       "entity_type": "person",
@@ -165,6 +189,26 @@
     {
       "identifier": "S 3144",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2265",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 4137",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3280",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 6381",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -210,7 +254,10 @@
       "M001160",
       "N000147",
       "S001159",
-      "G000553"
+      "G000553",
+      "C001125",
+      "M001223",
+      "M001196"
     ],
     "sponsor_bioguides": [
       "G000606"

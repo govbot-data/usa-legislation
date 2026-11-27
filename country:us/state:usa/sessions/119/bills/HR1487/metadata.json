@@ -21,20 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Sponsor introductory remarks on measure. (CR H845)",
-      "date": "2025-02-26T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Highways and Transit.",
+      "description": "Introduced in House",
       "date": "2025-02-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
@@ -53,12 +45,20 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Subcommittee on Highways and Transit.",
       "date": "2025-02-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Sponsor introductory remarks on measure. (CR H845)",
+      "date": "2025-02-26T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"

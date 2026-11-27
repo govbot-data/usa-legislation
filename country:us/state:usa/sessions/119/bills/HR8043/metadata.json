@@ -25,30 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2026-04-15T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2026-04-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Oversight and Investigations.",
-      "date": "2026-03-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -67,12 +49,30 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-24T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Oversight and Investigations.",
+      "date": "2026-03-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2026-04-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2026-04-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -86,6 +86,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Janelle S. Bynum\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas H. Kean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas H. Kean\"}",
       "organization_id": null
     },
     {
@@ -129,7 +137,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "B001326"
+      "B001326",
+      "K000398"
     ],
     "sponsor_bioguides": [
       "C001133"

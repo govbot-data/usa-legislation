@@ -21,18 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Financial Services.",
-      "date": "2025-05-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:06Z"
-      }
-    },
-    {
       "description": "Introduced in House",
       "date": "2025-05-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -43,9 +31,29 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on Financial Services.",
+      "date": "2025-05-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:06Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Kevin Kiley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin Kiley\"}",
+      "organization_id": null
+    },
     {
       "name": "Ritchie Torres",
       "classification": "primary",
@@ -86,7 +94,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "K000401"
+    ],
     "sponsor_bioguides": [
       "T000486"
     ]

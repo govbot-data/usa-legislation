@@ -21,9 +21,83 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2026-07-21T23:23:50+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-03-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2025-03-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Committee on the Judiciary. Ordered to be reported with amendments favorably.",
+      "date": "2025-04-03T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Committee on the Judiciary. Reported by Senator Grassley with amendments. Without written report.",
+      "date": "2025-04-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 44.",
+      "date": "2025-04-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:13Z"
+      }
+    },
+    {
+      "description": "Passed Senate with amendments by Unanimous Consent. (consideration: CR S4198-4199; text: CR S4199)",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:13Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -43,87 +117,13 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-07-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Held at the desk.",
+      "date": "2026-07-21T23:23:50+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:13Z"
-      }
-    },
-    {
-      "description": "Passed Senate with amendments by Unanimous Consent. (consideration: CR S4198-4199; text: CR S4199)",
-      "date": "2026-07-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.",
-      "date": "2026-07-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
-      }
-    },
-    {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 44.",
-      "date": "2025-04-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Committee on the Judiciary. Reported by Senator Grassley with amendments. Without written report.",
-      "date": "2025-04-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Committee on the Judiciary. Ordered to be reported with amendments favorably.",
-      "date": "2025-04-03T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2025-03-13T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-03-13T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
       }
     }
   ],

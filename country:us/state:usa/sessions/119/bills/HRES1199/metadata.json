@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Submitted in House",
       "date": "2026-04-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-04-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"
@@ -528,6 +528,14 @@
       "organization_id": null
     },
     {
+      "name": "Scott Fitzgerald",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott Fitzgerald\"}",
+      "organization_id": null
+    },
+    {
       "name": "David Rouzer",
       "classification": "primary",
       "entity_type": "person",
@@ -634,7 +642,8 @@
       "J000307",
       "M001204",
       "N000189",
-      "H001090"
+      "H001090",
+      "F000471"
     ],
     "sponsor_bioguides": [
       "R000603"

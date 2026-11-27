@@ -16,8 +16,64 @@
   ],
   "actions": [
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-01-03T23:24:51+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S12; text: CR S12)",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2025-01-03T21:54:03+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Considered by unanimous consent.",
+      "date": "2025-01-03T23:24:48+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -26,8 +82,8 @@
       }
     },
     {
-      "description": "On agreeing to the resolution Agreed to without objection.",
-      "date": "2025-01-03T23:24:50+00:00",
+      "description": "Mrs. Fischbach asked unanimous consent to take from the Speaker's table and consider.",
+      "date": "2025-01-03T23:24:48+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -48,8 +104,8 @@
       }
     },
     {
-      "description": "Mrs. Fischbach asked unanimous consent to take from the Speaker's table and consider.",
-      "date": "2025-01-03T23:24:48+00:00",
+      "description": "On agreeing to the resolution Agreed to without objection.",
+      "date": "2025-01-03T23:24:50+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -58,66 +114,10 @@
       }
     },
     {
-      "description": "Considered by unanimous consent.",
-      "date": "2025-01-03T23:24:48+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-01-03T23:24:51+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2025-01-03T21:54:03+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "receipt"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
-      "description": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S12; text: CR S12)",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:02Z"

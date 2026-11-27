@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Small Business.",
+      "description": "Introduced in House",
       "date": "2026-06-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Small Business.",
       "date": "2026-06-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -52,6 +52,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Jimmy Patronis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
       "organization_id": null
     },
     {
@@ -95,7 +103,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "P000622"
+      "P000622",
+      "N000147"
     ],
     "sponsor_bioguides": [
       "S001200"

@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2026-07-28T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:07Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-07-28T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:07Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2026-07-28T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:07Z"
@@ -54,6 +54,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Marsha Blackburn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ashley Moody",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ashley Moody\"}",
       "organization_id": null
     },
     {
@@ -97,7 +105,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "B001243"
+      "B001243",
+      "M001244"
     ],
     "sponsor_bioguides": [
       "S001227"

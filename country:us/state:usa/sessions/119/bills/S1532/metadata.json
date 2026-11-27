@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-04-30T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2025-04-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:02Z"
@@ -416,6 +416,30 @@
       "organization_id": null
     },
     {
+      "name": "Mark R. Warner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark R. Warner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jacky Rosen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jacky Rosen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tammy Duckworth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tammy Duckworth\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Crapo",
       "classification": "primary",
       "entity_type": "person",
@@ -508,7 +532,10 @@
       "M000355",
       "B001277",
       "M001153",
-      "A000382"
+      "A000382",
+      "W000805",
+      "R000608",
+      "D000622"
     ],
     "sponsor_bioguides": [
       "C000880"

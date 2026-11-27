@@ -1,32 +1,29 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10664",
-  "title": "To establish a grant program for institutions of higher education to implement patient-centered academic counseling services for student survivors of sexual assault and other violence.",
+  "title": "SUCCESS Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To establish a grant program for institutions of higher education to implement patient-centered academic counseling services for student survivors of sexual assault and other violence."
+    },
+    {
+      "note": "",
+      "title": "Support for Universities and Colleges to Champion the Educational Success of Survivors Act of 2026"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10664"
     }
   ],
   "actions": [
-    {
-      "description": "Referred to the House Committee on Education and Workforce.",
-      "date": "2026-10-01T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:18Z"
-      }
-    },
     {
       "description": "Introduced in House",
       "date": "2026-10-01T04:00:00+00:00",
@@ -38,9 +35,29 @@
       "_processing": {
         "log_file_created": "2026-10-03T05:02:18Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on Education and Workforce.",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:18Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Valerie P. Foushee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Valerie P. Foushee\"}",
+      "organization_id": null
+    },
     {
       "name": "Debbie Dingell",
       "classification": "primary",
@@ -50,8 +67,35 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "S 3306",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5660",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10664ih/xml/BILLS-119hr10664ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10664ih/pdf/BILLS-119hr10664ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-01",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -65,7 +109,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "F000477"
+    ],
     "sponsor_bioguides": [
       "D000624"
     ]

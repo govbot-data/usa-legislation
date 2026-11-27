@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-      "date": "2026-07-22T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
+        "log_file_created": "2026-07-22T08:35:05Z"
       }
     },
     {
@@ -41,15 +43,87 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-04-30T04:00:00+00:00",
+      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "date": "2026-07-22T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:13Z"
+      }
+    },
+    {
+      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-158.",
+      "date": "2026-11-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:11Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 691.",
+      "date": "2026-11-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:11Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
+        "log_file_created": "2026-11-27T21:22:11Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:11Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:11Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-11-20T15:32:34+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:11Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-11-20T15:40:32+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:11Z"
       }
     }
   ],
@@ -79,8 +153,44 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 866",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
+    {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4448es/xml/BILLS-119s4448es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4448es/pdf/BILLS-119s4448es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-19",
+      "classification": ""
+    },
+    {
+      "note": "Reported to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4448rs/xml/BILLS-119s4448rs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4448rs/pdf/BILLS-119s4448rs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-09",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [
@@ -97,7 +207,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: S. 4448, Accelerating Broadband Permits Act of 2026",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62861",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "S. Rept. 119-158",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/srpt158/CRPT-119srpt158.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -125,7 +258,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:13Z",
+    "logs_latest_update": "2026-11-27T21:22:11Z",
     "text_extraction_latest_update": "2026-08-09T06:29:33.628559Z"
   }
 }

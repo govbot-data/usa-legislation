@@ -16,10 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S7; text: CR S7)",
+      "description": "Introduced in Senate",
       "date": "2025-01-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -38,12 +40,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
+      "description": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S7; text: CR S7)",
       "date": "2025-01-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -60,7 +60,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SRES 3",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SRES 6",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Agreed to Senate",

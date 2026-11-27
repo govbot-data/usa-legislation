@@ -16,11 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Oversight and Government Reform.",
+      "description": "Introduced in House",
       "date": "2025-08-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +28,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Oversight and Government Reform.",
       "date": "2025-08-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -106,6 +106,14 @@
       "organization_id": null
     },
     {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
       "name": "Elijah Crane",
       "classification": "primary",
       "entity_type": "person",
@@ -153,7 +161,8 @@
       "G000603",
       "A000381",
       "S001211",
-      "B001302"
+      "B001302",
+      "G000606"
     ],
     "sponsor_bioguides": [
       "C001132"

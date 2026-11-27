@@ -25,18 +25,20 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 106.",
-      "date": "2025-06-26T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
       }
     },
     {
-      "description": "Committee on the Judiciary. Reported by Senator Grassley with an amendment in the nature of a substitute. Without written report.",
-      "date": "2025-06-26T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2025-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -55,8 +57,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2025-05-21T04:00:00+00:00",
+      "description": "Committee on the Judiciary. Reported by Senator Grassley with an amendment in the nature of a substitute. Without written report.",
+      "date": "2025-06-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -65,12 +67,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-05-21T04:00:00+00:00",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 106.",
+      "date": "2025-06-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
@@ -287,6 +287,46 @@
       "organization_id": null
     },
     {
+      "name": "Shelley Moore Capito",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shelley Moore Capito\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John F. Reed",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John F. Reed\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tammy Duckworth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tammy Duckworth\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Barrasso",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Barrasso\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Boozman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Boozman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Josh Hawley",
       "classification": "primary",
       "entity_type": "person",
@@ -385,7 +425,12 @@
       "K000383",
       "S001150",
       "A000383",
-      "M001198"
+      "M001198",
+      "C001047",
+      "R000122",
+      "D000622",
+      "B001261",
+      "B001236"
     ],
     "sponsor_bioguides": [
       "H001089"

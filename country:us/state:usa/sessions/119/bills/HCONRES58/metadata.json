@@ -16,18 +16,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate.",
-      "date": "2025-12-01T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Submitted in House",
+      "date": "2025-10-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-11-21T15:59:23+00:00",
+      "description": "Referred to the House Committee on Financial Services.",
+      "date": "2025-10-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 879 Reported to House. Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate on each measure. The resolution also provides for one motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one motion to commit S.J. Res. 80.",
+      "date": "2025-11-18T01:02:19+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -36,8 +50,58 @@
       }
     },
     {
-      "description": "On agreeing to the resolution Agreed to by the Yeas and Nays: 285 - 98, 2 Present (Roll no. 305). (text: CR H4883)",
-      "date": "2025-11-21T15:59:21+00:00",
+      "description": "Considered under the provisions of rule H. Res. 879. (consideration: CR H4883-4890)",
+      "date": "2025-11-21T14:15:06+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate on each measure. The resolution also provides for one motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one motion to commit S.J. Res. 80.",
+      "date": "2025-11-21T14:15:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H. Con. Res. 58.",
+      "date": "2025-11-21T14:15:39+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "WORDS TAKEN DOWN - During the course of debate, exception was taken to certain words used and a demand was made to have the words take down. Ms. Salazar asked unanimous consent to withdraw the words, Without Objection, the words were withdrawn.",
+      "date": "2025-11-21T15:21:41+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House resumed debate on H. Con. Res. 58.",
+      "date": "2025-11-21T15:31:02+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule on the concurent resolution and preamble.",
+      "date": "2025-11-21T15:35:38+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -58,8 +122,8 @@
       }
     },
     {
-      "description": "The previous question was ordered pursuant to the rule on the concurent resolution and preamble.",
-      "date": "2025-11-21T15:35:38+00:00",
+      "description": "On agreeing to the resolution Agreed to by the Yeas and Nays: 285 - 98, 2 Present (Roll no. 305). (text: CR H4883)",
+      "date": "2025-11-21T15:59:21+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -68,8 +132,8 @@
       }
     },
     {
-      "description": "DEBATE - The House resumed debate on H. Con. Res. 58.",
-      "date": "2025-11-21T15:31:02+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-11-21T15:59:23+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -78,74 +142,10 @@
       }
     },
     {
-      "description": "WORDS TAKEN DOWN - During the course of debate, exception was taken to certain words used and a demand was made to have the words take down. Ms. Salazar asked unanimous consent to withdraw the words, Without Objection, the words were withdrawn.",
-      "date": "2025-11-21T15:21:41+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate.",
+      "date": "2025-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H. Con. Res. 58.",
-      "date": "2025-11-21T14:15:39+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate on each measure. The resolution also provides for one motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one motion to commit S.J. Res. 80.",
-      "date": "2025-11-21T14:15:11+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 879. (consideration: CR H4883-4890)",
-      "date": "2025-11-21T14:15:06+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 879 Reported to House. Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate on each measure. The resolution also provides for one motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one motion to commit S.J. Res. 80.",
-      "date": "2025-11-18T01:02:19+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Financial Services.",
-      "date": "2025-10-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2025-10-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
@@ -675,6 +675,11 @@
     {
       "identifier": "SCONRES 21",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HCONRES 9",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

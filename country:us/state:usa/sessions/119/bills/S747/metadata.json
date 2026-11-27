@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2025-02-26T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-02-26T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:16Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2025-02-26T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -53,6 +53,14 @@
       "organization_id": null
     },
     {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pete Ricketts",
       "classification": "primary",
       "entity_type": "person",
@@ -65,6 +73,11 @@
     {
       "identifier": "HR 1771",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4661",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -99,7 +112,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "R000608"
+      "R000608",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "R000618"

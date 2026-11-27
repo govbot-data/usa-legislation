@@ -21,18 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2025-02-13T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-02-12T22:02:55+00:00",
+      "description": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 122 Reported to House. Rule provides for consideration of H.R. 77 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
+      "date": "2025-02-10T22:56:05+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -41,8 +55,78 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 212 - 208 (Roll no. 41). (text: CR H654)",
-      "date": "2025-02-12T22:02:53+00:00",
+      "description": "Rule H. Res. 122 passed House.",
+      "date": "2025-02-11T19:01:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 122. (consideration: CR H654-663)",
+      "date": "2025-02-12T20:32:36+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of H.R. 77 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
+      "date": "2025-02-12T20:32:41+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 77.",
+      "date": "2025-02-12T20:32:44+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-02-12T21:28:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Ms. Jacobs moved to recommit to the Committee on the Judiciary. (text: CR H662)",
+      "date": "2025-02-12T21:28:42+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
+      "date": "2025-02-12T21:28:58+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "On motion to recommit Failed by the Yeas and Nays: 205 - 213 (Roll no. 40).",
+      "date": "2025-02-12T21:55:02+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -63,8 +147,8 @@
       }
     },
     {
-      "description": "On motion to recommit Failed by the Yeas and Nays: 205 - 213 (Roll no. 40).",
-      "date": "2025-02-12T21:55:02+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 212 - 208 (Roll no. 41). (text: CR H654)",
+      "date": "2025-02-12T22:02:53+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -73,8 +157,8 @@
       }
     },
     {
-      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
-      "date": "2025-02-12T21:28:58+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-02-12T22:02:55+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -83,94 +167,10 @@
       }
     },
     {
-      "description": "Ms. Jacobs moved to recommit to the Committee on the Judiciary. (text: CR H662)",
-      "date": "2025-02-12T21:28:42+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2025-02-13T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-02-12T21:28:14+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 77.",
-      "date": "2025-02-12T20:32:44+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of H.R. 77 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
-      "date": "2025-02-12T20:32:41+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 122. (consideration: CR H654-663)",
-      "date": "2025-02-12T20:32:36+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Rule H. Res. 122 passed House.",
-      "date": "2025-02-11T19:01:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 122 Reported to House. Rule provides for consideration of H.R. 77 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
-      "date": "2025-02-10T22:56:05+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"
@@ -285,13 +285,28 @@
   ],
   "related_bills": [
     {
+      "identifier": "S 164",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 115",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "HRES 122",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
-      "identifier": "S 164",
-      "legislative_session": "119",
+      "identifier": "S 4485",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 61",
+      "legislative_session": "117",
       "relation_type": "companion"
     }
   ],
@@ -342,7 +357,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Rules Committee Amendment 1 - Raskin (MD)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Raskin HR 77 Amendment250210152012471.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

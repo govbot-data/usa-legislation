@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "description": "Introduced in House",
       "date": "2025-04-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
       "date": "2025-04-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -153,6 +153,14 @@
       "organization_id": null
     },
     {
+      "name": "Derek Schmidt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Derek Schmidt\"}",
+      "organization_id": null
+    },
+    {
       "name": "Bill Huizenga",
       "classification": "primary",
       "entity_type": "person",
@@ -210,7 +218,8 @@
       "K000400",
       "M001196",
       "M001232",
-      "B001327"
+      "B001327",
+      "S001228"
     ],
     "sponsor_bioguides": [
       "H001058"

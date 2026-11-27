@@ -21,20 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Transportation and Maritime Security.",
-      "date": "2025-12-04T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-12-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "date": "2025-12-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -53,12 +45,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-03T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "date": "2025-12-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Transportation and Maritime Security.",
+      "date": "2025-12-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -419,6 +419,14 @@
       "organization_id": null
     },
     {
+      "name": "Lizzie Fletcher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lizzie Fletcher\"}",
+      "organization_id": null
+    },
+    {
       "name": "Daniel S. Goldman",
       "classification": "primary",
       "entity_type": "person",
@@ -502,7 +510,8 @@
       "D000635",
       "D000631",
       "L000606",
-      "W000831"
+      "W000831",
+      "F000468"
     ],
     "sponsor_bioguides": [
       "G000599"

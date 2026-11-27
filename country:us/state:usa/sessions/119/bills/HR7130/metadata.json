@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Financial Services.",
+      "description": "Introduced in House",
       "date": "2026-01-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Financial Services.",
       "date": "2026-01-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -76,6 +76,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Andy Harris\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Barry Moore",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Barry Moore\"}",
       "organization_id": null
     },
     {
@@ -122,7 +130,8 @@
       "F000471",
       "O000175",
       "N000026",
-      "H001052"
+      "H001052",
+      "M001212"
     ],
     "sponsor_bioguides": [
       "D000634"

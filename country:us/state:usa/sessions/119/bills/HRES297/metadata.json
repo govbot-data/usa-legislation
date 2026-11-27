@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Education and Workforce.",
+      "description": "Submitted in House",
       "date": "2025-04-07T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Education and Workforce.",
       "date": "2025-04-07T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -498,6 +498,14 @@
       "organization_id": null
     },
     {
+      "name": "Robert Menendez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert Menendez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jahana Hayes",
       "classification": "primary",
       "entity_type": "person",
@@ -600,7 +608,8 @@
       "E000296",
       "S001225",
       "L000601",
-      "G000600"
+      "G000600",
+      "M001226"
     ],
     "sponsor_bioguides": [
       "H001081"

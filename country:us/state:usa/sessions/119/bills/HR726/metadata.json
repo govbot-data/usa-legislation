@@ -21,43 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 670.",
-      "date": "2026-08-27T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-24T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-28T17:42:56Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-769.",
-      "date": "2026-08-27T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-28T17:42:56Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
-      "date": "2026-07-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-07-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
+        "log_file_created": "2026-07-22T08:35:15Z"
       }
     },
     {
@@ -73,15 +45,43 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-24T05:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-07-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
+        "log_file_created": "2026-08-09T06:21:13Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
+      "date": "2026-07-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:13Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-769.",
+      "date": "2026-08-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-28T17:42:56Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 670.",
+      "date": "2026-08-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-28T17:42:56Z"
       }
     }
   ],
@@ -142,7 +142,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-769",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt769/CRPT-119hrpt769.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

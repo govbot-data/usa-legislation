@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Appropriations, and in addition to the Committees on Rules, House Administration, Oversight and Government Reform, and the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "description": "Introduced in House",
       "date": "2025-10-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Committee on Appropriations, and in addition to the Committees on Rules, House Administration, Oversight and Government Reform, and the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2025-10-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -207,6 +207,14 @@
       "organization_id": null
     },
     {
+      "name": "Jack Bergman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jack Bergman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jodey C. Arrington",
       "classification": "primary",
       "entity_type": "person",
@@ -228,6 +236,11 @@
     },
     {
       "identifier": "S 4632",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10780",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -282,7 +295,8 @@
       "O000019",
       "L000599",
       "F000459",
-      "J000302"
+      "J000302",
+      "B001301"
     ],
     "sponsor_bioguides": [
       "A000375"

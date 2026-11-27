@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.",
-      "date": "2026-07-21T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-11-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:08Z"
+        "log_file_created": "2026-07-22T08:34:59Z"
       }
     },
     {
@@ -41,15 +43,13 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-11-06T05:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.",
+      "date": "2026-07-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
+        "log_file_created": "2026-08-09T06:21:08Z"
       }
     }
   ],
@@ -99,6 +99,16 @@
     {
       "identifier": "HR 5945",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7972",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3826",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

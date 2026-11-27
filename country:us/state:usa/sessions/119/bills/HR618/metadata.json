@@ -21,35 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Became Public Law No: 119-24.",
-      "date": "2025-07-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "became-law"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Signed by President.",
-      "date": "2025-07-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "executive-signature"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Presented to President.",
-      "date": "2025-07-03T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-22T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "executive-receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -57,9 +33,21 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-06-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-01-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-02-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -67,8 +55,102 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Voice Vote. (consideration: CR S3459)",
-      "date": "2025-06-18T04:00:00+00:00",
+      "description": "Ordered to be Reported (Amended) by Unanimous Consent.",
+      "date": "2025-02-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-86.",
+      "date": "2025-04-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 61.",
+      "date": "2025-04-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+      "date": "2025-05-13T21:18:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H1980-1982)",
+      "date": "2025-05-13T21:18:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 618.",
+      "date": "2025-05-13T21:18:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1980-1981)",
+      "date": "2025-05-13T21:26:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1980-1981)",
+      "date": "2025-05-13T21:26:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-05-13T21:26:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Received in the Senate, read twice.",
+      "date": "2025-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -89,8 +171,8 @@
       }
     },
     {
-      "description": "Received in the Senate, read twice.",
-      "date": "2025-05-14T04:00:00+00:00",
+      "description": "Passed Senate without amendment by Voice Vote. (consideration: CR S3459)",
+      "date": "2025-06-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -99,9 +181,9 @@
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-05-13T21:26:10+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-06-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -109,11 +191,11 @@
       }
     },
     {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1980-1981)",
-      "date": "2025-05-13T21:26:08+00:00",
+      "description": "Presented to President.",
+      "date": "2025-07-03T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "executive-receipt"
       ],
       "related_entities": [],
       "_processing": {
@@ -121,11 +203,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1980-1981)",
-      "date": "2025-05-13T21:26:08+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Signed by President.",
+      "date": "2025-07-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "passage"
+        "executive-signature"
       ],
       "related_entities": [],
       "_processing": {
@@ -133,93 +215,11 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 618.",
-      "date": "2025-05-13T21:18:28+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Considered under suspension of the rules. (consideration: CR H1980-1982)",
-      "date": "2025-05-13T21:18:26+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
-      "date": "2025-05-13T21:18:11+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 61.",
-      "date": "2025-04-30T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-86.",
-      "date": "2025-04-30T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported (Amended) by Unanimous Consent.",
-      "date": "2025-02-12T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-02-12T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-01-22T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Became Public Law No: 119-24.",
+      "date": "2025-07-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-01-22T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
+        "became-law"
       ],
       "related_entities": [],
       "_processing": {

@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Sponsor introductory remarks on measure. (CR H4779-4780)",
-      "date": "2025-11-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-10-31T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:02Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-10-31T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "description": "Sponsor introductory remarks on measure. (CR H4779-4780)",
+      "date": "2025-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:02Z"
@@ -285,6 +285,14 @@
       "organization_id": null
     },
     {
+      "name": "Gabe Vasquez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Vasquez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Dina Titus",
       "classification": "primary",
       "entity_type": "person",
@@ -352,7 +360,8 @@
       "L000593",
       "S000510",
       "B001285",
-      "D000623"
+      "D000623",
+      "V000136"
     ],
     "sponsor_bioguides": [
       "T000468"

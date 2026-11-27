@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-04-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:00Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-04-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:00Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2025-04-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -105,6 +105,14 @@
       "organization_id": null
     },
     {
+      "name": "Cindy Hyde-Smith",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cindy Hyde-Smith\"}",
+      "organization_id": null
+    },
+    {
       "name": "Bill Cassidy",
       "classification": "primary",
       "entity_type": "person",
@@ -157,7 +165,8 @@
       "B001243",
       "C001047",
       "M001198",
-      "B001236"
+      "B001236",
+      "H001079"
     ],
     "sponsor_bioguides": [
       "C001075"

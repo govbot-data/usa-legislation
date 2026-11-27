@@ -21,31 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2025-11-20T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-11-20T01:53:42+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 380 - 45 (Roll no. 300). (text: CR H4789)",
-      "date": "2025-11-20T01:53:41+00:00",
+      "description": "Introduced in House",
+      "date": "2025-06-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -53,11 +33,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 380 - 45 (Roll no. 300). (text: CR H4789)",
-      "date": "2025-11-20T01:53:41+00:00",
+      "description": "Referred to the House Committee on Homeland Security.",
+      "date": "2025-06-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -65,8 +45,8 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H4807-4808)",
-      "date": "2025-11-20T01:46:14+00:00",
+      "description": "Referred to the Subcommittee on Emergency Management and Technology.",
+      "date": "2025-06-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -75,67 +55,7 @@
       }
     },
     {
-      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
-      "date": "2025-11-19T18:05:03+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4058.",
-      "date": "2025-11-19T17:58:09+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Considered under suspension of the rules. (consideration: CR H4789-4790)",
-      "date": "2025-11-19T17:58:07+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Mr. Guest moved to suspend the rules and pass the bill.",
-      "date": "2025-11-19T17:58:05+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 252.",
-      "date": "2025-09-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Reported by the Committee on Homeland Security. H. Rept. 119-296.",
-      "date": "2025-09-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by Voice Vote.",
+      "description": "Subcommittee on Emergency Management and Technology Discharged",
       "date": "2025-06-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -155,7 +75,7 @@
       }
     },
     {
-      "description": "Subcommittee on Emergency Management and Technology Discharged",
+      "description": "Ordered to be Reported by Voice Vote.",
       "date": "2025-06-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -165,8 +85,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Emergency Management and Technology.",
-      "date": "2025-06-20T04:00:00+00:00",
+      "description": "Reported by the Committee on Homeland Security. H. Rept. 119-296.",
+      "date": "2025-09-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -175,11 +95,71 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Homeland Security.",
-      "date": "2025-06-20T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 252.",
+      "date": "2025-09-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Mr. Guest moved to suspend the rules and pass the bill.",
+      "date": "2025-11-19T17:58:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H4789-4790)",
+      "date": "2025-11-19T17:58:07+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4058.",
+      "date": "2025-11-19T17:58:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "date": "2025-11-19T18:05:03+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H4807-4808)",
+      "date": "2025-11-20T01:46:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 380 - 45 (Roll no. 300). (text: CR H4789)",
+      "date": "2025-11-20T01:53:41+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -187,12 +167,32 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-06-20T04:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 380 - 45 (Roll no. 300). (text: CR H4789)",
+      "date": "2025-11-20T01:53:41+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-11-20T01:53:42+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2025-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"

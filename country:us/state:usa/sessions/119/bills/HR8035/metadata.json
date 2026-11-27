@@ -16,20 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Rule H. Res. 1175 failed passage of House.",
-      "date": "2026-04-17T06:08:36+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 1175 Reported to House. Rule provides for consideration of H.R. 8035 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
-      "date": "2026-04-15T13:14:40+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
@@ -48,12 +40,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-24T04:00:00+00:00",
+      "description": "Rules Committee Resolution H. Res. 1175 Reported to House. Rule provides for consideration of H.R. 8035 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
+      "date": "2026-04-15T13:14:40+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Rule H. Res. 1175 failed passage of House.",
+      "date": "2026-04-17T06:08:36+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
@@ -109,7 +109,272 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Rules Committee Amendment 1 - Luna (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/LUNA_080_xml260414134617860.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Fitzgerald (WI)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/FITZGE_081_xml260411165239821.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 3 - Biggs (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BIGGS_110_xml260414123232480.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 4 - Biggs (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BIGGS_109_xml260413095643799.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 5 - Donalds (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DONALD_086_xml260413101301778.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 6 - Donalds (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DONALD_085_xml260413124120097.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 7 - Cloud (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/CLOUTX_082_xml260413140349804.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 8 - Biggs (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BIGGS_113_xml260413140802779.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 9 - Donalds (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DONALD_087_xml260413153536274.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 10 - Higgins (LA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HIGGLA_125_xml260413180007242.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 11 - Rose (TN)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/ROSETN_057_xml260414104108051.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 12 - Rose (TN)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/ROSETN_056_xml260414104536630.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 13 - Rose (TN)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/ROSETN_058_xml260414105411450.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 14 - Roy (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/ROYTX_202_xml260414124825166.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 15 - Roy (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/ROYTX_203_xml260414130038564.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 16 - Davidson (OH)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DAVIOH_123_xml260414140234847.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 17 - Himes (CT)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HR8035_AMDT (RM Himes)260414144033440.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 18 - Higgins (LA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HIGGLA_124_xml260414150500706.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 19 - Biggs (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BIGGS_110_xml260414160818394.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 20 - Harris (NC)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Harris Amendment to FISA Reauthorization260414162455976.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 21 - Massie (KY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/FISA Warrant Req Amendment260414162636742.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 22 - Massie (KY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/FISA Reverse Targeting Amendment260414163340941.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 23 - Harris (NC)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Harris Amendment to FISA Reauthorization 2260414164554217.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 24 - Massie (KY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/FISA ElecComms Def Amendment260414164922830.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

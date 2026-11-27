@@ -16,58 +16,30 @@
   ],
   "actions": [
     {
-      "description": "Failed of passage in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 244.",
-      "date": "2026-09-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Submitted in House",
+      "date": "2026-04-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-03T05:02:13Z"
+        "log_file_created": "2026-07-22T08:35:12Z"
       }
     },
     {
-      "description": "Failed of passage/not agreed to in Senate: Failed of passage in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 244.",
-      "date": "2026-09-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Referred to the House Committee on Foreign Affairs.",
+      "date": "2026-04-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-03T05:02:13Z"
+        "log_file_created": "2026-07-22T08:35:12Z"
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S4962-4969)",
-      "date": "2026-09-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:13Z"
-      }
-    },
-    {
-      "description": "Senate Committee on Foreign Relations discharged, under the order of 8/8/26.",
-      "date": "2026-09-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:13Z"
-      }
-    },
-    {
-      "description": "Received in the Senate and referred to the Committee on Foreign Relations.",
-      "date": "2026-07-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-07-23T14:25:11+00:00",
+      "description": "ORDER OF PROCEDURE - Mr. Mast asked unanimous consent that, it be in order at any time to consider H. Con. Res. 89 in the House if called up by the chair of the Committee on Foreign Affairs or his designee; that the concurrent resolution be considered as read; and that the previous question be considered as ordered on the concurrent resolution to adoption without intervening motion except for one hour of debate equally divided among and controlled by Representative Mast of Florida, Representative Meeks of New York, and Representative Jayapal of Washington, or their respective designees. Agreed to without objection.",
+      "date": "2026-07-22T22:45:45+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -76,8 +48,58 @@
       }
     },
     {
-      "description": "On agreeing to the resolution Agreed to by the Yeas and Nays: 214 - 208 (Roll no. 282).",
-      "date": "2026-07-23T14:25:10+00:00",
+      "description": "Consideration initiated pursuant to a previous order.",
+      "date": "2026-07-22T22:46:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "Considered pursuant to a previous order. (consideration: CR H5160-5165; text: CR H5160)",
+      "date": "2026-07-22T22:46:50+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to a previous order, the House proceeded with one hour of debate on H. Con. Res. 89.",
+      "date": "2026-07-22T22:47:13+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to a previous order of the House.",
+      "date": "2026-07-22T23:48:40+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H. Con. Res. 89, the Chair put the question on agreeing to the concurrent resolution and by voice vote, announced the noes had prevailed. Ms. Jayapal demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "date": "2026-07-22T23:49:04+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H5186)",
+      "date": "2026-07-23T13:46:33+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -98,8 +120,8 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H5186)",
-      "date": "2026-07-23T13:46:33+00:00",
+      "description": "On agreeing to the resolution Agreed to by the Yeas and Nays: 214 - 208 (Roll no. 282).",
+      "date": "2026-07-23T14:25:10+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -108,8 +130,8 @@
       }
     },
     {
-      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H. Con. Res. 89, the Chair put the question on agreeing to the concurrent resolution and by voice vote, announced the noes had prevailed. Ms. Jayapal demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
-      "date": "2026-07-22T23:49:04+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-07-23T14:25:11+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -118,9 +140,9 @@
       }
     },
     {
-      "description": "The previous question was ordered pursuant to a previous order of the House.",
-      "date": "2026-07-22T23:48:40+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate and referred to the Committee on Foreign Relations.",
+      "date": "2026-07-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -128,65 +150,43 @@
       }
     },
     {
-      "description": "DEBATE - Pursuant to a previous order, the House proceeded with one hour of debate on H. Con. Res. 89.",
-      "date": "2026-07-22T22:47:13+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Senate Committee on Foreign Relations discharged, under the order of 8/8/26.",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
+        "log_file_created": "2026-10-03T05:02:13Z"
       }
     },
     {
-      "description": "Considered pursuant to a previous order. (consideration: CR H5160-5165; text: CR H5160)",
-      "date": "2026-07-22T22:46:50+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S4962-4969)",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
+        "log_file_created": "2026-10-03T05:02:13Z"
       }
     },
     {
-      "description": "Consideration initiated pursuant to a previous order.",
-      "date": "2026-07-22T22:46:31+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Failed of passage/not agreed to in Senate: Failed of passage in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 244.",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
+        "log_file_created": "2026-10-03T05:02:13Z"
       }
     },
     {
-      "description": "ORDER OF PROCEDURE - Mr. Mast asked unanimous consent that, it be in order at any time to consider H. Con. Res. 89 in the House if called up by the chair of the Committee on Foreign Affairs or his designee; that the concurrent resolution be considered as read; and that the previous question be considered as ordered on the concurrent resolution to adoption without intervening motion except for one hour of debate equally divided among and controlled by Representative Mast of Florida, Representative Meeks of New York, and Representative Jayapal of Washington, or their respective designees. Agreed to without objection.",
-      "date": "2026-07-22T22:45:45+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Failed of passage in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 244.",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Foreign Affairs.",
-      "date": "2026-04-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2026-04-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
+        "log_file_created": "2026-10-03T05:02:13Z"
       }
     }
   ],

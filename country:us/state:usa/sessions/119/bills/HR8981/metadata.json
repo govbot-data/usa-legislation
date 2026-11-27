@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To establish in the National Institute of Standards and Technology a program of measurement research for engineering biology, biomanufacturing, and biometrology, and for other purposes."
+      "title": "Standards and Calibration for American Leadership in Engineering Biology Act"
     },
     {
       "note": "",
-      "title": "Standards and Calibration for American Leadership in Engineering Biology Act"
+      "title": "To establish in the National Institute of Standards and Technology a program of measurement research for engineering biology, biomanufacturing, and biometrology, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,23 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
-      "date": "2026-07-21T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-07-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
+        "log_file_created": "2026-07-22T08:35:03Z"
       }
     },
     {
@@ -57,15 +49,23 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-05-21T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-07-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:11Z"
       }
     }
   ],
@@ -119,7 +119,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5557",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

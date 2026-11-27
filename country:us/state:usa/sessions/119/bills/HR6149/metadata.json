@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Fairness and Access for Immigrant Rights Act"
+      "title": "To make constituent services available to detainees in immigration detention centers."
     },
     {
       "note": "",
-      "title": "To make constituent services available to detainees in immigration detention centers."
+      "title": "Fairness and Access for Immigrant Rights Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2025-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2025-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -203,6 +203,38 @@
       "organization_id": null
     },
     {
+      "name": "Judy Chu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Judy Chu\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sarah McBride",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah McBride\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mark Takano",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Takano\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bonnie Watson Coleman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bonnie Watson Coleman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ted Lieu",
       "classification": "primary",
       "entity_type": "person",
@@ -261,7 +293,11 @@
       "U000040",
       "G000586",
       "V000130",
-      "T000488"
+      "T000488",
+      "C001080",
+      "M001238",
+      "T000472",
+      "W000822"
     ],
     "sponsor_bioguides": [
       "L000582"

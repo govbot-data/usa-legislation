@@ -21,48 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 11. (CR S294-295)",
-      "date": "2025-01-22T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-01-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:53Z"
       }
     },
     {
-      "description": "Motion to proceed to measure considered in Senate. (CR S283)",
-      "date": "2025-01-22T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Motion to proceed to measure considered in Senate. (CR S275-276)",
-      "date": "2025-01-21T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S258)",
-      "date": "2025-01-20T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
-      }
-    },
-    {
-      "description": "Motion to proceed to consideration of measure made in Senate. (CR S258)",
-      "date": "2025-01-20T05:00:00+00:00",
+      "description": "Introduced in the Senate. Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
+      "date": "2025-01-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -83,8 +55,8 @@
       }
     },
     {
-      "description": "Introduced in the Senate. Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
-      "date": "2025-01-15T05:00:00+00:00",
+      "description": "Motion to proceed to consideration of measure made in Senate. (CR S258)",
+      "date": "2025-01-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -93,12 +65,40 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-01-15T05:00:00+00:00",
+      "description": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S258)",
+      "date": "2025-01-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Motion to proceed to measure considered in Senate. (CR S275-276)",
+      "date": "2025-01-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Motion to proceed to measure considered in Senate. (CR S283)",
+      "date": "2025-01-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 11. (CR S294-295)",
+      "date": "2025-01-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:53Z"
@@ -499,6 +499,14 @@
       "organization_id": null
     },
     {
+      "name": "Darline Graham",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Darline Graham\"}",
+      "organization_id": null
+    },
+    {
       "name": "James Lankford",
       "classification": "primary",
       "entity_type": "person",
@@ -593,7 +601,8 @@
       "C001047",
       "M001244",
       "P000603",
-      "J000312"
+      "J000312",
+      "G000608"
     ],
     "sponsor_bioguides": [
       "L000575"

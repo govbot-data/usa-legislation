@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Environment and Public Works. (text: CR S4423)",
+      "description": "Submitted in Senate",
       "date": "2025-07-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -26,12 +26,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
+      "description": "Referred to the Committee on Environment and Public Works. (text: CR S4423)",
       "date": "2025-07-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -120,6 +118,22 @@
       "organization_id": null
     },
     {
+      "name": "Alex Padilla",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alex Padilla\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Patty Murray",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patty Murray\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeff Merkley",
       "classification": "primary",
       "entity_type": "person",
@@ -175,7 +189,9 @@
       "B001303",
       "B001288",
       "W000800",
-      "B001277"
+      "B001277",
+      "P000145",
+      "M001111"
     ],
     "sponsor_bioguides": [
       "M001176"

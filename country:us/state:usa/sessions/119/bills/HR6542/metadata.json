@@ -21,12 +21,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Sponsor introductory remarks on measure. (CR H5062)",
       "date": "2025-12-09T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -45,10 +43,12 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR H5062)",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2025-12-09T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -86,6 +86,30 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Janelle S. Bynum\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sharice Davids",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sharice Davids\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gilbert Ray Cisneros",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gilbert Ray Cisneros\"}",
       "organization_id": null
     },
     {
@@ -132,7 +156,10 @@
       "H001091",
       "T000488",
       "N000147",
-      "B001326"
+      "B001326",
+      "D000629",
+      "M001241",
+      "C001123"
     ],
     "sponsor_bioguides": [
       "S001230"

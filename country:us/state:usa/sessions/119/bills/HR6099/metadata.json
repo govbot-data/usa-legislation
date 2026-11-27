@@ -16,19 +16,21 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported by Voice Vote.",
-      "date": "2026-04-29T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-04-29T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Sponsor introductory remarks on measure. (CR H4764)",
+      "date": "2025-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -48,9 +50,9 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR H4764)",
-      "date": "2025-11-18T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-04-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -58,12 +60,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-11-18T05:00:00+00:00",
+      "description": "Ordered to be Reported by Voice Vote.",
+      "date": "2026-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"

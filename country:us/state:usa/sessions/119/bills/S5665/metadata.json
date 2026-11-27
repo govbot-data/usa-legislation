@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5665",
-  "title": "A bill to amend the Higher Education Act of 1965 to establish grants for tuition-free community colleges, student success grants, and grants for Historically Black Colleges and Universities, Tribal Colleges and Universities, and Minority-Serving Institutions, and for other purposes.",
+  "title": "America\u2019s College Promise Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Higher Education Act of 1965 to establish grants for tuition-free community colleges, student success grants, and grants for Historically Black Colleges and Universities, Tribal Colleges and Universities, and Minority-Serving Institutions, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5665"
@@ -16,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-09-30T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:13Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-09-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:13Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-09-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-03T05:02:13Z"
@@ -96,8 +101,40 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 5998",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10672",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3086",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5665is/xml/BILLS-119s5665is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5665is/pdf/BILLS-119s5665is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

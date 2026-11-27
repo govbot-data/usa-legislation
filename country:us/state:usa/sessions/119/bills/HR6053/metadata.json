@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Save Great Lakes Fish Act of 2025"
+      "title": "To amend the Great Lakes Fishery Act of 1956 to provide for the development by the Great Lakes Fishery Commission of efforts to combat invasive species of mussels."
     },
     {
       "note": "",
-      "title": "To amend the Great Lakes Fishery Act of 1956 to provide for the development by the Great Lakes Fishery Commission of efforts to combat invasive species of mussels."
+      "title": "Save Great Lakes Fish Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Natural Resources.",
+      "description": "Introduced in House",
       "date": "2025-11-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Natural Resources.",
       "date": "2025-11-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -123,6 +123,14 @@
       "organization_id": null
     },
     {
+      "name": "Mike Quigley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Quigley\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -171,7 +179,8 @@
       "M001237",
       "T000488",
       "M001206",
-      "H001058"
+      "H001058",
+      "Q000023"
     ],
     "sponsor_bioguides": [
       "D000624"

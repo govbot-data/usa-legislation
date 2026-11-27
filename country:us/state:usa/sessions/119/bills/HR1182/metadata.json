@@ -21,31 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "date": "2025-06-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-06-09T21:55:41+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2552-2553)",
-      "date": "2025-06-09T21:55:38+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -53,11 +33,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2552-2553)",
-      "date": "2025-06-09T21:55:38+00:00",
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "date": "2025-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -65,8 +45,8 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1182.",
-      "date": "2025-06-09T21:49:09+00:00",
+      "description": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "date": "2025-02-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -75,47 +55,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules. (consideration: CR H2552-2554)",
-      "date": "2025-06-09T21:49:08+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Mr. Ezell moved to suspend the rules and pass the bill.",
-      "date": "2025-06-09T21:49:07+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 110.",
-      "date": "2025-06-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Reported by the Committee on Transportation and Infrastructure. H. Rept. 119-141.",
-      "date": "2025-06-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by Voice Vote.",
+      "description": "Subcommittee on Railroads, Pipelines, and Hazardous Materials Discharged",
       "date": "2025-02-26T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -135,7 +75,7 @@
       }
     },
     {
-      "description": "Subcommittee on Railroads, Pipelines, and Hazardous Materials Discharged",
+      "description": "Ordered to be Reported by Voice Vote.",
       "date": "2025-02-26T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -145,8 +85,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
-      "date": "2025-02-12T05:00:00+00:00",
+      "description": "Reported by the Committee on Transportation and Infrastructure. H. Rept. 119-141.",
+      "date": "2025-06-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -155,11 +95,51 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
-      "date": "2025-02-11T05:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 110.",
+      "date": "2025-06-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Mr. Ezell moved to suspend the rules and pass the bill.",
+      "date": "2025-06-09T21:49:07+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H2552-2554)",
+      "date": "2025-06-09T21:49:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1182.",
+      "date": "2025-06-09T21:49:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2552-2553)",
+      "date": "2025-06-09T21:55:38+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -167,12 +147,32 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-11T05:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2552-2553)",
+      "date": "2025-06-09T21:55:38+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-06-09T21:55:41+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "date": "2025-06-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -225,6 +225,21 @@
     {
       "identifier": "S 2320",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5237",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1632",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3404",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Aviation.",
-      "date": "2025-09-24T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:02Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-23T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Aviation.",
+      "date": "2025-09-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:02Z"
@@ -145,6 +145,22 @@
       "organization_id": null
     },
     {
+      "name": "Jahana Hayes",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jahana Hayes\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Scott H. Peters",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott H. Peters\"}",
+      "organization_id": null
+    },
+    {
       "name": "Maria Elvira Salazar",
       "classification": "primary",
       "entity_type": "person",
@@ -195,7 +211,9 @@
       "T000491",
       "V000135",
       "R000305",
-      "M001238"
+      "M001238",
+      "H001081",
+      "P000608"
     ],
     "sponsor_bioguides": [
       "S000168"

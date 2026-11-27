@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Resources for Evaluating and Documenting AI Models"
+      "title": "To direct the National Institute of Standards and Technology to develop best practices and technical guidance on artificial intelligence model documentation, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the National Institute of Standards and Technology to develop best practices and technical guidance on artificial intelligence model documentation, and for other purposes."
+      "title": "Resources for Evaluating and Documenting AI Models"
     }
   ],
   "other_identifiers": [
@@ -25,20 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 35 - 0.",
-      "date": "2026-06-25T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-12-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-06-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
@@ -57,12 +49,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-04T05:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-06-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 35 - 0.",
+      "date": "2026-06-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
@@ -143,6 +143,22 @@
       "organization_id": null
     },
     {
+      "name": "Angie Craig",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Angie Craig\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Suzan K. DelBene",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Suzan K. DelBene\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sarah McBride",
       "classification": "primary",
       "entity_type": "person",
@@ -169,7 +185,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 6461, READ AI Models Act",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62722",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -191,7 +219,9 @@
       "G000583",
       "S001221",
       "C001130",
-      "K000398"
+      "K000398",
+      "C001119",
+      "D000617"
     ],
     "sponsor_bioguides": [
       "M001238"

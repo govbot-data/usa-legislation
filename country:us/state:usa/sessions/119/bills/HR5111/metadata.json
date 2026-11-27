@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
-      "date": "2026-01-13T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-03T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-03T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+      "date": "2026-01-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -86,6 +86,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Sean Casten\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nikki Budzinski",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nikki Budzinski\"}",
       "organization_id": null
     },
     {
@@ -138,7 +146,8 @@
       "F000446",
       "J000301",
       "D000629",
-      "C001117"
+      "C001117",
+      "B001315"
     ],
     "sponsor_bioguides": [
       "C001059"

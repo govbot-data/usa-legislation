@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Armed Services.",
+      "description": "Introduced in House",
       "date": "2025-04-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Armed Services.",
       "date": "2025-04-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -135,6 +135,14 @@
       "organization_id": null
     },
     {
+      "name": "Laura Gillen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Laura Gillen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Don Bacon",
       "classification": "primary",
       "entity_type": "person",
@@ -185,7 +193,8 @@
       "R000621",
       "G000604",
       "P000614",
-      "B001287"
+      "B001287",
+      "G000602"
     ],
     "sponsor_bioguides": [
       "B001298"

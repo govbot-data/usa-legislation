@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Submitted in House",
       "date": "2026-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2026-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -61,6 +61,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"James A. Himes\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Lawler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Lawler\"}",
       "organization_id": null
     },
     {
@@ -106,7 +114,8 @@
     "cosponsor_bioguides": [
       "S001224",
       "L000606",
-      "H001047"
+      "H001047",
+      "L000599"
     ],
     "sponsor_bioguides": [
       "T000486"

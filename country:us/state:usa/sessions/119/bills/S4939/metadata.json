@@ -25,16 +25,6 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-06-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:09Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -45,9 +35,27 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:09Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-06-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:09Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Jim Banks",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Banks\"}",
+      "organization_id": null
+    },
     {
       "name": "Tom Cotton",
       "classification": "primary",
@@ -88,7 +96,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "B001299"
+    ],
     "sponsor_bioguides": [
       "C001095"
     ]

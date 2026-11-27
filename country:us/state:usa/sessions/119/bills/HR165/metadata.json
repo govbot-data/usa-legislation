@@ -21,35 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Became Public Law No: 119-61.",
-      "date": "2025-12-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "became-law"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Signed by President.",
-      "date": "2025-12-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "executive-signature"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Presented to President.",
-      "date": "2025-12-18T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "executive-receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -57,8 +33,104 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-12-15T05:00:00+00:00",
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Mr. Westerman moved to suspend the rules and pass the bill.",
+      "date": "2025-01-21T20:02:03+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H246-248)",
+      "date": "2025-01-21T20:02:17+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 165.",
+      "date": "2025-01-21T20:02:19+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "date": "2025-01-21T20:12:15+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H285)",
+      "date": "2025-01-22T21:31:15+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 416 - 0 (Roll no. 22). (text: 1/21/2025 CR H246-247)",
+      "date": "2025-01-22T21:58:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 416 - 0 (Roll no. 22). (text: 1/21/2025 CR H246-247)",
+      "date": "2025-01-22T21:58:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-01-22T21:58:29+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs.",
+      "date": "2025-01-23T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -67,8 +139,28 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S8685)",
-      "date": "2025-12-11T05:00:00+00:00",
+      "description": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
+      "date": "2025-03-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-72.",
+      "date": "2025-10-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 177.",
+      "date": "2025-10-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -89,8 +181,8 @@
       }
     },
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 177.",
-      "date": "2025-10-02T04:00:00+00:00",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S8685)",
+      "date": "2025-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -99,8 +191,8 @@
       }
     },
     {
-      "description": "Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-72.",
-      "date": "2025-10-02T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-12-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -109,41 +201,11 @@
       }
     },
     {
-      "description": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
-      "date": "2025-03-05T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs.",
-      "date": "2025-01-23T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-01-22T21:58:29+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 416 - 0 (Roll no. 22). (text: 1/21/2025 CR H246-247)",
-      "date": "2025-01-22T21:58:28+00:00",
+      "description": "Presented to President.",
+      "date": "2025-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "executive-receipt"
       ],
       "related_entities": [],
       "_processing": {
@@ -151,11 +213,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 416 - 0 (Roll no. 22). (text: 1/21/2025 CR H246-247)",
-      "date": "2025-01-22T21:58:28+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Signed by President.",
+      "date": "2025-12-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "passage"
+        "executive-signature"
       ],
       "related_entities": [],
       "_processing": {
@@ -163,73 +225,11 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H285)",
-      "date": "2025-01-22T21:31:15+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
-      "date": "2025-01-21T20:12:15+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 165.",
-      "date": "2025-01-21T20:02:19+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Considered under suspension of the rules. (consideration: CR H246-248)",
-      "date": "2025-01-21T20:02:17+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Mr. Westerman moved to suspend the rules and pass the bill.",
-      "date": "2025-01-21T20:02:03+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Became Public Law No: 119-61.",
+      "date": "2025-12-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
+        "became-law"
       ],
       "related_entities": [],
       "_processing": {

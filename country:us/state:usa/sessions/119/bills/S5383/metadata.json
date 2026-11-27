@@ -1,30 +1,25 @@
 {
   "legislative_session": "119",
   "identifier": "S 5383",
-  "title": "A bill to amend the Controlled Substances Act to schedule MGM-15 and MGM-16 as schedule I controlled substances, and to amend the controlled Substances Act to schedule synthetic 7-hydroxymitragynine, and Mitragynine Pseudoindoxyl, as a Schedule I above a specific threshold under the controlled substance act, and to expand enforcement actions against drug manufacturers and distributors of emerging synthetic opioids, commonly known as gas station heroin.",
+  "title": "End Gas Station Heroin Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Controlled Substances Act to schedule MGM-15 and MGM-16 as schedule I controlled substances, and to amend the controlled Substances Act to schedule synthetic 7-hydroxymitragynine, and Mitragynine Pseudoindoxyl, as a Schedule I above a specific threshold under the controlled substance act, and to expand enforcement actions against drug manufacturers and distributors of emerging synthetic opioids, commonly known as gas station heroin."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5383"
     }
   ],
   "actions": [
-    {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2026-08-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
-      }
-    },
     {
       "description": "Introduced in Senate",
       "date": "2026-08-08T04:00:00+00:00",
@@ -36,9 +31,27 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:13Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2026-08-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:13Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Mike Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Lee\"}",
+      "organization_id": null
+    },
     {
       "name": "Bernie Moreno",
       "classification": "primary",
@@ -48,8 +61,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10272",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5383is/xml/BILLS-119s5383is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5383is/pdf/BILLS-119s5383is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-08",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -63,7 +98,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "L000577"
+    ],
     "sponsor_bioguides": [
       "M001242"
     ]

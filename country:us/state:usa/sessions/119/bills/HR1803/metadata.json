@@ -21,40 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2026-02-24T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-03-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2026-02-24T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Subcommittee Hearings Held",
-      "date": "2025-03-11T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Economic Opportunity.",
-      "date": "2025-03-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -73,12 +45,40 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-03-03T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Economic Opportunity.",
+      "date": "2025-03-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2025-03-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2026-02-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2026-02-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -116,6 +116,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Timothy M. Kennedy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ritchie Torres",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ritchie Torres\"}",
       "organization_id": null
     },
     {
@@ -162,7 +170,8 @@
       "M000317",
       "F000466",
       "C001068",
-      "K000402"
+      "K000402",
+      "T000486"
     ],
     "sponsor_bioguides": [
       "M001188"

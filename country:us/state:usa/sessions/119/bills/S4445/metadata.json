@@ -21,6 +21,18 @@
   ],
   "actions": [
     {
+      "description": "Introduced in Senate",
+      "date": "2026-04-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
       "description": "Read twice and referred to the Committee on the Judiciary.",
       "date": "2026-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -31,15 +43,67 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-04-30T04:00:00+00:00",
+      "description": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+      "date": "2026-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
+        "log_file_created": "2026-11-27T21:22:29Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Voice Vote. (consideration: CR S5778; text: CR S5778)",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-11-20T15:32:33+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-11-20T15:40:27+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
       }
     }
   ],
@@ -69,6 +133,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4445es/xml/BILLS-119s4445es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4445es/pdf/BILLS-119s4445es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-18",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [
@@ -112,7 +191,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:34:55Z",
+    "logs_latest_update": "2026-11-27T21:22:29Z",
     "text_extraction_latest_update": "2026-07-22T19:40:20.310512Z"
   }
 }

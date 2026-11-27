@@ -25,81 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
-      "date": "2025-12-01T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-11-20T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Senate returned papers to the House.",
-      "date": "2025-11-20T18:04:30+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Senate returned papers to House by by Unanimous Consent.",
-      "date": "2025-11-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Senate Committee on Environment and Public Works discharged by Unanimous Consent.",
-      "date": "2025-11-19T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "House requested return of papers pursuant to H.Res. 747",
-      "date": "2025-09-19T14:56:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-09-15T19:43:41+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4278)",
-      "date": "2025-09-15T19:43:40+00:00",
+      "description": "Introduced in House",
+      "date": "2025-05-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -107,11 +37,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4278)",
-      "date": "2025-09-15T19:43:40+00:00",
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "date": "2025-05-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -119,8 +49,8 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3426.",
-      "date": "2025-09-15T19:35:18+00:00",
+      "description": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "date": "2025-05-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -129,47 +59,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules. (consideration: CR H4278)",
-      "date": "2025-09-15T19:35:16+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Mr. Taylor moved to suspend the rules and pass the bill, as amended.",
-      "date": "2025-09-15T19:35:05+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 197.",
-      "date": "2025-09-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Reported by the Committee on Transportation and Infrastructure. H. Rept. 119-240.",
-      "date": "2025-09-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by Voice Vote.",
+      "description": "Subcommittee on Economic Development, Public Buildings, and Emergency Management Discharged",
       "date": "2025-06-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -189,7 +79,7 @@
       }
     },
     {
-      "description": "Subcommittee on Economic Development, Public Buildings, and Emergency Management Discharged",
+      "description": "Ordered to be Reported by Voice Vote.",
       "date": "2025-06-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -199,8 +89,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
-      "date": "2025-05-16T04:00:00+00:00",
+      "description": "Reported by the Committee on Transportation and Infrastructure. H. Rept. 119-240.",
+      "date": "2025-09-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -209,11 +99,51 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
-      "date": "2025-05-15T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 197.",
+      "date": "2025-09-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Mr. Taylor moved to suspend the rules and pass the bill, as amended.",
+      "date": "2025-09-15T19:35:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H4278)",
+      "date": "2025-09-15T19:35:16+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3426.",
+      "date": "2025-09-15T19:35:18+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4278)",
+      "date": "2025-09-15T19:43:40+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -221,12 +151,82 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-05-15T04:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4278)",
+      "date": "2025-09-15T19:43:40+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-09-15T19:43:41+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "House requested return of papers pursuant to H.Res. 747",
+      "date": "2025-09-19T14:56:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Senate Committee on Environment and Public Works discharged by Unanimous Consent.",
+      "date": "2025-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Senate returned papers to House by by Unanimous Consent.",
+      "date": "2025-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Senate returned papers to the House.",
+      "date": "2025-11-20T18:04:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "date": "2025-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Orbital Sustainability Act of 2025"
+      "title": "A bill to establish a demonstration program for the active remediation of orbital debris and to require the development of uniform orbital debris standard practices in order to support a safe and sustainable orbital environment, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to establish a demonstration program for the active remediation of orbital debris and to require the development of uniform orbital debris standard practices in order to support a safe and sustainable orbital environment, and for other purposes."
+      "title": "Orbital Sustainability Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,18 +25,20 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 440.",
-      "date": "2026-06-18T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-05-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
       }
     },
     {
-      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz without amendment. With written report No. 119-128.",
-      "date": "2026-06-18T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "date": "2025-05-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -55,8 +57,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "date": "2025-05-22T04:00:00+00:00",
+      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz without amendment. With written report No. 119-128.",
+      "date": "2026-06-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -65,12 +67,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-05-22T04:00:00+00:00",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 440.",
+      "date": "2026-06-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -111,7 +111,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 447",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8787",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Reported to Senate",

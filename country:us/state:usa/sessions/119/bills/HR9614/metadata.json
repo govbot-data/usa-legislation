@@ -21,18 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2026-07-14T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-07-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
       }
     },
     {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2026-07-14T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Energy.",
+      "date": "2026-07-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -53,8 +55,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Energy.",
-      "date": "2026-07-09T04:00:00+00:00",
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -63,15 +65,127 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-09T04:00:00+00:00",
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by the Yeas and Nays: 42 - 0.",
+      "date": "2026-09-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Reported by the Committee on Energy and Commerce. H. Rept. 119-876.",
+      "date": "2026-11-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 773.",
+      "date": "2026-11-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Mr. Latta moved to suspend the rules and pass the bill.",
+      "date": "2026-11-09T21:17:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H6104-6105)",
+      "date": "2026-11-09T21:18:12+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 9614.",
+      "date": "2026-11-09T21:18:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6104)",
+      "date": "2026-11-09T21:27:53+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6104)",
+      "date": "2026-11-09T21:27:53+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-11-09T21:27:57+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2026-11-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
       }
     }
   ],
@@ -88,6 +202,51 @@
   "related_bills": [],
   "versions": [
     {
+      "note": "Referred in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9614rfs/xml/BILLS-119hr9614rfs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9614rfs/pdf/BILLS-119hr9614rfs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-10",
+      "classification": ""
+    },
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9614eh/xml/BILLS-119hr9614eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9614eh/pdf/BILLS-119hr9614eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-09",
+      "classification": ""
+    },
+    {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9614rh/xml/BILLS-119hr9614rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9614rh/pdf/BILLS-119hr9614rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-05",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -103,7 +262,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-876",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt876/CRPT-119hrpt876.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -128,7 +299,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:12Z",
+    "logs_latest_update": "2026-11-27T21:22:16Z",
     "text_extraction_latest_update": "2026-07-22T17:12:04.765927Z"
   }
 }

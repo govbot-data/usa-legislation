@@ -25,18 +25,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-      "date": "2025-12-18T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-05-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-12-17T23:40:41+00:00",
+      "description": "Referred to the House Committee on the Judiciary.",
+      "date": "2025-05-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-06-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -45,8 +59,138 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 351). (text of amendment in the nature of a substitute: CR H5992-5993)",
-      "date": "2025-12-17T23:40:39+00:00",
+      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 17 - 10.",
+      "date": "2025-06-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Judiciary. H. Rept. 119-311.",
+      "date": "2025-09-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 265.",
+      "date": "2025-09-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 953 Reported to House. Rule provides for consideration of H.R. 6703, H.R. 498 and H.R. 3492. The resolution provides for consideration of H.R. 6703 and H.R. 498 under a closed rule and H.R. 3492 under a structured rule with one hour of general debate and one motion to recommit on each bill.",
+      "date": "2025-12-17T13:11:36+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Rule H. Res. 953 passed House.",
+      "date": "2025-12-17T16:07:02+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 953. (consideration: CR H5992-6000)",
+      "date": "2025-12-17T19:58:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of H.R. 6703, H.R. 498 and H.R. 3492. The resolution provides for consideration of H.R. 6703 and H.R. 498 under a closed rule and H.R. 3492 under a structured rule with one hour of general debate and one motion to recommit on each bill.",
+      "date": "2025-12-17T19:58:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 3492.",
+      "date": "2025-12-17T19:59:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-12-17T20:53:34+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Ms. Balint moved to recommit to the Committee on the Judiciary. (text: CR H5999-6000)",
+      "date": "2025-12-17T20:54:04+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
+      "date": "2025-12-17T20:54:12+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 3492, the Chair put the question on motion to recommit and by voice vote announced the noes had prevailed. Ms. Balint demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "date": "2025-12-17T20:54:20+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H6008-6009)",
+      "date": "2025-12-17T23:28:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "On motion to recommit Failed by the Yeas and Nays: 210 - 218 (Roll no. 350).",
+      "date": "2025-12-17T23:34:34+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -67,8 +211,8 @@
       }
     },
     {
-      "description": "On motion to recommit Failed by the Yeas and Nays: 210 - 218 (Roll no. 350).",
-      "date": "2025-12-17T23:34:34+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 351). (text of amendment in the nature of a substitute: CR H5992-5993)",
+      "date": "2025-12-17T23:40:39+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -77,8 +221,8 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H6008-6009)",
-      "date": "2025-12-17T23:28:08+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-12-17T23:40:41+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -87,154 +231,10 @@
       }
     },
     {
-      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 3492, the Chair put the question on motion to recommit and by voice vote announced the noes had prevailed. Ms. Balint demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
-      "date": "2025-12-17T20:54:20+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "date": "2025-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
-      "date": "2025-12-17T20:54:12+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Ms. Balint moved to recommit to the Committee on the Judiciary. (text: CR H5999-6000)",
-      "date": "2025-12-17T20:54:04+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-12-17T20:53:34+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 3492.",
-      "date": "2025-12-17T19:59:30+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of H.R. 6703, H.R. 498 and H.R. 3492. The resolution provides for consideration of H.R. 6703 and H.R. 498 under a closed rule and H.R. 3492 under a structured rule with one hour of general debate and one motion to recommit on each bill.",
-      "date": "2025-12-17T19:58:31+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 953. (consideration: CR H5992-6000)",
-      "date": "2025-12-17T19:58:26+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Rule H. Res. 953 passed House.",
-      "date": "2025-12-17T16:07:02+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 953 Reported to House. Rule provides for consideration of H.R. 6703, H.R. 498 and H.R. 3492. The resolution provides for consideration of H.R. 6703 and H.R. 498 under a closed rule and H.R. 3492 under a structured rule with one hour of general debate and one motion to recommit on each bill.",
-      "date": "2025-12-17T13:11:36+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 265.",
-      "date": "2025-09-26T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Judiciary. H. Rept. 119-311.",
-      "date": "2025-09-26T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 17 - 10.",
-      "date": "2025-06-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-06-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on the Judiciary.",
-      "date": "2025-05-19T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-05-19T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -679,6 +679,61 @@
         {
           "url": "https://www.congress.gov/amendment/119th-congress/house-amendment/136",
           "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 1 - Grothman (WI)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/GROTWI_036_xml251215134511632.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Roy (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Roy_Massie_Knott - Amendment to MTG - Protect Childrens Innocence Act251215194124875.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 3 - Dexter (OR)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DEXTER_069_xml251216092539204.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 4 - Dexter (OR)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DEXTER_068_xml251216092835398.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 5 - Moskowitz (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Protect Childrens Innocence Act Amendment251216131611391.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",

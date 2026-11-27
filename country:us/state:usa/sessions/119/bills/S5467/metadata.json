@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5467",
-  "title": "A bill to amend the Elementary and Secondary Education Act of 1965 to expand the Magnet Schools Assistance Program.",
+  "title": "MAGNET Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Magnet Schools Accessibility, Growth, and Nonexclusionary Enrollment Transformation Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to amend the Elementary and Secondary Education Act of 1965 to expand the Magnet Schools Assistance Program."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5467"
@@ -16,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-09-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-25T11:01:24Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-09-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-25T11:01:24Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-09-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-25T11:01:24Z"
@@ -80,8 +89,50 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10427",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3849",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7098",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5593",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10547",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5467is/xml/BILLS-119s5467is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5467is/pdf/BILLS-119s5467is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-23",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

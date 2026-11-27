@@ -21,8 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 487.",
-      "date": "2026-03-20T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-02-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "date": "2026-02-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Water Resources and Environment.",
+      "date": "2026-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -31,17 +55,7 @@
       }
     },
     {
-      "description": "Reported by the Committee on Transportation and Infrastructure. H. Rept. 119-566.",
-      "date": "2026-03-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by Voice Vote.",
+      "description": "Subcommittee on Water Resources and Environment Discharged",
       "date": "2026-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -61,7 +75,7 @@
       }
     },
     {
-      "description": "Subcommittee on Water Resources and Environment Discharged",
+      "description": "Ordered to be Reported by Voice Vote.",
       "date": "2026-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -71,8 +85,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Water Resources and Environment.",
-      "date": "2026-02-05T05:00:00+00:00",
+      "description": "Reported by the Committee on Transportation and Infrastructure. H. Rept. 119-566.",
+      "date": "2026-03-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -81,24 +95,10 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
-      "date": "2026-02-04T05:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 487.",
+      "date": "2026-03-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2026-02-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"

@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Economic Opportunity.",
-      "date": "2025-12-19T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-06-24T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Economic Opportunity.",
+      "date": "2025-12-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -249,6 +249,30 @@
       "organization_id": null
     },
     {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Frederica S. Wilson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frederica S. Wilson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jill N. Tokuda",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jill N. Tokuda\"}",
+      "organization_id": null
+    },
+    {
       "name": "Maxwell Frost",
       "classification": "primary",
       "entity_type": "person",
@@ -318,7 +342,10 @@
       "A000381",
       "D000530",
       "L000557",
-      "J000309"
+      "J000309",
+      "N000147",
+      "W000808",
+      "T000487"
     ],
     "sponsor_bioguides": [
       "F000476"

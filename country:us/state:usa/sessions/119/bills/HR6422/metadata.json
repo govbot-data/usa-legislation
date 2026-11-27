@@ -21,31 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
-      "date": "2026-03-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-03-24T22:56:49+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 378 - 32 (Roll no. 97). (text: CR H2662-2663)",
-      "date": "2026-03-24T22:56:48+00:00",
+      "description": "Introduced in House",
+      "date": "2025-12-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -53,11 +33,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 378 - 32 (Roll no. 97).",
-      "date": "2026-03-24T22:56:48+00:00",
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "date": "2025-12-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -65,8 +45,8 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H2665-2666)",
-      "date": "2026-03-24T22:30:44+00:00",
+      "description": "Referred to the Subcommittee on Water Resources and Environment.",
+      "date": "2025-12-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -75,67 +55,7 @@
       }
     },
     {
-      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
-      "date": "2026-03-24T21:17:35+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 6422.",
-      "date": "2026-03-24T21:08:30+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Considered under suspension of the rules. (consideration: CR H2662-2665)",
-      "date": "2026-03-24T21:08:27+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Mr. Taylor moved to suspend the rules and pass the bill, as amended.",
-      "date": "2026-03-24T21:08:15+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 485.",
-      "date": "2026-03-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-564.",
-      "date": "2026-03-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by Voice Vote.",
+      "description": "Subcommittee on Water Resources and Environment Discharged",
       "date": "2025-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -155,7 +75,7 @@
       }
     },
     {
-      "description": "Subcommittee on Water Resources and Environment Discharged",
+      "description": "Ordered to be Reported by Voice Vote.",
       "date": "2025-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -165,8 +85,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Water Resources and Environment.",
-      "date": "2025-12-05T05:00:00+00:00",
+      "description": "Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-564.",
+      "date": "2026-03-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -175,11 +95,71 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
-      "date": "2025-12-04T05:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 485.",
+      "date": "2026-03-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Mr. Taylor moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-03-24T21:08:15+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H2662-2665)",
+      "date": "2026-03-24T21:08:27+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 6422.",
+      "date": "2026-03-24T21:08:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "date": "2026-03-24T21:17:35+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H2665-2666)",
+      "date": "2026-03-24T22:30:44+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 378 - 32 (Roll no. 97).",
+      "date": "2026-03-24T22:56:48+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -187,12 +167,32 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-04T05:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 378 - 32 (Roll no. 97). (text: CR H2662-2663)",
+      "date": "2026-03-24T22:56:48+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-03-24T22:56:49+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "date": "2026-03-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"

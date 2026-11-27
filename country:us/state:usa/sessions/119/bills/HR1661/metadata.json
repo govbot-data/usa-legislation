@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Save America\u2019s Forgotten Equines Act of 2025"
+      "title": "To amend the Agriculture Improvement Act of 2018 to prohibit the slaughter of equines for human consumption."
     },
     {
       "note": "",
-      "title": "To amend the Agriculture Improvement Act of 2018 to prohibit the slaughter of equines for human consumption."
+      "title": "Save America\u2019s Forgotten Equines Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
-      "date": "2025-03-28T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-27T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-27T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
+      "date": "2025-03-28T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -1901,6 +1901,70 @@
       "organization_id": null
     },
     {
+      "name": "Sydney Kamlager-Dove",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sydney Kamlager-Dove\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Luz M. Rivas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Luz M. Rivas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ayanna Pressley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ayanna Pressley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Derrick Van Orden",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Derrick Van Orden\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Riley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Riley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sam T. Liccardo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sam T. Liccardo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Guy Reschenthaler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Guy Reschenthaler\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kelly Morrison",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kelly Morrison\"}",
+      "organization_id": null
+    },
+    {
       "name": "Vern Buchanan",
       "classification": "primary",
       "entity_type": "person",
@@ -2176,7 +2240,15 @@
       "H001081",
       "M000687",
       "L000600",
-      "M001246"
+      "M001246",
+      "K000400",
+      "R000620",
+      "P000617",
+      "V000135",
+      "R000622",
+      "L000607",
+      "R000610",
+      "M001234"
     ],
     "sponsor_bioguides": [
       "B001260"

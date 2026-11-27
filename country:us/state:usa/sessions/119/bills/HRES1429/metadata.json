@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Agriculture.",
+      "description": "Submitted in House",
       "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Agriculture.",
       "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -98,6 +98,22 @@
       "organization_id": null
     },
     {
+      "name": "John James",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John James\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mark Harris",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Harris\"}",
+      "organization_id": null
+    },
+    {
       "name": "David J. Taylor",
       "classification": "primary",
       "entity_type": "person",
@@ -144,7 +160,9 @@
       "B001321",
       "G000576",
       "V000135",
-      "M001211"
+      "M001211",
+      "J000307",
+      "H001102"
     ],
     "sponsor_bioguides": [
       "T000490"

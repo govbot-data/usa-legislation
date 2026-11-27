@@ -16,18 +16,6 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
-      "date": "2026-06-11T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
       "description": "Introduced in House",
       "date": "2026-06-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -38,9 +26,45 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on Energy and Commerce.",
+      "date": "2026-06-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Yvette D. Clarke",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yvette D. Clarke\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Frederica S. Wilson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frederica S. Wilson\"}",
+      "organization_id": null
+    },
     {
       "name": "Valerie P. Foushee",
       "classification": "primary",
@@ -81,7 +105,11 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "N000147",
+      "C001067",
+      "W000808"
+    ],
     "sponsor_bioguides": [
       "F000477"
     ]

@@ -21,18 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-      "date": "2025-01-17T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-01-16T16:03:34+00:00",
+      "description": "Referred to the House Committee on the Judiciary.",
+      "date": "2025-01-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 5. (consideration: CR H191-201)",
+      "date": "2025-01-16T14:19:52+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -41,8 +55,48 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 274 - 145 (Roll no. 17). (text: CR H191)",
-      "date": "2025-01-16T16:03:33+00:00",
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 30.",
+      "date": "2025-01-16T14:20:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-01-16T15:22:16+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Ms. Moore (WI) moved to recommit to the Committee on the Judiciary. (text: CR H200)",
+      "date": "2025-01-16T15:22:49+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
+      "date": "2025-01-16T15:23:02+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "On motion to recommit Failed by the Yeas and Nays: 206 - 213 (Roll no. 16).",
+      "date": "2025-01-16T15:52:59+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -63,8 +117,8 @@
       }
     },
     {
-      "description": "On motion to recommit Failed by the Yeas and Nays: 206 - 213 (Roll no. 16).",
-      "date": "2025-01-16T15:52:59+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 274 - 145 (Roll no. 17). (text: CR H191)",
+      "date": "2025-01-16T16:03:33+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -73,8 +127,8 @@
       }
     },
     {
-      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
-      "date": "2025-01-16T15:23:02+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-01-16T16:03:34+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -83,64 +137,10 @@
       }
     },
     {
-      "description": "Ms. Moore (WI) moved to recommit to the Committee on the Judiciary. (text: CR H200)",
-      "date": "2025-01-16T15:22:49+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "date": "2025-01-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-01-16T15:22:16+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 30.",
-      "date": "2025-01-16T14:20:09+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 5. (consideration: CR H191-201)",
-      "date": "2025-01-16T14:19:52+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on the Judiciary.",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-01-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"

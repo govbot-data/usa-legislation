@@ -16,10 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S5171; text: CR S5010)",
+      "description": "Introduced in Senate",
       "date": "2025-07-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"
@@ -38,12 +40,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
+      "description": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S5171; text: CR S5010)",
       "date": "2025-07-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"

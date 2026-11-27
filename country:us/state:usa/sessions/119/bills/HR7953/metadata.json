@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Fast-tracking Approval for Innovative Rare disease therapies Act"
+      "title": "To accelerate patient access to innovative medicines and clinical trials for life-threatening diseases by establishing a reciprocal approval mechanism with trusted international regulatory authorities."
     },
     {
       "note": "",
-      "title": "To accelerate patient access to innovative medicines and clinical trials for life-threatening diseases by establishing a reciprocal approval mechanism with trusted international regulatory authorities."
+      "title": "Fast-tracking Approval for Innovative Rare disease therapies Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2026-03-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-03-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -64,6 +64,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Seth Moulton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jimmy Patronis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jimmy Patronis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sam Graves",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sam Graves\"}",
       "organization_id": null
     },
     {
@@ -108,7 +124,9 @@
   "extras": {
     "cosponsor_bioguides": [
       "P000608",
-      "M001196"
+      "M001196",
+      "P000622",
+      "G000546"
     ],
     "sponsor_bioguides": [
       "S000250"

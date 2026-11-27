@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Aviation.",
+      "description": "Introduced in House",
       "date": "2025-05-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Subcommittee on Aviation.",
       "date": "2025-05-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -297,6 +297,14 @@
       "organization_id": null
     },
     {
+      "name": "Ami Bera",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ami Bera\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nicholas J. Begich",
       "classification": "primary",
       "entity_type": "person",
@@ -372,7 +380,8 @@
       "S000522",
       "R000622",
       "N000002",
-      "M001241"
+      "M001241",
+      "B001287"
     ],
     "sponsor_bioguides": [
       "B001323"

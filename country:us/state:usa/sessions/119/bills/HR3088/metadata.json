@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2025-05-12T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-04-30T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2025-05-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -70,6 +70,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Josh Riley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rudy Yakym",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rudy Yakym\"}",
       "organization_id": null
     },
     {
@@ -114,7 +122,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "S001221",
-      "R000622"
+      "R000622",
+      "Y000067"
     ],
     "sponsor_bioguides": [
       "B001321"

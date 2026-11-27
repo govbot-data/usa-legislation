@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on the Judiciary.",
-      "date": "2025-02-20T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-02-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2025-02-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -141,6 +141,14 @@
       "organization_id": null
     },
     {
+      "name": "Darline Graham",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Darline Graham\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Kennedy",
       "classification": "primary",
       "entity_type": "person",
@@ -192,7 +200,8 @@
       "M001198",
       "C001047",
       "H001104",
-      "G000359"
+      "G000359",
+      "G000608"
     ],
     "sponsor_bioguides": [
       "K000393"

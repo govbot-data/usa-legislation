@@ -16,21 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2025-05-09T17:04:45+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2025-05-09T17:04:13+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-01-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -38,8 +28,8 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-05-08T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "date": "2025-01-27T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -48,7 +38,47 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Yea-Nay Vote. 50 - 38. Record Vote Number: 238. (text: CR S2813)",
+      "description": "Senate Committee on Commerce, Science, and Transportation discharged, by petition, pursuant to 5 U.S.C. 802(c).",
+      "date": "2025-03-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 24.",
+      "date": "2025-03-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 235.",
+      "date": "2025-05-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by motion. (consideration: CR S2770-2772)",
+      "date": "2025-05-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Considered by Senate. (consideration: CR S2807, S2813)",
       "date": "2025-05-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -70,7 +100,7 @@
       }
     },
     {
-      "description": "Considered by Senate. (consideration: CR S2807, S2813)",
+      "description": "Passed Senate without amendment by Yea-Nay Vote. 50 - 38. Record Vote Number: 238. (text: CR S2813)",
       "date": "2025-05-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -80,8 +110,8 @@
       }
     },
     {
-      "description": "Measure laid before Senate by motion. (consideration: CR S2770-2772)",
-      "date": "2025-05-06T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-05-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -90,52 +120,22 @@
       }
     },
     {
-      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 235.",
-      "date": "2025-05-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 24.",
-      "date": "2025-03-05T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Senate Committee on Commerce, Science, and Transportation discharged, by petition, pursuant to 5 U.S.C. 802(c).",
-      "date": "2025-03-05T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "date": "2025-01-27T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-01-27T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2025-05-09T17:04:13+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2025-05-09T17:04:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"

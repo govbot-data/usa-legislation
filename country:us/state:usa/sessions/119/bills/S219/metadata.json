@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Veterans' Affairs. Hearings held. Hearings printed: S.Hrg. 119-86.",
-      "date": "2025-05-21T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-01-23T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-01-23T05:00:00+00:00",
+      "description": "Committee on Veterans' Affairs. Hearings held. Hearings printed: S.Hrg. 119-86.",
+      "date": "2025-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:05Z"
@@ -127,7 +127,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 3603",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1545",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

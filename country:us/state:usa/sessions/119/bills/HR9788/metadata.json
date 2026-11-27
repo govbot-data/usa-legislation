@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Federal Food, Drug, and Cosmetic Act to direct the Secretary of Health and Human Services to establish maximum permissible levels for contaminants in infant formulas, and for other purposes."
+      "title": "Formula Oversight, Regulation, and Manufacturing Uniformity for Life-sustaining Assurance Act of 2026"
     },
     {
       "note": "",
-      "title": "Formula Oversight, Regulation, and Manufacturing Uniformity for Life-sustaining Assurance Act of 2026"
+      "title": "To amend the Federal Food, Drug, and Cosmetic Act to direct the Secretary of Health and Human Services to establish maximum permissible levels for contaminants in infant formulas, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2026-07-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-07-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -56,6 +56,38 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Earl L. \\\"Buddy\\\" Carter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Harriet M. Hageman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "W. Gregory Steube",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"W. Gregory Steube\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Haridopolos",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Haridopolos\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Young Kim",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Young Kim\"}",
       "organization_id": null
     },
     {
@@ -99,7 +131,11 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "C001103"
+      "C001103",
+      "H001096",
+      "S001214",
+      "H001099",
+      "K000397"
     ],
     "sponsor_bioguides": [
       "M001199"

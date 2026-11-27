@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Air Guard Standardizing Tuition Assistance To Unify the Services Act of 2025"
+      "title": "A bill to require the Secretary of the Air Force to establish a permanent program to provide tuition assistance to members of the Air National Guard."
     },
     {
       "note": "",
-      "title": "A bill to require the Secretary of the Air Force to establish a permanent program to provide tuition assistance to members of the Air National Guard."
+      "title": "Air Guard Standardizing Tuition Assistance To Unify the Services Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Armed Services.",
-      "date": "2025-02-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-02-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Armed Services.",
+      "date": "2025-02-06T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -70,6 +70,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Michael Bennet\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
       "organization_id": null
     },
     {
@@ -121,7 +129,8 @@
     "cosponsor_bioguides": [
       "S001181",
       "M000934",
-      "B001267"
+      "B001267",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "H001061"

@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 537",
-  "title": "Protecting Access for Hunters and Anglers Act of 2025",
+  "title": "A bill to prohibit the Secretary of the Interior and the Secretary of Agriculture from prohibiting the use of lead ammunition or tackle on certain Federal land or water under the jurisdiction of the Secretary of the Interior and the Secretary of Agriculture, and for other purposes.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to prohibit the Secretary of the Interior and the Secretary of Agriculture from prohibiting the use of lead ammunition or tackle on certain Federal land or water under the jurisdiction of the Secretary of the Interior and the Secretary of Agriculture, and for other purposes."
+      "title": "Protecting Access for Hunters and Anglers Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Environment and Public Works.",
-      "date": "2025-02-12T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:09Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-02-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:09Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Environment and Public Works.",
+      "date": "2025-02-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:09Z"
@@ -317,6 +317,30 @@
       "organization_id": null
     },
     {
+      "name": "Darline Graham",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Darline Graham\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Todd Young",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Todd Young\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bernie Moreno",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bernie Moreno\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steve Daines",
       "classification": "primary",
       "entity_type": "person",
@@ -396,7 +420,10 @@
       "R000618",
       "C001056",
       "G000359",
-      "C001114"
+      "C001114",
+      "G000608",
+      "Y000064",
+      "M001242"
     ],
     "sponsor_bioguides": [
       "D000618"

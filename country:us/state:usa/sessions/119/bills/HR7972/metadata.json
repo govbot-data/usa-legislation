@@ -21,40 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 706.",
-      "date": "2026-09-08T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-10T10:11:02Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-807.",
-      "date": "2026-09-08T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-10T10:11:02Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 24 - 16.",
-      "date": "2026-07-01T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-07-01T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -73,15 +45,43 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-18T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-07-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 24 - 16.",
+      "date": "2026-07-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-807.",
+      "date": "2026-09-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-10T10:11:02Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 706.",
+      "date": "2026-09-08T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-10T10:11:02Z"
       }
     }
   ],
@@ -135,6 +135,17 @@
         {
           "url": "https://www.cbo.gov/publication/62710",
           "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "H. Rept. 119-807",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt807/CRPT-119hrpt807.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",

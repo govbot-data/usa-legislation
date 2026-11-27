@@ -21,23 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported (Amended) by Voice Vote.",
-      "date": "2026-07-20T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-07-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:08Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-07-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:08Z"
+        "log_file_created": "2026-07-22T08:35:15Z"
       }
     },
     {
@@ -53,15 +45,43 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-09T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-07-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
+        "log_file_created": "2026-08-09T06:21:08Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by Voice Vote.",
+      "date": "2026-07-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:08Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Intelligence. H. Rept. 119-886.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 781.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:16Z"
       }
     }
   ],
@@ -84,6 +104,21 @@
   ],
   "versions": [
     {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9624rh/xml/BILLS-119hr9624rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9624rh/pdf/BILLS-119hr9624rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-18",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -99,7 +134,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-886",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt886/CRPT-119hrpt886.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -124,7 +171,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:08Z",
+    "logs_latest_update": "2026-11-27T21:22:16Z",
     "text_extraction_latest_update": "2026-08-09T06:31:01.445693Z"
   }
 }

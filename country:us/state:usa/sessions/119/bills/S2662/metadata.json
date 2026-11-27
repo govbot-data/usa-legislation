@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Small Business and Entrepreneurship. Hearings held.",
-      "date": "2025-09-17T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-08-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-08-01T04:00:00+00:00",
+      "description": "Committee on Small Business and Entrepreneurship. Hearings held.",
+      "date": "2025-09-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -71,7 +71,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 1352",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10246",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

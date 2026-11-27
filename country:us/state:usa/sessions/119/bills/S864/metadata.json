@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Health, Education, Labor, and Pensions. Hearings held.",
-      "date": "2026-03-19T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-03-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -45,12 +47,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-03-05T05:00:00+00:00",
+      "description": "Committee on Health, Education, Labor, and Pensions. Hearings held.",
+      "date": "2026-03-19T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -275,6 +275,14 @@
       "organization_id": null
     },
     {
+      "name": "Elizabeth A. Warren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Elizabeth A. Warren\"}",
+      "organization_id": null
+    },
+    {
       "name": "Roger Marshall",
       "classification": "primary",
       "entity_type": "person",
@@ -347,7 +355,8 @@
       "G000555",
       "S001203",
       "W000790",
-      "F000479"
+      "F000479",
+      "W000817"
     ],
     "sponsor_bioguides": [
       "M001198"

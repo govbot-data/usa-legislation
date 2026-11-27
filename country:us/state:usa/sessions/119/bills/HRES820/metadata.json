@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Natural Resources.",
+      "description": "Submitted in House",
       "date": "2025-10-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Natural Resources.",
       "date": "2025-10-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -74,6 +74,14 @@
       "organization_id": null
     },
     {
+      "name": "Debbie Dingell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Debbie Dingell\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Thompson",
       "classification": "primary",
       "entity_type": "person",
@@ -85,6 +93,11 @@
   "related_bills": [
     {
       "identifier": "SRES 449",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1628",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -123,7 +136,8 @@
       "W000804",
       "S001218",
       "V000136",
-      "T000487"
+      "T000487",
+      "D000624"
     ],
     "sponsor_bioguides": [
       "T000460"

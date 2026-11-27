@@ -21,16 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2026-07-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:14Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-07-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -41,9 +31,27 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:14Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:14Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Tammy Duckworth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tammy Duckworth\"}",
+      "organization_id": null
+    },
     {
       "name": "Mark R. Warner",
       "classification": "primary",
@@ -84,7 +92,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "D000622"
+    ],
     "sponsor_bioguides": [
       "W000805"
     ]

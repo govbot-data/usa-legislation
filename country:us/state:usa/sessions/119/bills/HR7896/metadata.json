@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Science, Space, and Technology.",
+      "description": "Introduced in House",
       "date": "2026-03-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Science, Space, and Technology.",
       "date": "2026-03-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -52,6 +52,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Scott Franklin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joe Neguse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Neguse\"}",
       "organization_id": null
     },
     {
@@ -95,7 +103,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "F000472"
+      "F000472",
+      "N000191"
     ],
     "sponsor_bioguides": [
       "A000380"

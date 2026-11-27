@@ -25,23 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 49 - 0.",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-08-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-18T13:28:33Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-18T13:28:33Z"
+        "log_file_created": "2026-07-22T08:35:02Z"
       }
     },
     {
@@ -57,15 +49,43 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-08-08T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
+        "log_file_created": "2026-09-18T13:28:33Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 49 - 0.",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-18T13:28:33Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-889.",
+      "date": "2026-11-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:32Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 784.",
+      "date": "2026-11-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:32Z"
       }
     }
   ],
@@ -503,6 +523,30 @@
       "organization_id": null
     },
     {
+      "name": "Gabe Evans",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Evans\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gabe Amo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Amo\"}",
+      "organization_id": null
+    },
+    {
       "name": "Zachary Nunn",
       "classification": "primary",
       "entity_type": "person",
@@ -520,6 +564,21 @@
   ],
   "versions": [
     {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4936rh/xml/BILLS-119hr4936rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4936rh/pdf/BILLS-119hr4936rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-24",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -535,7 +594,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 4936, TRAPS Act",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62907",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -602,7 +673,10 @@
       "B001326",
       "C001121",
       "B001282",
-      "G000606"
+      "G000606",
+      "E000300",
+      "M001241",
+      "A000380"
     ],
     "sponsor_bioguides": [
       "N000193"
@@ -615,7 +689,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-18T13:28:43Z",
+    "logs_latest_update": "2026-11-27T21:22:32Z",
     "text_extraction_latest_update": "2026-09-18T13:30:54.294522Z"
   }
 }

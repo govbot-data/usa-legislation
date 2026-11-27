@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Water Resources and Environment.",
-      "date": "2025-11-19T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-11-18T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Water Resources and Environment.",
+      "date": "2025-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -217,6 +217,22 @@
       "organization_id": null
     },
     {
+      "name": "Michael Lawler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Lawler\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John W. Mannion",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John W. Mannion\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robert P. Bresnahan",
       "classification": "primary",
       "entity_type": "person",
@@ -282,7 +298,9 @@
       "L000397",
       "G000602",
       "L000590",
-      "C001055"
+      "C001055",
+      "L000599",
+      "M001231"
     ],
     "sponsor_bioguides": [
       "B001327"

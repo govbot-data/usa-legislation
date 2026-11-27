@@ -16,20 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
-      "date": "2026-02-06T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "date": "2026-02-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -48,12 +40,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-02-05T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "date": "2026-02-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+      "date": "2026-02-06T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -246,6 +246,38 @@
       "organization_id": null
     },
     {
+      "name": "Raul Ruiz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Raul Ruiz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Terri A. Sewell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Terri A. Sewell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Shri Thanedar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shri Thanedar\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Quigley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Quigley\"}",
+      "organization_id": null
+    },
+    {
       "name": "Lizzie Fletcher",
       "classification": "primary",
       "entity_type": "person",
@@ -308,7 +340,11 @@
       "M001196",
       "V000131",
       "D000631",
-      "G000553"
+      "G000553",
+      "R000599",
+      "S001185",
+      "T000488",
+      "Q000023"
     ],
     "sponsor_bioguides": [
       "F000468"

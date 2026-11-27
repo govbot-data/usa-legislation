@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Oversight and Government Reform.",
+      "description": "Submitted in House",
       "date": "2026-04-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Oversight and Government Reform.",
       "date": "2026-04-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -368,6 +368,22 @@
       "organization_id": null
     },
     {
+      "name": "April McClain Delaney",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"April McClain Delaney\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jamie Raskin",
       "classification": "primary",
       "entity_type": "person",
@@ -448,7 +464,9 @@
       "S001145",
       "T000469",
       "L000607",
-      "C001067"
+      "C001067",
+      "M001232",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "R000606"

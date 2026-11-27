@@ -21,8 +21,40 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 522.",
-      "date": "2026-07-27T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-07-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2025-07-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Committee on Health, Education, Labor, and Pensions. Hearings held.",
+      "date": "2026-03-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -41,45 +73,13 @@
       }
     },
     {
-      "description": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-      "date": "2026-07-22T04:00:00+00:00",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 522.",
+      "date": "2026-07-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:07Z"
-      }
-    },
-    {
-      "description": "Committee on Health, Education, Labor, and Pensions. Hearings held.",
-      "date": "2026-03-19T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2025-07-17T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-07-17T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
       }
     }
   ],
@@ -277,6 +277,14 @@
       "organization_id": null
     },
     {
+      "name": "Jeanne Shaheen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeanne Shaheen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Roger Marshall",
       "classification": "primary",
       "entity_type": "person",
@@ -371,7 +379,8 @@
       "K000377",
       "S001227",
       "F000479",
-      "G000574"
+      "G000574",
+      "S001181"
     ],
     "sponsor_bioguides": [
       "M001198"

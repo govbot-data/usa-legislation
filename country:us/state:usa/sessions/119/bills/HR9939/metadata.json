@@ -21,12 +21,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2026-07-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "description": "Sponsor introductory remarks on measure. (CR H4694)",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:08Z"
@@ -45,10 +43,12 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR H4694)",
-      "date": "2026-07-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2026-07-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:08Z"
@@ -113,6 +113,22 @@
       "organization_id": null
     },
     {
+      "name": "Maxwell Frost",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Maxwell Frost\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Summer L. Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Summer L. Lee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rashida Tlaib",
       "classification": "primary",
       "entity_type": "person",
@@ -159,7 +175,9 @@
       "P000607",
       "W000822",
       "C001080",
-      "C001072"
+      "C001072",
+      "F000476",
+      "L000602"
     ],
     "sponsor_bioguides": [
       "T000481"

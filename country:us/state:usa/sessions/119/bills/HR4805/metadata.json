@@ -25,20 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2026-06-30T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-07-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2025-10-22T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"
@@ -57,12 +49,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-07-29T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2025-10-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-06-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"
@@ -167,6 +167,22 @@
       "organization_id": null
     },
     {
+      "name": "Thomas H. Kean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas H. Kean\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Laura Friedman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Laura Friedman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jennifer A. Kiggans",
       "classification": "primary",
       "entity_type": "person",
@@ -218,7 +234,9 @@
       "P000048",
       "S001225",
       "L000598",
-      "P000622"
+      "P000622",
+      "K000398",
+      "F000483"
     ],
     "sponsor_bioguides": [
       "K000399"

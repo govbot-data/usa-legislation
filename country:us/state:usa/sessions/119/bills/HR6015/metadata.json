@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Oversight and Investigations.",
-      "date": "2025-11-20T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-11-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-11-10T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Oversight and Investigations.",
+      "date": "2025-11-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -393,6 +393,14 @@
       "organization_id": null
     },
     {
+      "name": "Analilia Mejia",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Analilia Mejia\"}",
+      "organization_id": null
+    },
+    {
       "name": "Delia C. Ramirez",
       "classification": "primary",
       "entity_type": "person",
@@ -480,7 +488,8 @@
       "F000477",
       "B000490",
       "S000185",
-      "W000808"
+      "W000808",
+      "M001246"
     ],
     "sponsor_bioguides": [
       "R000617"

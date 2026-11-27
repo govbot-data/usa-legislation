@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 2937",
-  "title": "AI LEAD Act",
+  "title": "A bill to establish legal standards for advanced artificial intelligence products.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Aligning Incentives for Leadership, Excellence, and Advancement in Development Act"
+      "title": "AI LEAD Act"
     },
     {
       "note": "",
-      "title": "A bill to establish legal standards for advanced artificial intelligence products."
+      "title": "Aligning Incentives for Leadership, Excellence, and Advancement in Development Act"
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on the Judiciary. (text: CR S6836-6838)",
-      "date": "2025-09-29T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:00Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-09-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:00Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on the Judiciary. (text: CR S6836-6838)",
+      "date": "2025-09-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -78,6 +78,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Marsha Blackburn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Timothy M. Kaine",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Timothy M. Kaine\"}",
       "organization_id": null
     },
     {
@@ -124,7 +132,8 @@
       "H001089",
       "W000800",
       "K000383",
-      "B001243"
+      "B001243",
+      "K000384"
     ],
     "sponsor_bioguides": [
       "D000563"

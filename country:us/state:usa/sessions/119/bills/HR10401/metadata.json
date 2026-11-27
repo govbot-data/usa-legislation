@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10401",
-  "title": "To require the Director of the U.S. Immigration and Customs Enforcement to carry out notification, review, reporting, and record preservation requirements relating to covered deaths involving U.S. Immigration and Customs Enforcement custody.",
+  "title": "No ICE Deaths in the Dark Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Director of the U.S. Immigration and Customs Enforcement to carry out notification, review, reporting, and record preservation requirements relating to covered deaths involving U.S. Immigration and Customs Enforcement custody."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10401"
@@ -16,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2026-09-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2026-09-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -226,6 +231,14 @@
       "organization_id": null
     },
     {
+      "name": "Maxine Waters",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Maxine Waters\"}",
+      "organization_id": null
+    },
+    {
       "name": "Shri Thanedar",
       "classification": "primary",
       "entity_type": "person",
@@ -235,7 +248,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10401ih/xml/BILLS-119hr10401ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10401ih/pdf/BILLS-119hr10401ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -272,7 +301,8 @@
       "Q000023",
       "C001072",
       "R000599",
-      "J000310"
+      "J000310",
+      "W000187"
     ],
     "sponsor_bioguides": [
       "T000488"

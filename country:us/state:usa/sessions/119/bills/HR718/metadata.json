@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
-      "date": "2025-02-28T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-23T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-23T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "date": "2025-02-28T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -193,6 +193,14 @@
       "organization_id": null
     },
     {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ryan K. Zinke",
       "classification": "primary",
       "entity_type": "person",
@@ -249,7 +257,8 @@
       "H001094",
       "S001211",
       "K000401",
-      "P000613"
+      "P000613",
+      "L000397"
     ],
     "sponsor_bioguides": [
       "Z000018"

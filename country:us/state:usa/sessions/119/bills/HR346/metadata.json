@@ -21,12 +21,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Sponsor introductory remarks on measure. (CR H96)",
       "date": "2025-01-13T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -45,10 +43,12 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR H96)",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-01-13T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -105,6 +105,14 @@
       "organization_id": null
     },
     {
+      "name": "Robert E. Latta",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert E. Latta\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Joyce",
       "classification": "primary",
       "entity_type": "person",
@@ -150,7 +158,8 @@
       "F000469",
       "F000472",
       "T000463",
-      "C001120"
+      "C001120",
+      "L000566"
     ],
     "sponsor_bioguides": [
       "J000302"

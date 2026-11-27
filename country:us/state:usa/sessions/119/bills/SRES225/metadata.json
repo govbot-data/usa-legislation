@@ -16,7 +16,17 @@
   ],
   "actions": [
     {
-      "description": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S6798-6799; text: CR 5/14/2025 S2930)",
+      "description": "Referred to the Committee on the Judiciary. (text: CR S2930)",
+      "date": "2025-05-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:16Z"
+      }
+    },
+    {
+      "description": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
       "date": "2025-09-19T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -38,18 +48,8 @@
       }
     },
     {
-      "description": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+      "description": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S6798-6799; text: CR 5/14/2025 S2930)",
       "date": "2025-09-19T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
-      }
-    },
-    {
-      "description": "Referred to the Committee on the Judiciary. (text: CR S2930)",
-      "date": "2025-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -78,6 +78,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Agreed to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres225ats/xml/BILLS-119sres225ats.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres225ats/pdf/BILLS-119sres225ats.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-09-19",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [

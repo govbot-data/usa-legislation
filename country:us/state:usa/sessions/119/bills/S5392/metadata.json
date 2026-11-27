@@ -1,30 +1,29 @@
 {
   "legislative_session": "119",
   "identifier": "S 5392",
-  "title": "A bill to amend the Higher Education Act of 1965 to require institutions of higher education, as a condition of participating in programs under title IV of such Act, to ensure that not more than 20 percent of the student athletes on a varsity sports team of the institution are international students, and for other purposes.",
+  "title": "TEAM USA Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Higher Education Act of 1965 to require institutions of higher education, as a condition of participating in programs under title IV of such Act, to ensure that not more than 20 percent of the student athletes on a varsity sports team of the institution are international students, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Training and Education for American Members in University Sports and Athletics Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5392"
     }
   ],
   "actions": [
-    {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-09-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:48Z"
-      }
-    },
     {
       "description": "Introduced in Senate",
       "date": "2026-09-14T04:00:00+00:00",
@@ -36,9 +35,35 @@
       "_processing": {
         "log_file_created": "2026-09-16T10:40:48Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-09-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:48Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Tommy Tuberville",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tommy Tuberville\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jim Banks",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Banks\"}",
+      "organization_id": null
+    },
     {
       "name": "Jon Husted",
       "classification": "primary",
@@ -48,8 +73,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10351",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5392is/xml/BILLS-119s5392is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5392is/pdf/BILLS-119s5392is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-14",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -63,7 +110,10 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "T000278",
+      "B001299"
+    ],
     "sponsor_bioguides": [
       "H001104"
     ]

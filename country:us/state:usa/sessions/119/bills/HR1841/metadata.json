@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Introduced in House",
       "date": "2025-03-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2025-03-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -68,14 +68,6 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Dave Min\"}",
-      "organization_id": null
-    },
-    {
-      "name": "James C. Moylan",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"James C. Moylan\"}",
       "organization_id": null
     },
     {
@@ -455,6 +447,14 @@
       "organization_id": null
     },
     {
+      "name": "Christopher R. Deluzio",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher R. Deluzio\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brad Sherman",
       "classification": "primary",
       "entity_type": "person",
@@ -463,7 +463,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 3446",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1369",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -498,7 +509,6 @@
       "B001302",
       "C001080",
       "M001241",
-      "M001219",
       "N000147",
       "A000380",
       "B001285",
@@ -545,7 +555,8 @@
       "M001160",
       "P000607",
       "N000002",
-      "M001232"
+      "M001232",
+      "D000530"
     ],
     "sponsor_bioguides": [
       "S000344"

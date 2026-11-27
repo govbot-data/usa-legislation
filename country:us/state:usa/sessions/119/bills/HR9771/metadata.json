@@ -21,43 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 669.",
-      "date": "2026-08-27T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-07-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-28T17:42:50Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-768.",
-      "date": "2026-08-27T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-28T17:42:50Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by the Yeas and Nays: 23 - 16.",
-      "date": "2026-07-22T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:15Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-07-22T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:15Z"
+        "log_file_created": "2026-07-22T08:35:04Z"
       }
     },
     {
@@ -73,15 +45,43 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-18T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:04Z"
+        "log_file_created": "2026-08-09T06:21:15Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by the Yeas and Nays: 23 - 16.",
+      "date": "2026-07-22T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:15Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-768.",
+      "date": "2026-08-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-28T17:42:50Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 669.",
+      "date": "2026-08-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-28T17:42:50Z"
       }
     }
   ],
@@ -136,7 +136,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 9771, Stopping Foreign Influence in Elections Act of 2026",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62835",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "H. Rept. 119-768",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt768/CRPT-119hrpt768.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

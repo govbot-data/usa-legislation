@@ -16,18 +16,20 @@
   ],
   "actions": [
     {
-      "description": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 251. (consideration: CR S5139-5140)",
-      "date": "2026-09-29T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-06-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-03T05:02:10Z"
+        "log_file_created": "2026-07-22T08:35:01Z"
       }
     },
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 456.",
-      "date": "2026-07-14T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-06-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -46,8 +48,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-06-17T04:00:00+00:00",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 456.",
+      "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -56,15 +58,13 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-06-17T04:00:00+00:00",
+      "description": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 251. (consideration: CR S5139-5140)",
+      "date": "2026-09-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
+        "log_file_created": "2026-10-03T05:02:10Z"
       }
     }
   ],

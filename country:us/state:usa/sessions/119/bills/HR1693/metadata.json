@@ -16,27 +16,51 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 671.",
-      "date": "2026-08-27T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-02-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:05Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Federal Lands.",
+      "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-28T17:42:55Z"
+        "log_file_created": "2026-07-22T08:35:05Z"
       }
     },
     {
-      "description": "Reported by the Committee on Natural Resources. H. Rept. 119-770.",
-      "date": "2026-08-27T04:00:00+00:00",
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-07-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-28T17:42:55Z"
+        "log_file_created": "2026-07-22T08:35:05Z"
       }
     },
     {
-      "description": "Ordered to be Reported by Unanimous Consent.",
+      "description": "Subcommittee on Federal Lands Discharged",
       "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -56,7 +80,7 @@
       }
     },
     {
-      "description": "Subcommittee on Federal Lands Discharged",
+      "description": "Ordered to be Reported by Unanimous Consent.",
       "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -66,47 +90,23 @@
       }
     },
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2026-07-01T04:00:00+00:00",
+      "description": "Reported by the Committee on Natural Resources. H. Rept. 119-770.",
+      "date": "2026-08-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
+        "log_file_created": "2026-08-28T17:42:55Z"
       }
     },
     {
-      "description": "Referred to the Subcommittee on Federal Lands.",
-      "date": "2026-06-24T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 671.",
+      "date": "2026-08-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-02-27T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-02-27T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:05Z"
+        "log_file_created": "2026-08-28T17:42:55Z"
       }
     }
   ],
@@ -121,6 +121,16 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "S 5307",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10157",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
     {
       "identifier": "S 790",
       "legislative_session": "119",
@@ -166,6 +176,17 @@
         {
           "url": "https://www.cbo.gov/publication/62637",
           "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "H. Rept. 119-770",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt770/CRPT-119hrpt770.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",

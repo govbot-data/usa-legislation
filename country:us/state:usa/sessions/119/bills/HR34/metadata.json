@@ -25,30 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2026-02-10T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Federal Lands.",
-      "date": "2026-02-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
-      "date": "2025-01-31T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -67,12 +49,30 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-03T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "date": "2025-01-31T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Federal Lands.",
+      "date": "2026-02-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-02-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -201,6 +201,14 @@
       "organization_id": null
     },
     {
+      "name": "Scott Perry",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott Perry\"}",
+      "organization_id": null
+    },
+    {
       "name": "Paul A. Gosar",
       "classification": "primary",
       "entity_type": "person",
@@ -255,7 +263,8 @@
       "V000135",
       "F000469",
       "B001291",
-      "B001323"
+      "B001323",
+      "P000605"
     ],
     "sponsor_bioguides": [
       "G000565"

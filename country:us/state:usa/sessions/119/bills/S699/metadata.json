@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Indian Affairs. Hearings held.",
-      "date": "2026-02-04T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-02-24T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-02-24T05:00:00+00:00",
+      "description": "Committee on Indian Affairs. Hearings held.",
+      "date": "2026-02-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"

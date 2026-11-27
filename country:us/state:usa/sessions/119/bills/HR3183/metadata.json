@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Committee Hearings Held",
-      "date": "2026-05-20T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-05-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-05-05T04:00:00+00:00",
+      "description": "Committee Hearings Held",
+      "date": "2026-05-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
@@ -125,6 +125,38 @@
       "organization_id": null
     },
     {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Quigley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Quigley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John W. Mannion",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John W. Mannion\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nikki Budzinski",
       "classification": "primary",
       "entity_type": "person",
@@ -178,7 +210,11 @@
       "M001237",
       "M001238",
       "S001218",
-      "T000481"
+      "T000481",
+      "V000138",
+      "Q000023",
+      "G000583",
+      "M001231"
     ],
     "sponsor_bioguides": [
       "B001315"

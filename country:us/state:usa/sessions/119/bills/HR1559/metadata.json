@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1559, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
-      "date": "2025-11-20T22:41:43+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-25T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-25T05:00:00+00:00",
+      "description": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1559, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+      "date": "2025-11-20T22:41:43+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"
@@ -225,6 +225,14 @@
       "organization_id": null
     },
     {
+      "name": "Jahana Hayes",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jahana Hayes\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gerald E. Connolly",
       "classification": "primary",
       "entity_type": "person",
@@ -285,7 +293,8 @@
       "H001094",
       "E000296",
       "P000597",
-      "T000488"
+      "T000488",
+      "H001081"
     ],
     "sponsor_bioguides": [
       "C001078"

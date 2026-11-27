@@ -21,28 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported by the Yeas and Nays: 36 - 0.",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-19T10:48:51Z"
+        "log_file_created": "2026-07-22T08:35:13Z"
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Referred to the House Committee on Energy and Commerce.",
+      "date": "2026-03-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-19T10:48:51Z"
+        "log_file_created": "2026-07-22T08:35:13Z"
       }
     },
     {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2026-09-01T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+      "date": "2026-03-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -61,8 +65,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
-      "date": "2026-03-16T04:00:00+00:00",
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2026-09-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -71,27 +75,23 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
-      "date": "2026-03-16T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
+        "log_file_created": "2026-09-19T10:48:51Z"
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-16T04:00:00+00:00",
+      "description": "Ordered to be Reported by the Yeas and Nays: 36 - 0.",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
+        "log_file_created": "2026-09-19T10:48:51Z"
       }
     }
   ],
@@ -265,6 +265,38 @@
       "organization_id": null
     },
     {
+      "name": "Michael Lawler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Lawler\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Linda T. S\u00e1nchez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Linda T. S\\u00e1nchez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Garamendi",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Garamendi\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Raja Krishnamoorthi",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Raja Krishnamoorthi\"}",
+      "organization_id": null
+    },
+    {
       "name": "Kevin Mullin",
       "classification": "primary",
       "entity_type": "person",
@@ -325,7 +357,11 @@
       "H000874",
       "S001230",
       "J000301",
-      "P000609"
+      "P000609",
+      "L000599",
+      "S001156",
+      "G000559",
+      "K000391"
     ],
     "sponsor_bioguides": [
       "M001225"

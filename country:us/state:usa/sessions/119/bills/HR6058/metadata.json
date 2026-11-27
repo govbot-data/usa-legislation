@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Semiconductor Technology Resilience, Integrity, and Defense Enhancement Act"
+      "title": "To provide for multilateral semiconductor technology supply chain coordination, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide for multilateral semiconductor technology supply chain coordination, and for other purposes."
+      "title": "Semiconductor Technology Resilience, Integrity, and Defense Enhancement Act"
     }
   ],
   "other_identifiers": [
@@ -25,20 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 44 - 0.",
-      "date": "2026-04-22T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-11-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-04-22T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -57,12 +49,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-11-17T05:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-04-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 44 - 0.",
+      "date": "2026-04-22T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -111,7 +111,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5400",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

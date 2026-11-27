@@ -16,31 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-12-18T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
-      }
-    },
-    {
-      "description": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S8874; text: CR S8874)",
-      "date": "2025-12-17T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment by Unanimous Consent.",
-      "date": "2025-12-17T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Introduced in House",
+      "date": "2025-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -48,18 +28,8 @@
       }
     },
     {
-      "description": "Received in the Senate.",
-      "date": "2025-12-15T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-12-11T21:44:44+00:00",
+      "description": "Mr. Rogers (AL) asked unanimous consent to consider as introduced.",
+      "date": "2025-12-11T21:44:18+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -68,8 +38,8 @@
       }
     },
     {
-      "description": "On agreeing to the resolution Agreed to without objection. (text: CR H5802)",
-      "date": "2025-12-11T21:44:43+00:00",
+      "description": "Considered by unanimous consent. (consideration: CR H5802)",
+      "date": "2025-12-11T21:44:19+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -90,8 +60,8 @@
       }
     },
     {
-      "description": "Considered by unanimous consent. (consideration: CR H5802)",
-      "date": "2025-12-11T21:44:19+00:00",
+      "description": "On agreeing to the resolution Agreed to without objection. (text: CR H5802)",
+      "date": "2025-12-11T21:44:43+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -100,8 +70,8 @@
       }
     },
     {
-      "description": "Mr. Rogers (AL) asked unanimous consent to consider as introduced.",
-      "date": "2025-12-11T21:44:18+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-12-11T21:44:44+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -110,12 +80,42 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate.",
+      "date": "2025-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:56Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment by Unanimous Consent.",
+      "date": "2025-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:56Z"
+      }
+    },
+    {
+      "description": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S8874; text: CR S8874)",
+      "date": "2025-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:56Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"

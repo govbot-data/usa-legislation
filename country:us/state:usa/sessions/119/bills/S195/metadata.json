@@ -21,121 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Became Public Law No: 119-121.",
-      "date": "2026-10-09T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-01-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "became-law"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-14T04:36:10Z"
-      }
-    },
-    {
-      "description": "Signed by President.",
-      "date": "2026-10-09T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "executive-signature"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-14T04:36:10Z"
-      }
-    },
-    {
-      "description": "Presented to President.",
-      "date": "2026-09-29T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "executive-receipt"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:11Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-09-15T22:52:52+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:46Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5666-5667)",
-      "date": "2026-09-15T22:52:50+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:11Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5666-5667)",
-      "date": "2026-09-15T22:52:50+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:11Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on S. 195.",
-      "date": "2026-09-15T22:46:26+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:46Z"
-      }
-    },
-    {
-      "description": "Considered under suspension of the rules. (consideration: CR H5666-5667)",
-      "date": "2026-09-15T22:46:25+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:11Z"
-      }
-    },
-    {
-      "description": "Mr. Guthrie moved to suspend the rules and pass the bill.",
-      "date": "2026-09-15T22:46:14+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:46Z"
-      }
-    },
-    {
-      "description": "Held at the desk.",
-      "date": "2025-05-15T17:24:05+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2025-05-15T17:06:03+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -143,8 +33,8 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-05-15T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "date": "2025-01-22T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -153,8 +43,28 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S2933; text: CR S2933)",
-      "date": "2025-05-14T04:00:00+00:00",
+      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported without amendment favorably.",
+      "date": "2025-02-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz without amendment. With written report No. 119-4.",
+      "date": "2025-03-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 30.",
+      "date": "2025-03-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -175,8 +85,8 @@
       }
     },
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 30.",
-      "date": "2025-03-14T04:00:00+00:00",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S2933; text: CR S2933)",
+      "date": "2025-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -185,8 +95,8 @@
       }
     },
     {
-      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz without amendment. With written report No. 119-4.",
-      "date": "2025-03-14T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-05-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -195,35 +105,125 @@
       }
     },
     {
-      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported without amendment favorably.",
-      "date": "2025-02-05T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
-      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "date": "2025-01-22T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:02Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-01-22T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2025-05-15T17:06:03+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2025-05-15T17:24:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:02Z"
+      }
+    },
+    {
+      "description": "Mr. Guthrie moved to suspend the rules and pass the bill.",
+      "date": "2026-09-15T22:46:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:46Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H5666-5667)",
+      "date": "2026-09-15T22:46:25+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:11Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on S. 195.",
+      "date": "2026-09-15T22:46:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:46Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5666-5667)",
+      "date": "2026-09-15T22:52:50+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:11Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5666-5667)",
+      "date": "2026-09-15T22:52:50+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:11Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-09-15T22:52:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:46Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-09-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:11Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-10-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-14T04:36:10Z"
+      }
+    },
+    {
+      "description": "Became Public Law No: 119-121.",
+      "date": "2026-10-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-14T04:36:10Z"
       }
     }
   ],
@@ -281,6 +281,11 @@
     {
       "identifier": "HR 1768",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4212",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -351,6 +356,21 @@
         }
       ],
       "date": "2025-01-22",
+      "classification": ""
+    },
+    {
+      "note": "Public Law",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ121/uslm/PLAW-119publ121.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ121/uslm/PLAW-119publ121.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-10",
       "classification": ""
     }
   ],

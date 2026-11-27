@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Star Print ordered on the measure.",
-      "date": "2025-09-02T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-04-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-04-10T04:00:00+00:00",
+      "description": "Star Print ordered on the measure.",
+      "date": "2025-09-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -98,6 +98,16 @@
   "related_bills": [
     {
       "identifier": "HR 2884",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9877",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5066",
       "legislative_session": "119",
       "relation_type": "companion"
     }

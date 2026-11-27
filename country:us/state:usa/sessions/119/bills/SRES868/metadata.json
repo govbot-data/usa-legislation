@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Veterans' Affairs.",
+      "description": "Submitted in Senate",
       "date": "2026-09-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -26,7 +26,7 @@
       }
     },
     {
-      "description": "Submitted in Senate",
+      "description": "Referred to the Committee on Veterans' Affairs. (text: CR S4803-4804)",
       "date": "2026-09-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -190,6 +190,22 @@
       "organization_id": null
     },
     {
+      "name": "Ben R. Luj\u00e1n",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ben R. Luj\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Bennet",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Bennet\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeff Merkley",
       "classification": "primary",
       "entity_type": "person",
@@ -198,8 +214,35 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HRES 1572",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SRES 408",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres868is/xml/BILLS-119sres868is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres868is/pdf/BILLS-119sres868is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -232,7 +275,9 @@
       "S001203",
       "W000817",
       "W000802",
-      "W000779"
+      "W000779",
+      "L000570",
+      "B001267"
     ],
     "sponsor_bioguides": [
       "M001176"

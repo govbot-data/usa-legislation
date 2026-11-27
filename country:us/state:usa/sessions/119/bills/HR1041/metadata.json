@@ -25,18 +25,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
-      "date": "2026-06-02T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-02-06T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
       }
     },
     {
-      "description": "The title of the measure was amended. Agreed to without objection.",
-      "date": "2026-05-21T22:13:35+00:00",
+      "description": "Referred to the House Committee on Veterans' Affairs.",
+      "date": "2025-02-06T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-05-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -45,8 +59,8 @@
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-05-21T22:13:31+00:00",
+      "description": "Ordered to be Reported by the Yeas and Nays: 13 - 11.",
+      "date": "2025-05-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -55,8 +69,118 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 216 - 201 (Roll no. 190). (text: CR H3684-3685)",
-      "date": "2026-05-21T22:13:29+00:00",
+      "description": "Reported (Amended) by the Committee on Veterans' Affairs. H. Rept. 119-143.",
+      "date": "2025-06-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 112.",
+      "date": "2025-06-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 1300 Reported to House. Rule provides for consideration of H.R. 1041, H.R. 6047 and H.R. 1329. The resolution provides for consideration of H.R. 1041, H.R. 6047, and H.R. 1329 under a closed rule. The resolution provides for one hour of general debate and one motion to recommit on each bill.",
+      "date": "2026-05-19T20:26:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 1300. (consideration: CR H3684-3692)",
+      "date": "2026-05-21T16:15:38+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of H.R. 1041, H.R. 6047 and H.R. 1329. The resolution provides for consideration of H.R. 1041, H.R. 6047, and H.R. 1329 under a closed rule. The resolution provides for one hour of general debate and one motion to recommit on each bill.",
+      "date": "2026-05-21T16:15:43+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 1041.",
+      "date": "2026-05-21T16:16:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2026-05-21T17:16:17+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Ms. Morrison moved to recommit to the Committee on Veterans' Affairs. (CR H3692)",
+      "date": "2026-05-21T17:16:39+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
+      "date": "2026-05-21T17:16:51+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 1041, the Chair put the question on motion to recommit and by voice vote, announced the ayes had prevailed. Mr. Bost demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "date": "2026-05-21T17:16:59+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H3710-3711)",
+      "date": "2026-05-21T22:01:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "On motion to recommit Failed by the Yeas and Nays: 208 - 210 (Roll no. 189).",
+      "date": "2026-05-21T22:07:32+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -77,8 +201,8 @@
       }
     },
     {
-      "description": "On motion to recommit Failed by the Yeas and Nays: 208 - 210 (Roll no. 189).",
-      "date": "2026-05-21T22:07:32+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 216 - 201 (Roll no. 190). (text: CR H3684-3685)",
+      "date": "2026-05-21T22:13:29+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -87,8 +211,8 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H3710-3711)",
-      "date": "2026-05-21T22:01:26+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-05-21T22:13:31+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -97,8 +221,8 @@
       }
     },
     {
-      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 1041, the Chair put the question on motion to recommit and by voice vote, announced the ayes had prevailed. Mr. Bost demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
-      "date": "2026-05-21T17:16:59+00:00",
+      "description": "The title of the measure was amended. Agreed to without objection.",
+      "date": "2026-05-21T22:13:35+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -107,134 +231,10 @@
       }
     },
     {
-      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
-      "date": "2026-05-21T17:16:51+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "date": "2026-06-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Ms. Morrison moved to recommit to the Committee on Veterans' Affairs. (CR H3692)",
-      "date": "2026-05-21T17:16:39+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2026-05-21T17:16:17+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 1041.",
-      "date": "2026-05-21T16:16:45+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of H.R. 1041, H.R. 6047 and H.R. 1329. The resolution provides for consideration of H.R. 1041, H.R. 6047, and H.R. 1329 under a closed rule. The resolution provides for one hour of general debate and one motion to recommit on each bill.",
-      "date": "2026-05-21T16:15:43+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 1300. (consideration: CR H3684-3692)",
-      "date": "2026-05-21T16:15:38+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 1300 Reported to House. Rule provides for consideration of H.R. 1041, H.R. 6047 and H.R. 1329. The resolution provides for consideration of H.R. 1041, H.R. 6047, and H.R. 1329 under a closed rule. The resolution provides for one hour of general debate and one motion to recommit on each bill.",
-      "date": "2026-05-19T20:26:45+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 112.",
-      "date": "2025-06-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Veterans' Affairs. H. Rept. 119-143.",
-      "date": "2025-06-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by the Yeas and Nays: 13 - 11.",
-      "date": "2025-05-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-05-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Veterans' Affairs.",
-      "date": "2025-02-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-02-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -892,6 +892,39 @@
         {
           "url": "https://www.congress.gov/amendment/119th-congress/house-amendment/221",
           "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 1 - Cloud (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/CLOUTX_082_xml260515170257518.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Takano (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/h1041_rc_amdt_01_xml - Mental Illness260518181400454.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 3 - Takano (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/h1041_rc_amdt_02_xml - Longterm Outcomes260518181707309.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",

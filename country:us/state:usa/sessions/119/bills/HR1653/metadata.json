@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HR 1653",
-  "title": "Civil Investigative Demand Reform Act of 2025",
+  "title": "Civil Investigative Demand Reform Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -9,6 +9,10 @@
   "subject": [],
   "abstracts": [],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Civil Investigative Demand Reform Act of 2025"
+    },
     {
       "note": "",
       "title": "To reform the civil investigative demand process of the Bureau of Consumer Financial Protection."
@@ -21,23 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 20.",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-27T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-18T13:28:25Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-18T13:28:25Z"
+        "log_file_created": "2026-07-22T08:34:57Z"
       }
     },
     {
@@ -53,15 +49,43 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-27T05:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
+        "log_file_created": "2026-09-18T13:28:25Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 20.",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-18T13:28:25Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-890.",
+      "date": "2026-11-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:08Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 785.",
+      "date": "2026-11-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:08Z"
       }
     }
   ],
@@ -126,6 +150,21 @@
   "related_bills": [],
   "versions": [
     {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1653rh/xml/BILLS-119hr1653rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1653rh/pdf/BILLS-119hr1653rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-24",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -173,7 +212,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-18T13:28:31Z",
+    "logs_latest_update": "2026-11-27T21:22:08Z",
     "text_extraction_latest_update": "2026-09-18T13:30:33.828438Z"
   }
 }

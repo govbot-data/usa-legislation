@@ -21,8 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Agriculture, Nutrition, and Forestry.",
-      "date": "2025-07-17T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-01-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "date": "2025-01-30T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -41,22 +53,10 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2025-01-30T05:00:00+00:00",
+      "description": "Referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "date": "2025-07-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-01-30T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -89,7 +89,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10917",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Reference Change Senate",

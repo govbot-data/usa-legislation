@@ -16,6 +16,16 @@
   ],
   "actions": [
     {
+      "description": "Submitted in House",
+      "date": "2025-02-06T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:19Z"
+      }
+    },
+    {
       "description": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2025-02-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -25,16 +35,6 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2025-02-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:19Z"
       }
     }
   ],
@@ -352,7 +352,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HCONRES 21",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HCONRES 10",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

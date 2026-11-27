@@ -16,13 +16,15 @@
   ],
   "actions": [
     {
-      "description": "Committee on Indian Affairs. Hearings held.",
-      "date": "2026-07-29T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
+        "log_file_created": "2026-07-22T08:35:15Z"
       }
     },
     {
@@ -36,15 +38,23 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-12-18T05:00:00+00:00",
+      "description": "Committee on Indian Affairs. Hearings held.",
+      "date": "2026-07-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:24Z"
       }
     }
   ],
@@ -117,7 +127,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:11Z",
+    "logs_latest_update": "2026-11-27T21:22:24Z",
     "text_extraction_latest_update": "2026-08-09T06:35:07.477387Z"
   }
 }

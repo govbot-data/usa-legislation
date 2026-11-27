@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -167,6 +167,22 @@
       "organization_id": null
     },
     {
+      "name": "Salud O. Carbajal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Salud O. Carbajal\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Robert C. \"Bobby\" Scott",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert C. \\\"Bobby\\\" Scott\"}",
+      "organization_id": null
+    },
+    {
       "name": "Joseph D. Morelle",
       "classification": "primary",
       "entity_type": "person",
@@ -177,8 +193,23 @@
   ],
   "related_bills": [
     {
+      "identifier": "HR 8760",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1595",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 4926",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 867",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -227,7 +258,9 @@
       "C001119",
       "C001123",
       "T000487",
-      "C001055"
+      "C001055",
+      "C001112",
+      "S000185"
     ],
     "sponsor_bioguides": [
       "M001206"

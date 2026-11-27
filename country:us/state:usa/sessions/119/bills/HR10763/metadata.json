@@ -21,18 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
-      "date": "2026-10-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-07T12:28:16Z"
-      }
-    },
-    {
       "description": "Introduced in House",
       "date": "2026-10-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -43,9 +31,29 @@
       "_processing": {
         "log_file_created": "2026-10-07T12:28:16Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on Energy and Commerce.",
+      "date": "2026-10-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-07T12:28:16Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Debbie Wasserman Schultz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Debbie Wasserman Schultz\"}",
+      "organization_id": null
+    },
     {
       "name": "Julia Letlow",
       "classification": "primary",
@@ -86,7 +94,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "W000797"
+    ],
     "sponsor_bioguides": [
       "L000595"
     ]

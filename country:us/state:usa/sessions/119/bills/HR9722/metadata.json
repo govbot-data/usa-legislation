@@ -21,43 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 680.",
-      "date": "2026-08-27T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-07-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-28T17:42:53Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-779.",
-      "date": "2026-08-27T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-28T17:42:53Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 23 - 16.",
-      "date": "2026-07-22T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-07-22T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
+        "log_file_created": "2026-07-22T08:35:18Z"
       }
     },
     {
@@ -73,15 +45,43 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-16T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 23 - 16.",
+      "date": "2026-07-22T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:11Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-779.",
+      "date": "2026-08-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-28T17:42:53Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 680.",
+      "date": "2026-08-27T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-28T17:42:53Z"
       }
     }
   ],
@@ -216,7 +216,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 9722, Fair Treatment of Religious Organizations Act of 2026",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62836",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "H. Rept. 119-779",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt779/CRPT-119hrpt779.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

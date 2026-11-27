@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5634",
-  "title": "A bill to amend the Higher Education Act of 1965 to provide additional amounts of loan forgiveness to teachers of English learners and teachers of bilingual and dual language immersion students, and for other purposes.",
+  "title": "SPELL Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Higher Education Act of 1965 to provide additional amounts of loan forgiveness to teachers of English learners and teachers of bilingual and dual language immersion students, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Supporting Providers of English Language Learning Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5634"
@@ -16,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor introductory remarks on measure: CR S5265)",
-      "date": "2026-09-30T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:17Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-09-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:17Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor introductory remarks on measure: CR S5265)",
+      "date": "2026-09-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-03T05:02:17Z"
@@ -48,6 +57,22 @@
       "organization_id": null
     },
     {
+      "name": "Brian Schatz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brian Schatz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adam B. Schiff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam B. Schiff\"}",
+      "organization_id": null
+    },
+    {
       "name": "Alex Padilla",
       "classification": "primary",
       "entity_type": "person",
@@ -56,8 +81,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 6711",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5634is/xml/BILLS-119s5634is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5634is/pdf/BILLS-119s5634is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -72,7 +119,9 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "K000394"
+      "K000394",
+      "S001194",
+      "S001150"
     ],
     "sponsor_bioguides": [
       "P000145"

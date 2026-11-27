@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Trafficker Restrictions for Aviation, Federal Freight, and Interstate Carriers Act of 2025"
+      "title": "A bill to amend titles 46 and 49, United States Code, to require that individuals who commit human trafficking violations be permanently disqualified from obtaining certain licenses issued by the Department of Homeland Security and the Department of Transportation, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend titles 46 and 49, United States Code, to require that individuals who commit human trafficking violations be permanently disqualified from obtaining certain licenses issued by the Department of Homeland Security and the Department of Transportation, and for other purposes."
+      "title": "Trafficker Restrictions for Aviation, Federal Freight, and Interstate Carriers Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "date": "2025-11-05T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-11-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "date": "2025-11-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -54,6 +54,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Catherine Cortez Masto\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
       "organization_id": null
     },
     {
@@ -97,7 +105,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "C001113"
+      "C001113",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "B001243"

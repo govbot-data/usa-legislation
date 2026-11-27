@@ -21,18 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
-      "date": "2026-08-31T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-02T10:11:40Z"
-      }
-    },
-    {
       "description": "Introduced in House",
       "date": "2026-08-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -43,15 +31,27 @@
       "_processing": {
         "log_file_created": "2026-09-02T10:11:40Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on Ways and Means.",
+      "date": "2026-08-31T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-02T10:11:40Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Suzan K. DelBene",
+      "name": "Thomas R. Suozzi",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Suzan K. DelBene\"}",
+      "person_id": "~{\"name\": \"Thomas R. Suozzi\"}",
       "organization_id": null
     },
     {
@@ -63,7 +63,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 3924",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -95,7 +101,7 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "D000617"
+      "S001201"
     ],
     "sponsor_bioguides": [
       "M001205"

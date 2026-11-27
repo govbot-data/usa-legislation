@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2025-09-22T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-10T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2025-09-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -74,6 +74,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Susie Lee\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas H. Kean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas H. Kean\"}",
       "organization_id": null
     },
     {
@@ -118,7 +126,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "S000168",
-      "L000590"
+      "L000590",
+      "K000398"
     ],
     "sponsor_bioguides": [
       "L000599"

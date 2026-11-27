@@ -16,31 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "date": "2025-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-09-15T19:11:30+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4273)",
-      "date": "2025-09-15T19:11:28+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -48,11 +28,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4273: 1)",
-      "date": "2025-09-15T19:11:28+00:00",
+      "description": "Referred to the Committee on Small Business, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2025-09-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -60,8 +40,8 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 5100.",
-      "date": "2025-09-15T19:01:03+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-09-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -70,8 +50,8 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules. (consideration: CR H4273)",
-      "date": "2025-09-15T19:01:01+00:00",
+      "description": "Ordered to be Reported by the Yeas and Nays: 27 - 0.",
+      "date": "2025-09-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -80,17 +60,7 @@
       }
     },
     {
-      "description": "Mr. Williams (TX) moved to suspend the rules and pass the bill.",
-      "date": "2025-09-15T19:01:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 221.",
+      "description": "Reported by the Committee on Small Business. H. Rept. 119-265, Part I.",
       "date": "2025-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -110,7 +80,7 @@
       }
     },
     {
-      "description": "Reported by the Committee on Small Business. H. Rept. 119-265, Part I.",
+      "description": "Placed on the Union Calendar, Calendar No. 221.",
       "date": "2025-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -120,8 +90,8 @@
       }
     },
     {
-      "description": "Ordered to be Reported by the Yeas and Nays: 27 - 0.",
-      "date": "2025-09-09T04:00:00+00:00",
+      "description": "Mr. Williams (TX) moved to suspend the rules and pass the bill.",
+      "date": "2025-09-15T19:01:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -130,8 +100,8 @@
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-09-09T04:00:00+00:00",
+      "description": "Considered under suspension of the rules. (consideration: CR H4273)",
+      "date": "2025-09-15T19:01:01+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -140,11 +110,21 @@
       }
     },
     {
-      "description": "Referred to the Committee on Small Business, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2025-09-02T04:00:00+00:00",
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 5100.",
+      "date": "2025-09-15T19:01:03+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4273: 1)",
+      "date": "2025-09-15T19:11:28+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -152,12 +132,32 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-02T04:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4273)",
+      "date": "2025-09-15T19:11:28+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-09-15T19:11:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "date": "2025-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"

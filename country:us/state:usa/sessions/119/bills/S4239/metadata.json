@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held.",
-      "date": "2026-07-15T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-03-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-03-26T04:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held.",
+      "date": "2026-07-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -91,6 +91,11 @@
     {
       "identifier": "HR 8099",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5508",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

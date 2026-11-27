@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2025-02-20T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-15T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2025-02-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -225,6 +225,14 @@
       "organization_id": null
     },
     {
+      "name": "Gilbert Ray Cisneros",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gilbert Ray Cisneros\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nick LaLota",
       "classification": "primary",
       "entity_type": "person",
@@ -285,7 +293,8 @@
       "F000466",
       "M000317",
       "S001216",
-      "K000402"
+      "K000402",
+      "C001123"
     ],
     "sponsor_bioguides": [
       "L000598"

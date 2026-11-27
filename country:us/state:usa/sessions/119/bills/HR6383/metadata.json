@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Armed Services.",
+      "description": "Introduced in House",
       "date": "2025-12-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Armed Services.",
       "date": "2025-12-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -103,6 +103,14 @@
       "organization_id": null
     },
     {
+      "name": "Seth Moulton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Moulton\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gilbert Ray Cisneros",
       "classification": "primary",
       "entity_type": "person",
@@ -160,7 +168,8 @@
       "H001098",
       "K000397",
       "E000299",
-      "H001085"
+      "H001085",
+      "M001196"
     ],
     "sponsor_bioguides": [
       "C001123"

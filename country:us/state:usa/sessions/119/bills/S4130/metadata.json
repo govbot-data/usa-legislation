@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Small Business and Entrepreneurship. Hearings held.",
+      "description": "Introduced in Senate",
       "date": "2026-03-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -45,12 +47,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
+      "description": "Committee on Small Business and Entrepreneurship. Hearings held.",
       "date": "2026-03-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -80,6 +80,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"James Lankford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
       "organization_id": null
     },
     {
@@ -131,7 +139,8 @@
     "cosponsor_bioguides": [
       "S001217",
       "L000571",
-      "L000575"
+      "L000575",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "E000295"

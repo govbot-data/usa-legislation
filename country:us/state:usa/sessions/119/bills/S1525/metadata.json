@@ -21,39 +21,39 @@
   ],
   "actions": [
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-08-10T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-04-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "date": "2025-04-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-12T07:38:36Z"
+        "log_file_created": "2026-07-22T08:35:11Z"
       }
     },
     {
-      "description": "Held at the desk.",
-      "date": "2026-08-10T15:10:32+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.",
+      "date": "2026-08-07T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-12T07:38:36Z"
+        "log_file_created": "2026-08-09T06:21:15Z"
       }
     },
     {
-      "description": "Received in the House.",
-      "date": "2026-08-10T15:02:22+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "receipt"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-12T07:38:36Z"
-      }
-    },
-    {
-      "description": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S4586-4588)",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S4551)",
       "date": "2026-08-07T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -75,7 +75,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S4551)",
+      "description": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S4586-4588)",
       "date": "2026-08-07T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -85,35 +85,35 @@
       }
     },
     {
-      "description": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.",
-      "date": "2026-08-07T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-08-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:15Z"
+        "log_file_created": "2026-08-12T07:38:36Z"
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "date": "2025-04-30T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-04-30T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2026-08-10T15:02:22+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
+        "log_file_created": "2026-08-12T07:38:36Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-08-10T15:10:32+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-12T07:38:36Z"
       }
     }
   ],
@@ -152,6 +152,11 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "HR 10167",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
     {
       "identifier": "HR 3074",
       "legislative_session": "119",

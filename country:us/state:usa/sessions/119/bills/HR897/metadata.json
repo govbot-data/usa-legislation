@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Aviation.",
-      "date": "2025-02-01T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-31T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-31T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Aviation.",
+      "date": "2025-02-01T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
@@ -185,6 +185,14 @@
       "organization_id": null
     },
     {
+      "name": "Sarah McBride",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah McBride\"}",
+      "organization_id": null
+    },
+    {
       "name": "Adam Smith",
       "classification": "primary",
       "entity_type": "person",
@@ -240,7 +248,8 @@
       "S001201",
       "R000599",
       "R000606",
-      "L000593"
+      "L000593",
+      "M001238"
     ],
     "sponsor_bioguides": [
       "S000510"

@@ -16,10 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
-      "date": "2025-09-03T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -38,12 +40,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-02T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "date": "2025-09-03T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -124,6 +124,14 @@
       "organization_id": null
     },
     {
+      "name": "Seth Moulton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Moulton\"}",
+      "organization_id": null
+    },
+    {
       "name": "Laura Friedman",
       "classification": "primary",
       "entity_type": "person",
@@ -172,7 +180,8 @@
       "D000629",
       "A000148",
       "H001103",
-      "S001201"
+      "S001201",
+      "M001196"
     ],
     "sponsor_bioguides": [
       "F000483"

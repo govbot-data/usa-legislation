@@ -21,20 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2026-07-21T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-19T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Energy and Mineral Resources.",
-      "date": "2026-07-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -53,15 +45,23 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-19T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Energy and Mineral Resources.",
+      "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-07-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:11Z"
       }
     }
   ],
@@ -88,6 +88,30 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Celeste Maloy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seth Magaziner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Magaziner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Val T. Hoyle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Val T. Hoyle\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
       "organization_id": null
     },
     {
@@ -133,7 +157,10 @@
     "cosponsor_bioguides": [
       "C001137",
       "H001100",
-      "M001228"
+      "M001228",
+      "M001223",
+      "H001094",
+      "V000138"
     ],
     "sponsor_bioguides": [
       "D000530"

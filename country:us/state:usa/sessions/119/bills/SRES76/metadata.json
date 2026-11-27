@@ -16,10 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Rules and Administration. (text: CR S931-932)",
+      "description": "Introduced in Senate",
       "date": "2025-02-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:09Z"
@@ -36,12 +38,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
+      "description": "Referred to the Committee on Rules and Administration. (text: CR S931-932)",
       "date": "2025-02-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:09Z"
@@ -58,7 +58,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SRES 55",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SRES 42",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

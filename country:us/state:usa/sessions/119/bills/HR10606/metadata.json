@@ -1,32 +1,29 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10606",
-  "title": "To prohibit the use of automated license plate reader surveillance systems by governmental entities, and for other purposes.",
+  "title": "FLAFO Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To prohibit the use of automated license plate reader surveillance systems by governmental entities, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Facilitating Liberty and Accountability for Flock Observations Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10606"
     }
   ],
   "actions": [
-    {
-      "description": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2026-09-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-25T11:01:22Z"
-      }
-    },
     {
       "description": "Introduced in House",
       "date": "2026-09-24T04:00:00+00:00",
@@ -38,9 +35,29 @@
       "_processing": {
         "log_file_created": "2026-09-25T11:01:22Z"
       }
+    },
+    {
+      "description": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-25T11:01:22Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Anna Paulina Luna",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anna Paulina Luna\"}",
+      "organization_id": null
+    },
     {
       "name": "W. Gregory Steube",
       "classification": "primary",
@@ -51,7 +68,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10606ih/xml/BILLS-119hr10606ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10606ih/pdf/BILLS-119hr10606ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-24",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -65,7 +98,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "L000596"
+    ],
     "sponsor_bioguides": [
       "S001214"
     ]

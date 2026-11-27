@@ -16,18 +16,8 @@
   ],
   "actions": [
     {
-      "description": "Rule H. Res. 1398 failed passage of House.",
-      "date": "2026-06-30T18:15:33+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 1398 Reported to House. Rule provides for consideration of H.R. 8800, H.R. 8595, H.R. 8884 and H. Res. 1383. The resolution provides for consideration of H.R. 8800 and H.R. 8595 under a structured rule, and H.R. 8884 and H. Res. 1383 under a closed rule. The resolution provides for one hour of general debate on each measure and one motion to recommit on H.R. 8800, H.R. 8595, and H.R. 8884.",
-      "date": "2026-06-30T13:16:41+00:00",
+      "description": "Submitted in House",
+      "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -48,8 +38,18 @@
       }
     },
     {
-      "description": "Submitted in House",
-      "date": "2026-06-24T04:00:00+00:00",
+      "description": "Rules Committee Resolution H. Res. 1398 Reported to House. Rule provides for consideration of H.R. 8800, H.R. 8595, H.R. 8884 and H. Res. 1383. The resolution provides for consideration of H.R. 8800 and H.R. 8595 under a structured rule, and H.R. 8884 and H. Res. 1383 under a closed rule. The resolution provides for one hour of general debate on each measure and one motion to recommit on H.R. 8800, H.R. 8595, and H.R. 8884.",
+      "date": "2026-06-30T13:16:41+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Rule H. Res. 1398 failed passage of House.",
+      "date": "2026-06-30T18:15:33+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -92,7 +92,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Rules Committee Amendment 1 - Cloud (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/CLOUTX_082_xml260629094951796.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Smith (MO)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HWC_069A_xml[57] (3)260629105617954.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

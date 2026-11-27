@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on House Administration.",
+      "description": "Introduced in House",
       "date": "2026-01-30T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on House Administration.",
       "date": "2026-01-30T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -967,6 +967,11 @@
       "identifier": "HR 8206",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8595",
+      "legislative_session": "119",
+      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -986,7 +991,228 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Rules Committee Amendment 1 - Clyde (GA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Rules Committee Amendment_Noncitizen Apportionment Determination Bill260206163011600.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Johnson (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/JOHNSO_085_xml260209094624004.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 3 - Johnson (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/JOHNSO_084_xml260209094810902.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 4 - Crane (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/CRANAZ_049_xml260210090414094.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 5 - Mace (SC)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/MACE_162_xml260209123745292.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 6 - Peters (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/PETECA_106_xml260210122156540.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 7 - Steil (WI)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/RCP Steil Amendment260209204135482.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 8 - Dexter (OR)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DEXTER_081_xml260210120445770.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 9 - Morelle (NY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HR7296FREEDOM_xml260210125824594.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 10 - Morelle (NY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HR7296RESTORE_xml260210130133681.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 11 - Sewell (AL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Amendment 1 -- Identification260210130215799.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 12 - Sewell (AL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Amendment 2 -- Unlawful Voter Purges260210131421627.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 13 - Sewell (AL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Amendment 3 -- Private Right of Action for Election Officials260210131610762.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 14 - Johnson (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Johnson Amendment 5 (002)260210150301208.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 15 - Johnson (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Johnson Amendment 4260210150533471.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 16 - Johnson (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Johnson Amendment 3260210150732850.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 17 - Torres (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Amendment 1 Torres Donor State260210152941663.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 18 - Torres (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Torres amendment Mail Ballots260210153045198.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 19 - Torres (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Torres Amendment 3 Cost260210153133713.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 20 - Pettersen (CO)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/PETTER_085_xml260210183713065.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

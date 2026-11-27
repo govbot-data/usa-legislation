@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Developing Responsible Individuals for a Vibrant Economy Act"
+      "title": "To establish an apprenticeship program for commercial drivers under the age of 21, and for other purposes."
     },
     {
       "note": "",
-      "title": "To establish an apprenticeship program for commercial drivers under the age of 21, and for other purposes."
+      "title": "Developing Responsible Individuals for a Vibrant Economy Act"
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Highways and Transit.",
-      "date": "2025-12-01T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-26T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Highways and Transit.",
+      "date": "2025-12-01T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -293,6 +293,22 @@
       "organization_id": null
     },
     {
+      "name": "Randy Feenstra",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Randy Feenstra\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Henry Cuellar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Henry Cuellar\"}",
+      "organization_id": null
+    },
+    {
       "name": "Eric A. \"Rick\" Crawford",
       "classification": "primary",
       "entity_type": "person",
@@ -361,7 +377,9 @@
       "E000235",
       "D000032",
       "B001321",
-      "M001199"
+      "M001199",
+      "F000446",
+      "C001063"
     ],
     "sponsor_bioguides": [
       "C001087"

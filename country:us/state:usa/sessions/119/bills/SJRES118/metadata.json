@@ -16,10 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 47 - 53. Record Vote Number: 58.",
-      "date": "2026-03-18T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-03-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:19Z"
@@ -36,12 +38,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-03-05T05:00:00+00:00",
+      "description": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 47 - 53. Record Vote Number: 58.",
+      "date": "2026-03-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:19Z"
@@ -87,6 +87,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Tammy Baldwin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Charles E. Schumer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Charles E. Schumer\"}",
       "organization_id": null
     },
     {
@@ -160,7 +168,8 @@
       "S001150",
       "M001169",
       "D000622",
-      "B001230"
+      "B001230",
+      "S000148"
     ],
     "sponsor_bioguides": [
       "B001288"

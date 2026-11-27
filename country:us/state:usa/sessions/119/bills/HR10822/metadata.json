@@ -1,32 +1,29 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10822",
-  "title": "To restrict the usage of automated license plate reader system by governmental entities, and for other purposes.",
+  "title": "ALPR Accountability Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To restrict the usage of an automated license plate reader system by governmental entities, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Automated License Plate Reader Accountability Act of 2026"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10822"
     }
   ],
   "actions": [
-    {
-      "description": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2026-10-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-17T09:51:37Z"
-      }
-    },
     {
       "description": "Introduced in House",
       "date": "2026-10-15T04:00:00+00:00",
@@ -38,9 +35,29 @@
       "_processing": {
         "log_file_created": "2026-10-17T09:51:37Z"
       }
+    },
+    {
+      "description": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-17T09:51:37Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Paul A. Gosar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Paul A. Gosar\"}",
+      "organization_id": null
+    },
     {
       "name": "Pat Harrigan",
       "classification": "primary",
@@ -51,7 +68,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10822ih/xml/BILLS-119hr10822ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10822ih/pdf/BILLS-119hr10822ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -65,7 +98,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "G000565"
+    ],
     "sponsor_bioguides": [
       "H001101"
     ]

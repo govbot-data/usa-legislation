@@ -25,101 +25,51 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate.",
-      "date": "2026-09-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-17T13:14:41Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-09-14T21:44:17+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5582-5583)",
-      "date": "2026-09-14T21:44:14+00:00",
+      "description": "Introduced in House",
+      "date": "2025-01-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-17T13:14:41Z"
+        "log_file_created": "2026-07-22T08:34:56Z"
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
-      "date": "2026-09-14T21:44:14+00:00",
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-01-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
+        "log_file_created": "2026-07-22T08:34:56Z"
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 309.",
-      "date": "2026-09-14T21:37:25+00:00",
+      "description": "Referred to the Subcommittee on Federal Lands.",
+      "date": "2025-09-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
+        "log_file_created": "2026-07-22T08:34:56Z"
       }
     },
     {
-      "description": "Considered under suspension of the rules. (consideration: CR H5582-5584)",
-      "date": "2026-09-14T21:37:23+00:00",
+      "description": "Subcommittee Hearings Held",
+      "date": "2025-09-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-17T13:14:41Z"
+        "log_file_created": "2026-07-22T08:34:56Z"
       }
     },
     {
-      "description": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
-      "date": "2026-09-14T21:37:14+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 658.",
-      "date": "2026-08-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-22T06:42:15Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-757.",
-      "date": "2026-08-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-22T06:42:15Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.",
+      "description": "Subcommittee on Federal Lands Discharged",
       "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -139,7 +89,7 @@
       }
     },
     {
-      "description": "Subcommittee on Federal Lands Discharged",
+      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.",
       "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -149,47 +99,97 @@
       }
     },
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2025-09-18T04:00:00+00:00",
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-757.",
+      "date": "2026-08-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
+        "log_file_created": "2026-08-22T06:42:15Z"
       }
     },
     {
-      "description": "Referred to the Subcommittee on Federal Lands.",
-      "date": "2025-09-11T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 658.",
+      "date": "2026-08-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
+        "log_file_created": "2026-08-22T06:42:15Z"
       }
     },
     {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-01-09T05:00:00+00:00",
+      "description": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-09-14T21:37:14+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
+        "log_file_created": "2026-09-15T10:58:26Z"
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-01-09T05:00:00+00:00",
+      "description": "Considered under suspension of the rules. (consideration: CR H5582-5584)",
+      "date": "2026-09-14T21:37:23+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-17T13:14:41Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 309.",
+      "date": "2026-09-14T21:37:25+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-15T10:58:26Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "date": "2026-09-14T21:44:14+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
+        "log_file_created": "2026-09-15T10:58:26Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5582-5583)",
+      "date": "2026-09-14T21:44:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-17T13:14:41Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-09-14T21:44:17+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-15T10:58:26Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-09-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-17T13:14:41Z"
       }
     }
   ],

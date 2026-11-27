@@ -16,31 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs.",
-      "date": "2026-06-03T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-06-02T19:05:08+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3751)",
-      "date": "2026-06-02T19:05:05+00:00",
+      "description": "Introduced in House",
+      "date": "2025-07-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -48,11 +28,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3751)",
-      "date": "2026-06-02T19:05:05+00:00",
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-07-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -60,8 +40,8 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4463.",
-      "date": "2026-06-02T19:00:58+00:00",
+      "description": "Referred to the Subcommittee on Indian and Insular Affairs.",
+      "date": "2025-09-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -70,8 +50,8 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules. (consideration: CR H3751-3752)",
-      "date": "2026-06-02T19:00:53+00:00",
+      "description": "Subcommittee Hearings Held",
+      "date": "2025-09-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -80,37 +60,7 @@
       }
     },
     {
-      "description": "Mr. Westerman moved to suspend the rules and pass the bill.",
-      "date": "2026-06-02T19:00:34+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 503.",
-      "date": "2026-04-02T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Reported by the Committee on Natural Resources. H. Rept. 119-583.",
-      "date": "2026-04-02T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by Unanimous Consent.",
+      "description": "Subcommittee on Indian and Insular Affairs Discharged",
       "date": "2026-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -130,7 +80,7 @@
       }
     },
     {
-      "description": "Subcommittee on Indian and Insular Affairs Discharged",
+      "description": "Ordered to be Reported by Unanimous Consent.",
       "date": "2026-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -140,8 +90,8 @@
       }
     },
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2025-09-09T04:00:00+00:00",
+      "description": "Reported by the Committee on Natural Resources. H. Rept. 119-583.",
+      "date": "2026-04-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -150,8 +100,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Indian and Insular Affairs.",
-      "date": "2025-09-04T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 503.",
+      "date": "2026-04-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -160,11 +110,41 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-07-16T04:00:00+00:00",
+      "description": "Mr. Westerman moved to suspend the rules and pass the bill.",
+      "date": "2026-06-02T19:00:34+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H3751-3752)",
+      "date": "2026-06-02T19:00:53+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4463.",
+      "date": "2026-06-02T19:00:58+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3751)",
+      "date": "2026-06-02T19:05:05+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -172,15 +152,45 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-07-16T04:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3751)",
+      "date": "2026-06-02T19:05:05+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-06-02T19:05:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs.",
+      "date": "2026-06-03T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:12Z"
       }
     }
   ],
@@ -330,7 +340,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:08Z",
+    "logs_latest_update": "2026-11-27T21:22:12Z",
     "text_extraction_latest_update": "2026-07-22T16:30:16.277073Z"
   }
 }

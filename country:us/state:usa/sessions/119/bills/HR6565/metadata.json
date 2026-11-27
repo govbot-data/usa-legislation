@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Filipino Veterans Family Reunification Act"
+      "title": "To amend the Immigration and Nationality Act to promote family unity, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Immigration and Nationality Act to promote family unity, and for other purposes."
+      "title": "Filipino Veterans Family Reunification Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2025-12-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2025-12-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -371,6 +371,14 @@
       "organization_id": null
     },
     {
+      "name": "Lizzie Fletcher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lizzie Fletcher\"}",
+      "organization_id": null
+    },
+    {
       "name": "Judy Chu",
       "classification": "primary",
       "entity_type": "person",
@@ -456,7 +464,8 @@
       "V000081",
       "W000797",
       "M001225",
-      "M001227"
+      "M001227",
+      "F000468"
     ],
     "sponsor_bioguides": [
       "C001080"

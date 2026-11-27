@@ -16,33 +16,15 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 572.",
-      "date": "2026-09-14T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-01-07T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-16T10:40:49Z"
-      }
-    },
-    {
-      "description": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
-      "date": "2026-09-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:49Z"
-      }
-    },
-    {
-      "description": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
-      "date": "2026-08-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:06Z"
+        "log_file_created": "2026-07-22T08:35:13Z"
       }
     },
     {
@@ -56,15 +38,33 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-01-07T05:00:00+00:00",
+      "description": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+      "date": "2026-08-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
+        "log_file_created": "2026-08-09T06:21:06Z"
+      }
+    },
+    {
+      "description": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+      "date": "2026-09-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:49Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 572.",
+      "date": "2026-09-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:49Z"
       }
     }
   ],
@@ -86,8 +86,29 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 4634",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
+    {
+      "note": "Reported to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s24rs/xml/BILLS-119s24rs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s24rs/pdf/BILLS-119s24rs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-14",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [

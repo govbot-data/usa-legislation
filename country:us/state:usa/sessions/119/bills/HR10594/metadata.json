@@ -1,20 +1,37 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10594",
-  "title": "To require the Secretary of Homeland Security to carry out prize competitions to advance the science of interpretability and to develop adversarial robustness with respect to artificial intelligence products, and for other purposes.",
+  "title": "Reliable Artificial Intelligence Research Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Secretary of Homeland Security to carry out prize competitions to advance the science of interpretability and to develop adversarial robustness with respect to artificial intelligence products, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10594"
     }
   ],
   "actions": [
+    {
+      "description": "Introduced in House",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-25T11:01:25Z"
+      }
+    },
     {
       "description": "Referred to the House Committee on Homeland Security.",
       "date": "2026-09-24T04:00:00+00:00",
@@ -28,15 +45,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-09-24T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.",
+      "date": "2026-09-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-25T11:01:25Z"
+        "log_file_created": "2026-11-27T21:22:12Z"
       }
     }
   ],
@@ -74,6 +89,30 @@
       "organization_id": null
     },
     {
+      "name": "Dan Newhouse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dan Newhouse\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seth Magaziner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Magaziner\"}",
+      "organization_id": null
+    },
+    {
       "name": "August Pfluger",
       "classification": "primary",
       "entity_type": "person",
@@ -82,8 +121,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "S 3336",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10594ih/xml/BILLS-119hr10594ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10594ih/pdf/BILLS-119hr10594ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-24",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -101,7 +162,10 @@
       "H001090",
       "K000404",
       "D000634",
-      "W000806"
+      "W000806",
+      "N000189",
+      "G000583",
+      "M001223"
     ],
     "sponsor_bioguides": [
       "P000048"
@@ -114,7 +178,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-25T11:01:25Z",
+    "logs_latest_update": "2026-11-27T21:22:12Z",
     "text_extraction_latest_update": "2026-11-18T12:36:08.718283Z"
   }
 }

@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Under authority of the order of the Senate of September 30, 2026, ordered read twice and referred to the Committee on Armed Services.",
-      "date": "2026-10-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-17T09:51:31Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-10-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-17T09:51:31Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Armed Services under authority of the order of the Senate of 09/30/2026.",
+      "date": "2026-10-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-17T09:51:31Z"
@@ -53,6 +53,14 @@
       "organization_id": null
     },
     {
+      "name": "Deb Fischer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Deb Fischer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jacky Rosen",
       "classification": "primary",
       "entity_type": "person",
@@ -61,7 +69,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 8800",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",
@@ -93,7 +107,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "L000575"
+      "L000575",
+      "F000463"
     ],
     "sponsor_bioguides": [
       "R000608"
@@ -106,7 +121,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-17T09:51:31Z",
+    "logs_latest_update": "2026-11-27T21:22:20Z",
     "text_extraction_latest_update": "2026-10-17T09:54:03.600457Z"
   }
 }

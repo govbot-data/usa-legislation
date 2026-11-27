@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Outreach Now: Timely Intervention for Mental Health Emergencies Act"
+      "title": "To amend title 38, United States Code, to require the Secretary of Veterans Affairs to ensure that a suicide prevention coordinator is available at each medical center of the Department of Veterans Affairs, including outside the operating hours of such medical center, as needed, to accommodate a request for suicide prevention planning services, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to require the Secretary of Veterans Affairs to ensure that a suicide prevention coordinator is available at each medical center of the Department of Veterans Affairs, including outside the operating hours of such medical center, as needed, to accommodate a request for suicide prevention planning services, and for other purposes."
+      "title": "Outreach Now: Timely Intervention for Mental Health Emergencies Act"
     }
   ],
   "other_identifiers": [
@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-07-06T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-06-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:09Z"
+        "log_file_created": "2026-07-22T08:35:12Z"
       }
     },
     {
@@ -47,15 +49,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-06-10T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-07-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
+        "log_file_created": "2026-08-09T06:21:09Z"
       }
     }
   ],
@@ -66,6 +66,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Frank J. Mrvan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Lawler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Lawler\"}",
       "organization_id": null
     },
     {
@@ -109,7 +117,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "M001214"
+      "M001214",
+      "L000599"
     ],
     "sponsor_bioguides": [
       "H001093"

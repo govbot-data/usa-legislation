@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Department of Labor Appropriations Act, 2026"
+      "title": "Department of Health and Human Services Appropriations Act, 2026"
     },
     {
       "note": "",
-      "title": "Department of Health and Human Services Appropriations Act, 2026"
+      "title": "Department of Education Appropriations Act, 2026"
     },
     {
       "note": "",
@@ -23,7 +23,7 @@
     },
     {
       "note": "",
-      "title": "Department of Education Appropriations Act, 2026"
+      "title": "Department of Labor Appropriations Act, 2026"
     }
   ],
   "other_identifiers": [
@@ -33,10 +33,12 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 140.",
+      "description": "Introduced in Senate",
       "date": "2025-07-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -53,12 +55,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 140.",
       "date": "2025-07-31T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -84,6 +84,16 @@
     {
       "identifier": "HR 7148",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4942",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2624",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

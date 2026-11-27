@@ -21,20 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2025-06-24T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-06-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
-      "date": "2025-06-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
@@ -53,12 +45,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-06-09T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
+      "date": "2025-06-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2025-06-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
@@ -171,6 +171,14 @@
       "organization_id": null
     },
     {
+      "name": "Jared F. Golden",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jared F. Golden\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Bost",
       "classification": "primary",
       "entity_type": "person",
@@ -229,7 +237,8 @@
       "C001121",
       "B001282",
       "N000191",
-      "G000602"
+      "G000602",
+      "G000592"
     ],
     "sponsor_bioguides": [
       "B001295"

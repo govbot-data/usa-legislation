@@ -21,12 +21,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Science, Space, and Technology.",
+      "description": "Sponsor introductory remarks on measure. (CR H543-544)",
       "date": "2025-02-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -45,10 +43,12 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR H543-544)",
+      "description": "Referred to the House Committee on Science, Space, and Technology.",
       "date": "2025-02-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -1145,6 +1145,38 @@
       "organization_id": null
     },
     {
+      "name": "Kweisi Mfume",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kweisi Mfume\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jonathan L. Jackson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jonathan L. Jackson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nikki Budzinski",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nikki Budzinski\"}",
+      "organization_id": null
+    },
+    {
       "name": "Paul Tonko",
       "classification": "primary",
       "entity_type": "person",
@@ -1157,6 +1189,16 @@
     {
       "identifier": "S 4545",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 849",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 4893",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -1326,7 +1368,11 @@
       "V000138",
       "M001241",
       "D000216",
-      "R000622"
+      "R000622",
+      "M000687",
+      "J000309",
+      "G000606",
+      "B001315"
     ],
     "sponsor_bioguides": [
       "T000469"

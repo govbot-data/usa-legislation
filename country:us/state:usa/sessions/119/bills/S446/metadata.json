@@ -16,20 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably and an amendment to the title.",
-      "date": "2026-02-04T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-02-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
-      }
-    },
-    {
-      "description": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.",
-      "date": "2025-12-09T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -46,12 +38,20 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-02-06T05:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held. With printed Hearing: S.Hrg. 119-238.",
+      "date": "2025-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:56Z"
+      }
+    },
+    {
+      "description": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably and an amendment to the title.",
+      "date": "2026-02-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -92,7 +92,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: S. 446, a bill to prohibit Big Cypress National Preserve from being proposed, designated, or managed as wilderness or as a component of the National Wilderness Preservation System, and for other purposes",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62800",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

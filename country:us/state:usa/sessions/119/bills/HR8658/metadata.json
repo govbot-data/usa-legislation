@@ -21,111 +21,51 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate.",
-      "date": "2026-09-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-17T13:14:40Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-09-14T21:13:56+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5576)",
-      "date": "2026-09-14T21:13:52+00:00",
+      "description": "Introduced in House",
+      "date": "2026-05-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-17T13:14:40Z"
+        "log_file_created": "2026-07-22T08:34:53Z"
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
-      "date": "2026-09-14T21:13:52+00:00",
+      "description": "Referred to the Committee on Natural Resources, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2026-05-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
+        "log_file_created": "2026-07-22T08:34:53Z"
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8658.",
-      "date": "2026-09-14T21:06:59+00:00",
+      "description": "Referred to the Subcommittee on Indian and Insular Affairs.",
+      "date": "2026-05-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
+        "log_file_created": "2026-07-22T08:34:53Z"
       }
     },
     {
-      "description": "Considered under suspension of the rules. (consideration: CR H5576-5578)",
-      "date": "2026-09-14T21:06:57+00:00",
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-17T13:14:40Z"
+        "log_file_created": "2026-07-22T08:34:53Z"
       }
     },
     {
-      "description": "Mr. Westerman moved to suspend the rules and pass the bill.",
-      "date": "2026-09-14T21:06:45+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 679.",
-      "date": "2026-08-27T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-28T17:42:52Z"
-      }
-    },
-    {
-      "description": "Committee on Energy and Commerce discharged.",
-      "date": "2026-08-27T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-28T17:42:52Z"
-      }
-    },
-    {
-      "description": "Reported by the Committee on Natural Resources. H. Rept. 119-778, Part I.",
-      "date": "2026-08-27T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-28T17:42:52Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported by Unanimous Consent.",
+      "description": "Subcommittee on Indian and Insular Affairs Discharged",
       "date": "2026-07-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -145,7 +85,7 @@
       }
     },
     {
-      "description": "Subcommittee on Indian and Insular Affairs Discharged",
+      "description": "Ordered to be Reported by Unanimous Consent.",
       "date": "2026-07-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -155,47 +95,107 @@
       }
     },
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2026-05-21T04:00:00+00:00",
+      "description": "Reported by the Committee on Natural Resources. H. Rept. 119-778, Part I.",
+      "date": "2026-08-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
+        "log_file_created": "2026-08-28T17:42:52Z"
       }
     },
     {
-      "description": "Referred to the Subcommittee on Indian and Insular Affairs.",
-      "date": "2026-05-12T04:00:00+00:00",
+      "description": "Committee on Energy and Commerce discharged.",
+      "date": "2026-08-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
+        "log_file_created": "2026-08-28T17:42:52Z"
       }
     },
     {
-      "description": "Referred to the Committee on Natural Resources, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2026-05-04T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 679.",
+      "date": "2026-08-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
+        "log_file_created": "2026-08-28T17:42:52Z"
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-05-04T04:00:00+00:00",
+      "description": "Mr. Westerman moved to suspend the rules and pass the bill.",
+      "date": "2026-09-14T21:06:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-15T10:58:26Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H5576-5578)",
+      "date": "2026-09-14T21:06:57+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-17T13:14:40Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8658.",
+      "date": "2026-09-14T21:06:59+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-15T10:58:26Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5576)",
+      "date": "2026-09-14T21:13:52+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:53Z"
+        "log_file_created": "2026-09-15T10:58:26Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5576)",
+      "date": "2026-09-14T21:13:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-17T13:14:40Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-09-14T21:13:56+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-15T10:58:26Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-09-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-17T13:14:40Z"
       }
     }
   ],

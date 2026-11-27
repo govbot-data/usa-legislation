@@ -16,22 +16,20 @@
   ],
   "actions": [
     {
-      "description": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958)",
-      "date": "2026-09-23T04:00:00+00:00",
+      "description": "Submitted in Senate",
+      "date": "2026-09-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-25T11:01:22Z"
+        "log_file_created": "2026-09-19T10:48:55Z"
       }
     },
     {
-      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
-      "date": "2026-09-23T04:00:00+00:00",
+      "description": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S4800-4801)",
+      "date": "2026-09-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "passage"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-25T11:01:22Z"
@@ -48,23 +46,22 @@
       }
     },
     {
-      "description": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S4800-4801)",
-      "date": "2026-09-17T04:00:00+00:00",
+      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958)",
+      "date": "2026-09-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": []
+    },
+    {
+      "description": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958)",
+      "date": "2026-09-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-25T11:01:22Z"
-      }
-    },
-    {
-      "description": "Submitted in Senate",
-      "date": "2026-09-17T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-19T10:48:55Z"
       }
     }
   ],
@@ -118,6 +115,14 @@
       "organization_id": null
     },
     {
+      "name": "Christopher A. Coons",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher A. Coons\"}",
+      "organization_id": null
+    },
+    {
       "name": "John F. Reed",
       "classification": "primary",
       "entity_type": "person",
@@ -126,7 +131,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HRES 1550",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Agreed to Senate",
@@ -178,7 +189,8 @@
       "W000802",
       "B001277",
       "D000563",
-      "L000570"
+      "L000570",
+      "C001088"
     ],
     "sponsor_bioguides": [
       "R000122"

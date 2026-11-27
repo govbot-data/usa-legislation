@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-09-07T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-08-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-24T11:14:11Z"
+        "log_file_created": "2026-08-28T17:42:51Z"
       }
     },
     {
@@ -47,15 +49,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-08-27T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-09-07T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-28T17:42:51Z"
+        "log_file_created": "2026-09-24T11:14:11Z"
       }
     }
   ],

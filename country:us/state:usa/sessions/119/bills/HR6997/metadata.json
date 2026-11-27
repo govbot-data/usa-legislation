@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Passport Act of June 4, 1920 to authorize certain public libraries to collect and retain a fee for the execution of a passport application."
+      "title": "To amend the Passport Act of June 4, 1920, to authorize certain public libraries to collect and retain a fee for the execution of a passport application."
     }
   ],
   "other_identifiers": [
@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Introduced in House",
       "date": "2026-01-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2026-01-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -231,6 +231,22 @@
       "organization_id": null
     },
     {
+      "name": "Nick LaLota",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nick LaLota\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Summer L. Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Summer L. Lee\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Joyce",
       "classification": "primary",
       "entity_type": "person",
@@ -293,7 +309,9 @@
       "H001072",
       "M001205",
       "T000469",
-      "M001232"
+      "M001232",
+      "L000598",
+      "L000602"
     ],
     "sponsor_bioguides": [
       "J000302"

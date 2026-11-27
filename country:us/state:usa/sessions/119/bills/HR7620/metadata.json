@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to classify qualified energy-efficient draft alcohol property as 15-year property for purposes of depreciation."
+      "title": "Creating Hospitality Economic Enhancement for Restaurants and Servers Act of 2026"
     },
     {
       "note": "",
-      "title": "Creating Hospitality Economic Enhancement for Restaurants and Servers Act of 2026"
+      "title": "To amend the Internal Revenue Code of 1986 to classify qualified energy-efficient draft alcohol property as 15-year property for purposes of depreciation."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Introduced in House",
       "date": "2026-02-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2026-02-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -88,6 +88,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Dina Titus\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brittany Pettersen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brittany Pettersen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Salud O. Carbajal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Salud O. Carbajal\"}",
       "organization_id": null
     },
     {
@@ -141,7 +157,9 @@
       "T000478",
       "D000617",
       "N000147",
-      "T000468"
+      "T000468",
+      "P000620",
+      "C001112"
     ],
     "sponsor_bioguides": [
       "L000585"

@@ -1,30 +1,29 @@
 {
   "legislative_session": "119",
   "identifier": "S 4993",
-  "title": "A bill to direct the Secretary of Veterans Affairs to establish a precision oncology program for cancer of the prostate at the Department of Veterans Affairs, and for other purposes.",
+  "title": "POPCaP Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Precision Oncology Program for Cancer of the Prostate Authorization Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "A bill to direct the Secretary of Veterans Affairs to establish a precision oncology program for cancer of the prostate at the Department of Veterans Affairs, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s4993"
     }
   ],
   "actions": [
-    {
-      "description": "Read twice and referred to the Committee on Veterans' Affairs.",
-      "date": "2026-07-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
     {
       "description": "Introduced in Senate",
       "date": "2026-07-15T04:00:00+00:00",
@@ -36,9 +35,27 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "date": "2026-07-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Angus S. King",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Angus S. King\"}",
+      "organization_id": null
+    },
     {
       "name": "Jerry Moran",
       "classification": "primary",
@@ -49,7 +66,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4993is/xml/BILLS-119s4993is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4993is/pdf/BILLS-119s4993is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-07-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -63,7 +96,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "K000383"
+    ],
     "sponsor_bioguides": [
       "M000934"
     ]

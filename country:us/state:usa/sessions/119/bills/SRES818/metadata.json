@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4351; text: CR S4338-4339)",
-      "date": "2026-07-29T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:07Z"
-      }
-    },
-    {
       "description": "Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
       "date": "2026-07-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:07Z"
+      }
+    },
+    {
+      "description": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4351; text: CR S4338-4339)",
+      "date": "2026-07-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:07Z"
@@ -76,6 +76,21 @@
     {
       "identifier": "SRES 314",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SRES 738",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SRES 325",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SRES 736",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

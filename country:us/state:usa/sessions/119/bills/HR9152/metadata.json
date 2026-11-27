@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Oversight and Investigations.",
-      "date": "2026-06-12T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-06-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:14Z"
+        "log_file_created": "2026-07-22T08:35:11Z"
       }
     },
     {
@@ -47,15 +49,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-06-04T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Oversight and Investigations.",
+      "date": "2026-06-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
+        "log_file_created": "2026-08-09T06:21:14Z"
       }
     }
   ],
@@ -74,6 +74,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Thomas H. Kean\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
       "organization_id": null
     },
     {
@@ -118,7 +126,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "F000478",
-      "K000398"
+      "K000398",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "L000599"

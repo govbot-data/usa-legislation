@@ -1,20 +1,37 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10803",
-  "title": "To abolish the Department of Homeland Security and establish a Department of Community Safety, and for other purposes.",
+  "title": "Reimagining Safety Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To abolish the Department of Homeland Security and establish a Department of Community Safety, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10803"
     }
   ],
   "actions": [
+    {
+      "description": "Introduced in House",
+      "date": "2026-10-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-15T10:14:35Z"
+      }
+    },
     {
       "description": "Referred to the Committee on Homeland Security, and in addition to the Committees on Oversight and Government Reform, the Judiciary, Transportation and Infrastructure, Rules, Foreign Affairs, Financial Services, Armed Services, Intelligence (Permanent Select), Education and Workforce, Appropriations, Ways and Means, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2026-10-13T04:00:00+00:00",
@@ -28,15 +45,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-10-13T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+      "date": "2026-10-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-15T10:14:35Z"
+        "log_file_created": "2026-11-27T21:22:08Z"
       }
     }
   ],
@@ -66,6 +81,22 @@
       "organization_id": null
     },
     {
+      "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jes\\u00fas G. \\\"Chuy\\\" Garc\\u00eda\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ilhan Omar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ilhan Omar\"}",
+      "organization_id": null
+    },
+    {
       "name": "Delia C. Ramirez",
       "classification": "primary",
       "entity_type": "person",
@@ -74,8 +105,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 8701",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10803ih/xml/BILLS-119hr10803ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10803ih/pdf/BILLS-119hr10803ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -92,7 +145,9 @@
     "cosponsor_bioguides": [
       "T000481",
       "G000606",
-      "M000312"
+      "M000312",
+      "G000586",
+      "O000173"
     ],
     "sponsor_bioguides": [
       "R000617"
@@ -105,7 +160,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-15T10:14:35Z",
+    "logs_latest_update": "2026-11-27T21:22:08Z",
     "text_extraction_latest_update": "2026-11-18T12:36:10.793280Z"
   }
 }

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To direct the Administrator of the Federal Motor Carrier Safety Administration to conduct a study on chameleon carriers in the United States and plan, develop, and test an advanced automation tool to help enforcement personnel detect chameleon carrier applications under the registration process of the Department of Transportation, and for other purposes."
+      "title": "Safety and Accountability in Freight Enforcement Act"
     },
     {
       "note": "",
-      "title": "Safety and Accountability in Freight Enforcement Act"
+      "title": "To direct the Administrator of the Federal Motor Carrier Safety Administration to conduct a study on chameleon carriers in the United States and plan, develop, and test an advanced automation tool to help enforcement personnel detect chameleon carrier applications under the registration process of the Department of Transportation, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Highways and Transit.",
-      "date": "2026-02-13T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-02-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-02-12T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Highways and Transit.",
+      "date": "2026-02-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -173,6 +173,54 @@
       "organization_id": null
     },
     {
+      "name": "Derrick Van Orden",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Derrick Van Orden\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Salud O. Carbajal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Salud O. Carbajal\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tracey Mann",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tracey Mann\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Max L. Miller",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Max L. Miller\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael A. Rulli",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael A. Rulli\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Derek Schmidt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Derek Schmidt\"}",
+      "organization_id": null
+    },
+    {
       "name": "Harriet M. Hageman",
       "classification": "primary",
       "entity_type": "person",
@@ -226,7 +274,13 @@
       "M001211",
       "S001212",
       "M001212",
-      "V000134"
+      "V000134",
+      "V000135",
+      "C001112",
+      "M000871",
+      "M001222",
+      "R000619",
+      "S001228"
     ],
     "sponsor_bioguides": [
       "H001096"

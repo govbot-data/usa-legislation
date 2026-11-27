@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Armed Services.",
-      "date": "2026-09-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:11Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-09-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:11Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Armed Services.",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-03T05:02:11Z"
@@ -48,6 +48,14 @@
       "organization_id": null
     },
     {
+      "name": "Lisa Blunt Rochester",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Blunt Rochester\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jacky Rosen",
       "classification": "primary",
       "entity_type": "person",
@@ -56,7 +64,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 4784",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",
@@ -88,7 +102,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "B001305"
+      "B001305",
+      "B001303"
     ],
     "sponsor_bioguides": [
       "R000608"

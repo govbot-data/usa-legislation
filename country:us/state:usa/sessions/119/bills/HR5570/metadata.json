@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
-      "date": "2025-12-01T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-26T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "date": "2025-12-01T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -70,6 +70,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"LaMonica McIver\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Andr\u00e9 Carson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andr\\u00e9 Carson\"}",
       "organization_id": null
     },
     {
@@ -114,7 +122,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "B001296",
-      "M001229"
+      "M001229",
+      "C001072"
     ],
     "sponsor_bioguides": [
       "D000530"

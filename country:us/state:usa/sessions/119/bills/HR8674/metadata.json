@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Indian and Insular Affairs.",
-      "date": "2026-09-10T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-05-07T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-11T09:37:22Z"
+        "log_file_created": "2026-07-22T08:34:57Z"
       }
     },
     {
@@ -43,15 +45,53 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-05-07T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Indian and Insular Affairs.",
+      "date": "2026-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
+        "log_file_created": "2026-09-11T09:37:22Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-09-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
+      }
+    },
+    {
+      "description": "Subcommittee on Indian and Insular Affairs Discharged",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by Unanimous Consent.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:29Z"
       }
     }
   ],
@@ -89,7 +129,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 8674, Geese House Site Conveyance Act",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62929",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -114,7 +166,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T09:37:22Z",
+    "logs_latest_update": "2026-11-27T21:22:29Z",
     "text_extraction_latest_update": "2026-09-11T09:39:39.674082Z"
   }
 }

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Equal Access to Abortion Coverage in Health Insurance Act of 2025"
+      "title": "A bill to ensure affordable abortion coverage and care for every person, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to ensure affordable abortion coverage and care for every person, and for other purposes."
+      "title": "Equal Access to Abortion Coverage in Health Insurance Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2025-07-22T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:56Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2025-07-22T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -321,6 +321,22 @@
       "organization_id": null
     },
     {
+      "name": "Brian Schatz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brian Schatz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Angus S. King",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Angus S. King\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tammy Duckworth",
       "classification": "primary",
       "entity_type": "person",
@@ -400,7 +416,9 @@
       "L000570",
       "H001076",
       "B001267",
-      "A000382"
+      "A000382",
+      "S001194",
+      "K000383"
     ],
     "sponsor_bioguides": [
       "D000622"

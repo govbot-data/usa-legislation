@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.",
-      "date": "2025-12-09T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-09-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-09-04T04:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held. With printed Hearing: S.Hrg. 119-238.",
+      "date": "2025-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -60,6 +60,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Thomas Roland Tillis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mark R. Warner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark R. Warner\"}",
       "organization_id": null
     },
     {
@@ -109,7 +117,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "T000476"
+      "T000476",
+      "W000805"
     ],
     "sponsor_bioguides": [
       "K000384"

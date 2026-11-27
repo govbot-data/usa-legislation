@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 1682",
-  "title": "Alex Gate Safety Act of 2025",
+  "title": "Alex Gate Safety Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -9,6 +9,10 @@
   "subject": [],
   "abstracts": [],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Alex Gate Safety Act of 2025"
+    },
     {
       "note": "",
       "title": "A bill to direct the Consumer Product Safety Commission to promulgate a consumer product safety standard for certain gates, and for other purposes."
@@ -21,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-      "date": "2026-04-14T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-05-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -41,15 +47,33 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-05-08T04:00:00+00:00",
+      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "date": "2026-04-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
+      }
+    },
+    {
+      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-161.",
+      "date": "2026-11-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:18Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 716.",
+      "date": "2026-11-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:18Z"
       }
     }
   ],
@@ -73,6 +97,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Reported to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1682rs/xml/BILLS-119s1682rs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1682rs/pdf/BILLS-119s1682rs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-16",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [
@@ -116,7 +155,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:00Z",
+    "logs_latest_update": "2026-11-27T21:22:18Z",
     "text_extraction_latest_update": "2026-07-22T17:38:56.424977Z"
   }
 }

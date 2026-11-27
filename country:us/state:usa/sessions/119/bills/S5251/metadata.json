@@ -1,20 +1,37 @@
 {
   "legislative_session": "119",
   "identifier": "S 5251",
-  "title": "A bill to modify the termination of the aviation consumer protection advisory committee, and for other purposes.",
+  "title": "ACPAC Modernization Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to modify the termination of the aviation consumer protection advisory committee, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5251"
     }
   ],
   "actions": [
+    {
+      "description": "Introduced in Senate",
+      "date": "2026-08-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:06Z"
+      }
+    },
     {
       "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "date": "2026-08-05T04:00:00+00:00",
@@ -26,15 +43,33 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-08-05T04:00:00+00:00",
+      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported without amendment favorably.",
+      "date": "2026-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:06Z"
+        "log_file_created": "2026-11-27T21:22:30Z"
+      }
+    },
+    {
+      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz without amendment. Without written report.",
+      "date": "2026-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:30Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 730.",
+      "date": "2026-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:30Z"
       }
     }
   ],
@@ -48,8 +83,45 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 5663",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Reported to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5251rs/xml/BILLS-119s5251rs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5251rs/pdf/BILLS-119s5251rs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-20",
+      "classification": ""
+    },
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5251is/xml/BILLS-119s5251is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5251is/pdf/BILLS-119s5251is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-05",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -75,7 +147,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:06Z",
+    "logs_latest_update": "2026-11-27T21:22:30Z",
     "text_extraction_latest_update": "2026-11-18T12:36:09.857918Z"
   }
 }

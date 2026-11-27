@@ -16,18 +16,20 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 208.",
-      "date": "2025-10-27T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-02-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:53Z"
       }
     },
     {
-      "description": "Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.",
-      "date": "2025-10-27T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "date": "2025-02-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -46,8 +48,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-      "date": "2025-02-19T05:00:00+00:00",
+      "description": "Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.",
+      "date": "2025-10-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -56,12 +58,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-02-19T05:00:00+00:00",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 208.",
+      "date": "2025-10-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:53Z"
@@ -86,7 +86,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5526",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Reported to Senate",

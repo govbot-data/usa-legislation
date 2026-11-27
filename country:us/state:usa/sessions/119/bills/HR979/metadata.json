@@ -21,82 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 622.",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-18T13:28:25Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-09-15T23:06:12+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:49Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5668-5669)",
-      "date": "2026-09-15T23:06:07+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-18T13:28:25Z"
+        "log_file_created": "2026-07-22T08:35:17Z"
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
-      "date": "2026-09-15T23:06:07+00:00",
+      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Homeland Security, and Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2025-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-16T10:40:49Z"
+        "log_file_created": "2026-07-22T08:35:17Z"
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 979.",
-      "date": "2026-09-15T22:53:08+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:49Z"
-      }
-    },
-    {
-      "description": "Considered under suspension of the rules. (consideration: CR H5667-5670)",
-      "date": "2026-09-15T22:53:07+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-18T13:28:25Z"
-      }
-    },
-    {
-      "description": "Mr. Guthrie moved to suspend the rules and pass the bill, as amended.",
-      "date": "2026-09-15T22:52:53+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-16T10:40:49Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 330.",
-      "date": "2025-11-12T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Emergency Management and Technology.",
+      "date": "2025-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -105,7 +55,37 @@
       }
     },
     {
-      "description": "Committee on Transportation discharged.",
+      "description": "Referred to the Subcommittee on Highways and Transit.",
+      "date": "2025-02-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-09-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 50 - 1.",
+      "date": "2025-09-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Energy and Commerce. H. Rept. 119-379, Part I.",
       "date": "2025-11-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -125,7 +105,7 @@
       }
     },
     {
-      "description": "Reported (Amended) by the Committee on Energy and Commerce. H. Rept. 119-379, Part I.",
+      "description": "Committee on Transportation discharged.",
       "date": "2025-11-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -135,8 +115,8 @@
       }
     },
     {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 50 - 1.",
-      "date": "2025-09-17T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 330.",
+      "date": "2025-11-12T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -145,57 +125,77 @@
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-09-17T04:00:00+00:00",
+      "description": "Mr. Guthrie moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-09-15T22:52:53+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
+        "log_file_created": "2026-09-16T10:40:49Z"
       }
     },
     {
-      "description": "Referred to the Subcommittee on Highways and Transit.",
-      "date": "2025-02-05T05:00:00+00:00",
+      "description": "Considered under suspension of the rules. (consideration: CR H5667-5670)",
+      "date": "2026-09-15T22:53:07+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
+        "log_file_created": "2026-09-18T13:28:25Z"
       }
     },
     {
-      "description": "Referred to the Subcommittee on Emergency Management and Technology.",
-      "date": "2025-02-05T05:00:00+00:00",
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 979.",
+      "date": "2026-09-15T22:53:08+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
+        "log_file_created": "2026-09-16T10:40:49Z"
       }
     },
     {
-      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Homeland Security, and Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2025-02-05T05:00:00+00:00",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "date": "2026-09-15T23:06:07+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
+        "log_file_created": "2026-09-16T10:40:49Z"
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-05T05:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5668-5669)",
+      "date": "2026-09-15T23:06:07+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
+        "log_file_created": "2026-09-18T13:28:25Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-09-15T23:06:12+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-16T10:40:49Z"
+      }
+    },
+    {
+      "description": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 622.",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-18T13:28:25Z"
       }
     }
   ],
@@ -2749,6 +2749,16 @@
     {
       "identifier": "S 315",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1669",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8449",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

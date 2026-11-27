@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Study and Assessment of Future Ecosystems for Manatees Act"
+      "title": "To direct the Secretary of the Interior to conduct a study on alternative habitat for certain manatees, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of the Interior to conduct a study on alternative habitat for certain manatees, and for other purposes."
+      "title": "Study and Assessment of Future Ecosystems for Manatees Act"
     }
   ],
   "other_identifiers": [
@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
-      "date": "2026-09-10T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-07-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-11T09:37:20Z"
+        "log_file_created": "2026-07-22T08:35:12Z"
       }
     },
     {
@@ -47,15 +49,53 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-02T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
+      "date": "2026-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
+        "log_file_created": "2026-09-11T09:37:20Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:08Z"
+      }
+    },
+    {
+      "description": "Subcommittee on Water, Wildlife and Fisheries Discharged",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:08Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:08Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:08Z"
       }
     }
   ],
@@ -109,6 +149,14 @@
       "organization_id": null
     },
     {
+      "name": "W. Gregory Steube",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"W. Gregory Steube\"}",
+      "organization_id": null
+    },
+    {
       "name": "Daniel Webster",
       "classification": "primary",
       "entity_type": "person",
@@ -154,7 +202,8 @@
       "L000597",
       "S000168",
       "B001257",
-      "B001260"
+      "B001260",
+      "S001214"
     ],
     "sponsor_bioguides": [
       "W000806"
@@ -167,7 +216,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T09:37:20Z",
+    "logs_latest_update": "2026-11-27T21:22:08Z",
     "text_extraction_latest_update": "2026-09-11T09:39:45.171313Z"
   }
 }

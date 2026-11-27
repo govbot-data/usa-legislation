@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To require data centers to generate electricity, and for other purposes."
+      "title": "Preventing Rate Inflation in Consumer Energy Act"
     },
     {
       "note": "",
-      "title": "Preventing Rate Inflation in Consumer Energy Act"
+      "title": "To require data centers to generate electricity, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2026-01-08T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-01-08T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -80,6 +80,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Nydia M. Vel\\u00e1zquez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James P. McGovern",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James P. McGovern\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jared Huffman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jared Huffman\"}",
       "organization_id": null
     },
     {
@@ -126,7 +142,9 @@
       "C001131",
       "G000606",
       "L000557",
-      "V000081"
+      "V000081",
+      "M000312",
+      "H001068"
     ],
     "sponsor_bioguides": [
       "M001226"

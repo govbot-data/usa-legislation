@@ -21,23 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2026-09-02T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-03T10:05:18Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Federal Lands.",
-      "date": "2026-08-26T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-28T17:42:58Z"
+        "log_file_created": "2026-07-22T08:35:13Z"
       }
     },
     {
@@ -53,15 +45,53 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-18T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Federal Lands.",
+      "date": "2026-08-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
+        "log_file_created": "2026-08-28T17:42:58Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-09-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-03T10:05:18Z"
+      }
+    },
+    {
+      "description": "Subcommittee on Federal Lands Discharged",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:27Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:27Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:27Z"
       }
     }
   ],
@@ -211,6 +241,30 @@
       "organization_id": null
     },
     {
+      "name": "Ronny Jackson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ronny Jackson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Emanuel Cleaver",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emanuel Cleaver\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Julia Brownley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Julia Brownley\"}",
+      "organization_id": null
+    },
+    {
       "name": "Darin LaHood",
       "classification": "primary",
       "entity_type": "person",
@@ -237,7 +291,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 5470, Route 66 National Historic Trail Designation Act",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62927",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -268,7 +334,10 @@
       "V000136",
       "O000019",
       "B001324",
-      "S001218"
+      "S001218",
+      "J000304",
+      "C001061",
+      "B001285"
     ],
     "sponsor_bioguides": [
       "L000585"
@@ -281,7 +350,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-03T10:05:18Z",
+    "logs_latest_update": "2026-11-27T21:22:27Z",
     "text_extraction_latest_update": "2026-09-03T10:07:29.133150Z"
   }
 }

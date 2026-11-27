@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources. Hearings held. Hearings printed: S.Hrg. 119-46.",
-      "date": "2025-03-12T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-02-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-02-13T05:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources. Hearings held. Hearings printed: S.Hrg. 119-46.",
+      "date": "2025-03-12T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -87,7 +87,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10395",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

@@ -21,38 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported by Voice Vote.",
-      "date": "2025-04-09T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-04-09T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
-      }
-    },
-    {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2025-03-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:56Z"
-      }
-    },
-    {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2025-03-25T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Counterterrorism and Intelligence.",
+      "date": "2025-02-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -73,8 +55,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Counterterrorism and Intelligence.",
-      "date": "2025-02-21T05:00:00+00:00",
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2025-03-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -83,12 +65,30 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-21T05:00:00+00:00",
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2025-03-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:56Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-04-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:56Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported by Voice Vote.",
+      "date": "2025-04-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"

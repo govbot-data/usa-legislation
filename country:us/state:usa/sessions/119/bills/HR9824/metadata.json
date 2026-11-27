@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "date": "2026-07-23T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-13T06:34:55Z"
+        "log_file_created": "2026-08-09T06:21:10Z"
       }
     },
     {
@@ -43,15 +45,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-22T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "date": "2026-07-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:10Z"
+        "log_file_created": "2026-08-13T06:34:55Z"
       }
     }
   ],
@@ -177,6 +177,30 @@
       "organization_id": null
     },
     {
+      "name": "Mark DeSaulnier",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark DeSaulnier\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Andrea Salinas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrea Salinas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jahana Hayes",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jahana Hayes\"}",
+      "organization_id": null
+    },
+    {
       "name": "Suzanne Bonamici",
       "classification": "primary",
       "entity_type": "person",
@@ -231,7 +255,10 @@
       "G000606",
       "T000472",
       "C001072",
-      "C001080"
+      "C001080",
+      "D000623",
+      "S001226",
+      "H001081"
     ],
     "sponsor_bioguides": [
       "B001278"

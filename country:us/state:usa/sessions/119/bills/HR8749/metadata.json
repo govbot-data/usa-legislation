@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to provide coverage of medically necessary home resiliency services under Medicare."
+      "title": "Survival Aid For Emergencies through Medicare Act"
     },
     {
       "note": "",
-      "title": "Survival Aid For Emergencies through Medicare Act"
+      "title": "To amend title XVIII of the Social Security Act to provide coverage of medically necessary home resiliency services under Medicare."
     }
   ],
   "other_identifiers": [
@@ -24,18 +24,6 @@
     }
   ],
   "actions": [
-    {
-      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2026-05-12T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
     {
       "description": "Introduced in House",
       "date": "2026-05-12T04:00:00+00:00",
@@ -47,9 +35,29 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
       }
+    },
+    {
+      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2026-05-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Troy A. Carter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Troy A. Carter\"}",
+      "organization_id": null
+    },
     {
       "name": "Maxwell Frost",
       "classification": "primary",
@@ -62,6 +70,16 @@
   "related_bills": [
     {
       "identifier": "S 4358",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9962",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5134",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -96,7 +114,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "C001125"
+    ],
     "sponsor_bioguides": [
       "F000476"
     ]

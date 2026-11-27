@@ -21,22 +21,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Aviation.",
+      "description": "Sponsor introductory remarks on measure. (CR E216)",
       "date": "2025-03-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:01Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
-      "date": "2025-03-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
@@ -55,9 +43,21 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR E216)",
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
       "date": "2025-03-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:01Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Aviation.",
+      "date": "2025-03-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {

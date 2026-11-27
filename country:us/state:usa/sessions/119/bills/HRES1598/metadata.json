@@ -16,22 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Agriculture.",
+      "description": "Submitted in House",
       "date": "2026-10-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-03T05:02:14Z"
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Agriculture.",
       "date": "2026-10-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-03T05:02:14Z"
@@ -112,6 +112,22 @@
       "organization_id": null
     },
     {
+      "name": "James R. Baird",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James R. Baird\"}",
+      "organization_id": null
+    },
+    {
+      "name": "August Pfluger",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"August Pfluger\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gabe Evans",
       "classification": "primary",
       "entity_type": "person",
@@ -160,7 +176,9 @@
       "S001172",
       "C001039",
       "W000806",
-      "F000484"
+      "F000484",
+      "B001307",
+      "P000048"
     ],
     "sponsor_bioguides": [
       "E000300"

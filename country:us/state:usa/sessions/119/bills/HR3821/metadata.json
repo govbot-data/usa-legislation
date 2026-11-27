@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Federal Food, Drug, and Cosmetic Act to require the label of a drug intended for human use to identify each ingredient in such drug that is, or is derived directly or indirectly from, a major food allergen or a gluten-containing grain, and for other purposes."
+      "title": "Allergen Disclosure In Non-food Articles Act"
     },
     {
       "note": "",
-      "title": "Allergen Disclosure In Non-food Articles Act"
+      "title": "To amend the Federal Food, Drug, and Cosmetic Act to require the label of a drug intended for human use to identify each ingredient in such drug that is, or is derived directly or indirectly from, a major food allergen or a gluten-containing grain, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-06-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -47,11 +47,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-06-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -221,6 +221,30 @@
       "organization_id": null
     },
     {
+      "name": "Sarah McBride",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah McBride\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Madeleine Dean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Madeleine Dean\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Debbie Wasserman Schultz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Debbie Wasserman Schultz\"}",
+      "organization_id": null
+    },
+    {
       "name": "Kelly Morrison",
       "classification": "primary",
       "entity_type": "person",
@@ -280,7 +304,10 @@
       "G000583",
       "B000740",
       "S001225",
-      "R000622"
+      "R000622",
+      "M001238",
+      "D000631",
+      "W000797"
     ],
     "sponsor_bioguides": [
       "M001234"

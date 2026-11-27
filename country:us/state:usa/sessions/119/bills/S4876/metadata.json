@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 450.",
-      "date": "2026-06-24T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-06-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "reading-2"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -47,11 +47,11 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-06-23T04:00:00+00:00",
+      "description": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 450.",
+      "date": "2026-06-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "introduction"
+        "reading-2"
       ],
       "related_entities": [],
       "_processing": {
@@ -60,6 +60,30 @@
     }
   ],
   "sponsorships": [
+    {
+      "name": "John W. Hickenlooper",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John W. Hickenlooper\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kirsten E. Gillibrand",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kirsten E. Gillibrand\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mark Kelly",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Kelly\"}",
+      "organization_id": null
+    },
     {
       "name": "Mark R. Warner",
       "classification": "primary",
@@ -100,7 +124,11 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "H000273",
+      "G000555",
+      "K000377"
+    ],
     "sponsor_bioguides": [
       "W000805"
     ]

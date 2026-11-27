@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 9700",
-  "title": "To establish the Ratepayer Justice Fund and a Federal process to reimburse ratepayers and communities harmed by utility and utility executive misconduct, including corruption, and to hold accountable those responsible for such misconduct, and for other purposes.",
+  "title": "Ratepayer Justice and Commercial Power Accountability Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To establish the Ratepayer Justice Fund and a Federal process to reimburse ratepayers and communities harmed by utility and utility executive misconduct, including corruption, and to hold accountable those responsible for such misconduct, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr9700"
@@ -16,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Sponsor introductory remarks on measure. (CR H4617)",
-      "date": "2026-07-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2026-07-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -38,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "description": "Sponsor introductory remarks on measure. (CR H4617)",
+      "date": "2026-07-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
@@ -51,6 +56,14 @@
     }
   ],
   "sponsorships": [
+    {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
     {
       "name": "Marcy Kaptur",
       "classification": "primary",
@@ -61,7 +74,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9700ih/xml/BILLS-119hr9700ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9700ih/pdf/BILLS-119hr9700ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-07-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -75,7 +104,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "V000138"
+    ],
     "sponsor_bioguides": [
       "K000009"
     ]

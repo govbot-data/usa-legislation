@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Partnership for Advancing Regional Training and Narcotics Enforcement Response Strategies Act"
+      "title": "A bill to build the capacity of the armed forces of Mexico to counter the threat posed by transnational criminal organizations, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to build the capacity of the armed forces of Mexico to counter the threat posed by transnational criminal organizations, and for other purposes."
+      "title": "Partnership for Advancing Regional Training and Narcotics Enforcement Response Strategies Act"
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Foreign Relations.",
-      "date": "2025-10-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:10Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-10-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:10Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Foreign Relations.",
+      "date": "2025-10-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"
@@ -54,6 +54,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Angus S. King\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
       "organization_id": null
     },
     {
@@ -109,7 +117,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "K000383"
+      "K000383",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "C001056"

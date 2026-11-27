@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Restoring Efficiency in Taxpayer Updates, Refunds, and Notifications Act"
+      "title": "To amend the Internal Revenue Code of 1986 to improve responses by the Internal Revenue Service to claims for refund, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to improve responses by the Internal Revenue Service to claims for refund, and for other purposes."
+      "title": "Restoring Efficiency in Taxpayer Updates, Refunds, and Notifications Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Introduced in House",
       "date": "2026-06-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2026-06-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -83,6 +83,14 @@
       "organization_id": null
     },
     {
+      "name": "Seth Moulton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Moulton\"}",
+      "organization_id": null
+    },
+    {
       "name": "Deborah K. Ross",
       "classification": "primary",
       "entity_type": "person",
@@ -91,7 +99,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5441",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -126,7 +140,8 @@
       "P000613",
       "D000216",
       "C001072",
-      "N000147"
+      "N000147",
+      "M001196"
     ],
     "sponsor_bioguides": [
       "R000305"

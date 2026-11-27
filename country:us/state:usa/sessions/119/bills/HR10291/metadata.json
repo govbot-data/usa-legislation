@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Justice and Accountability for Representatives Engaged in Diplomacy Act"
+      "title": "To require a background investigation and certain disclosures from covered persons representing the Federal Government before a foreign sovereign, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require a background investigation and certain disclosures from covered persons representing the Federal Government before a foreign sovereign, and for other purposes."
+      "title": "Justice and Accountability for Representatives Engaged in Diplomacy Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Oversight and Government Reform.",
+      "description": "Introduced in House",
       "date": "2026-09-03T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Oversight and Government Reform.",
       "date": "2026-09-03T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -56,6 +56,38 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Robert Garcia\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Yassamin Ansari",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yassamin Ansari\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Raja Krishnamoorthi",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Raja Krishnamoorthi\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ro Khanna",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ro Khanna\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Maxwell Frost",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Maxwell Frost\"}",
       "organization_id": null
     },
     {
@@ -99,7 +131,11 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "G000598"
+      "G000598",
+      "A000381",
+      "K000391",
+      "K000389",
+      "F000476"
     ],
     "sponsor_bioguides": [
       "S001230"

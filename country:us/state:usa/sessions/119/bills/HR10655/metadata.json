@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-10-14T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-10-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-27T11:21:02Z"
+        "log_file_created": "2026-10-03T05:02:15Z"
       }
     },
     {
@@ -43,15 +45,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-10-01T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-10-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-03T05:02:15Z"
+        "log_file_created": "2026-10-27T11:21:02Z"
       }
     }
   ],
@@ -86,6 +86,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Dina Titus\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Yassamin Ansari",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yassamin Ansari\"}",
       "organization_id": null
     },
     {
@@ -143,7 +151,8 @@
       "B001301",
       "M001196",
       "H001094",
-      "T000468"
+      "T000468",
+      "A000381"
     ],
     "sponsor_bioguides": [
       "C001110"

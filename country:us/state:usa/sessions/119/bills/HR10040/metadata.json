@@ -21,23 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Transportation and Maritime Security.",
-      "date": "2026-08-04T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-08-03T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-04T10:16:12Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "date": "2026-08-04T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-04T10:16:12Z"
+        "log_file_created": "2026-08-09T06:21:14Z"
       }
     },
     {
@@ -53,15 +45,23 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-08-03T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "date": "2026-08-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:14Z"
+        "log_file_created": "2026-09-04T10:16:12Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Transportation and Maritime Security.",
+      "date": "2026-08-04T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-04T10:16:12Z"
       }
     }
   ],

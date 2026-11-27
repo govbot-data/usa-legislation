@@ -25,18 +25,20 @@
   ],
   "actions": [
     {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2026-07-14T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-05-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
       }
     },
     {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2026-07-14T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Environment.",
+      "date": "2025-05-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -57,8 +59,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Environment.",
-      "date": "2025-05-05T04:00:00+00:00",
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -67,15 +69,33 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-05-05T04:00:00+00:00",
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:23Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 26 - 23.",
+      "date": "2026-09-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:23Z"
       }
     }
   ],
@@ -289,6 +309,14 @@
       "organization_id": null
     },
     {
+      "name": "Troy Balderson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Troy Balderson\"}",
+      "organization_id": null
+    },
+    {
       "name": "John R. Moolenaar",
       "classification": "primary",
       "entity_type": "person",
@@ -321,7 +349,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 3194, LOCOMOTIVES Act",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62867",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -360,7 +400,8 @@
       "H001100",
       "C001103",
       "Z000018",
-      "L000600"
+      "L000600",
+      "B001306"
     ],
     "sponsor_bioguides": [
       "M001194"
@@ -373,7 +414,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:00Z",
+    "logs_latest_update": "2026-11-27T21:22:23Z",
     "text_extraction_latest_update": "2026-07-22T15:12:25.334510Z"
   }
 }

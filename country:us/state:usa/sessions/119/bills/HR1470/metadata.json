@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Strengthening Our Schools Act of 2025"
+      "title": "To amend the Omnibus Crime Control and Safe Streets Act of 1968 to provide funding for school resource officers, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Omnibus Crime Control and Safe Streets Act of 1968 to provide funding for school resource officers, and for other purposes."
+      "title": "Strengthening Our Schools Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2025-02-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2025-02-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -99,7 +99,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 5000",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

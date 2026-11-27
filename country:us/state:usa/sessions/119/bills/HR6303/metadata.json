@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To improve Federal efforts with respect to the prevention of maternal mortality, and for other purposes."
+      "title": "Community Access, Resources, and Empowerment for Moms Act"
     },
     {
       "note": "",
-      "title": "Community Access, Resources, and Empowerment for Moms Act"
+      "title": "To improve Federal efforts with respect to the prevention of maternal mortality, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Education and Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "description": "Introduced in House",
       "date": "2025-11-25T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Education and Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2025-11-25T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -139,6 +139,14 @@
       "organization_id": null
     },
     {
+      "name": "Frederica S. Wilson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frederica S. Wilson\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robin L. Kelly",
       "classification": "primary",
       "entity_type": "person",
@@ -147,7 +155,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5515",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -189,7 +203,8 @@
       "C001119",
       "T000469",
       "C001112",
-      "M001163"
+      "M001163",
+      "W000808"
     ],
     "sponsor_bioguides": [
       "K000385"

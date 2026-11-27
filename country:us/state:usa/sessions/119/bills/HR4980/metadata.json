@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a comprehensive national vector-borne disease prevention system."
+      "title": "Battling Infections Transmitted by Ticks and Exposure Act"
     },
     {
       "note": "",
-      "title": "Battling Infections Transmitted by Ticks and Exposure Act"
+      "title": "To establish a comprehensive national vector-borne disease prevention system."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-08-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-08-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -123,6 +123,14 @@
       "organization_id": null
     },
     {
+      "name": "Ryan Mackenzie",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ryan Mackenzie\"}",
+      "organization_id": null
+    },
+    {
       "name": "Josh Gottheimer",
       "classification": "primary",
       "entity_type": "person",
@@ -171,7 +179,8 @@
       "M001223",
       "B001327",
       "M001231",
-      "K000375"
+      "K000375",
+      "M001230"
     ],
     "sponsor_bioguides": [
       "G000583"

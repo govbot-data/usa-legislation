@@ -15,11 +15,11 @@
     },
     {
       "note": "",
-      "title": "To promote the economic security and safety of survivors of domestic violence, dating violence, sexual assault, or stalking, and for other purposes."
+      "title": "Survivors\u2019 Employment Sustainability Act"
     },
     {
       "note": "",
-      "title": "Survivors\u2019 Employment Sustainability Act"
+      "title": "To promote the economic security and safety of survivors of domestic violence, dating violence, sexual assault, or stalking, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -29,11 +29,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Financial Services, Ways and Means, the Judiciary, House Administration, Oversight and Government Reform, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "description": "Introduced in House",
       "date": "2026-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -41,11 +41,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Financial Services, Ways and Means, the Judiciary, House Administration, Oversight and Government Reform, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "date": "2026-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -79,6 +79,14 @@
       "organization_id": null
     },
     {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -91,6 +99,16 @@
     {
       "identifier": "S 4635",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9693",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5132",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -127,7 +145,8 @@
     "cosponsor_bioguides": [
       "M001160",
       "N000147",
-      "R000305"
+      "R000305",
+      "M001241"
     ],
     "sponsor_bioguides": [
       "D000624"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Geothermal Steam Act of 1970 to waive the requirement for a Federal drilling permit for certain activities, to exempt certain activities from the requirements of the National Environmental Policy Act of 1969, and for other purposes."
+      "title": "Harnessing Energy At Thermal Sources Act of 2026"
     },
     {
       "note": "",
-      "title": "Harnessing Energy At Thermal Sources Act of 2026"
+      "title": "A bill to amend the Geothermal Steam Act of 1970 to waive the requirement for a Federal drilling permit for certain activities, to exempt certain activities from the requirements of the National Environmental Policy Act of 1969, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held.",
-      "date": "2026-07-15T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -45,12 +47,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-07-14T04:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held.",
+      "date": "2026-07-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -67,6 +67,14 @@
       "organization_id": null
     },
     {
+      "name": "Mike Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Lee\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Hoeven",
       "classification": "primary",
       "entity_type": "person",
@@ -75,7 +83,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 5587",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7409",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",
@@ -107,7 +126,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "D000618"
+      "D000618",
+      "L000577"
     ],
     "sponsor_bioguides": [
       "H001061"

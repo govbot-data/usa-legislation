@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 137",
-  "title": "A bill to amend title 41, United States Code, to prohibit the Federal Government from entering into contracts with an entity that discriminates against firearm or ammunition industries, and for other purposes.",
+  "title": "FIND Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "FIND Act"
+      "title": "Firearm Industry Non-Discrimination Act"
     },
     {
       "note": "",
-      "title": "Firearm Industry Non-Discrimination Act"
+      "title": "A bill to amend title 41, United States Code, to prohibit the Federal Government from entering into contracts with an entity that discriminates against firearm or ammunition industries, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2025-01-16T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:00Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-01-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:00Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2025-01-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -273,6 +273,46 @@
       "organization_id": null
     },
     {
+      "name": "Jim Banks",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Banks\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Darline Graham",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Darline Graham\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Shelley Moore Capito",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shelley Moore Capito\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tommy Tuberville",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tommy Tuberville\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ashley Moody",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ashley Moody\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steve Daines",
       "classification": "primary",
       "entity_type": "person",
@@ -346,7 +386,12 @@
       "M001242",
       "C001056",
       "M001243",
-      "M001190"
+      "M001190",
+      "B001299",
+      "G000608",
+      "C001047",
+      "T000278",
+      "M001244"
     ],
     "sponsor_bioguides": [
       "D000618"

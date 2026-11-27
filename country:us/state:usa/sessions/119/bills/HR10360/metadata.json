@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10360",
-  "title": "To prohibit the transfer of any VC-25B Bridge Aircraft outside of the Department of the Air Force.",
+  "title": "Safeguarding Taxpayer Investment for Executive Airlift Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To prohibit the transfer of any VC-25B Bridge Aircraft outside of the Department of the Air Force."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10360"
@@ -16,15 +21,13 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Armed Services.",
+      "description": "Sponsor introductory remarks on measure. (CR H5536)",
       "date": "2026-09-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-15T10:58:26Z"
+        "log_file_created": "2026-09-17T13:14:42Z"
       }
     },
     {
@@ -40,13 +43,15 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR H5536)",
+      "description": "Referred to the House Committee on Armed Services.",
       "date": "2026-09-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-17T13:14:42Z"
+        "log_file_created": "2026-09-15T10:58:26Z"
       }
     }
   ],
@@ -196,6 +201,14 @@
       "organization_id": null
     },
     {
+      "name": "Seth Moulton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Moulton\"}",
+      "organization_id": null
+    },
+    {
       "name": "Joe Courtney",
       "classification": "primary",
       "entity_type": "person",
@@ -205,7 +218,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10360ih/xml/BILLS-119hr10360ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10360ih/pdf/BILLS-119hr10360ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-14",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -237,7 +266,8 @@
       "W000830",
       "S001159",
       "W000831",
-      "V000138"
+      "V000138",
+      "M001196"
     ],
     "sponsor_bioguides": [
       "C001069"

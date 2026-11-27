@@ -16,6 +16,16 @@
   ],
   "actions": [
     {
+      "description": "Submitted in House",
+      "date": "2025-02-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-02T12:50:59Z"
+      }
+    },
+    {
       "description": "Referred to the House Committee on Oversight and Government Reform.",
       "date": "2025-02-24T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -25,16 +35,6 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2025-02-24T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-02T12:50:59Z"
       }
     }
   ],
@@ -824,6 +824,22 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark Pocan",
       "classification": "primary",
       "entity_type": "person",
@@ -961,7 +977,9 @@
       "W000830",
       "M001232",
       "B001324",
-      "S001221"
+      "S001221",
+      "G000583",
+      "V000138"
     ],
     "sponsor_bioguides": [
       "P000607"

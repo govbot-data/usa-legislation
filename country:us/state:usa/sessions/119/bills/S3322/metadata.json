@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Star Print ordered on the bill.",
-      "date": "2026-01-07T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-12-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-12-03T05:00:00+00:00",
+      "description": "Star Print ordered on the bill.",
+      "date": "2026-01-07T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -223,6 +223,14 @@
       "organization_id": null
     },
     {
+      "name": "Brian Schatz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brian Schatz\"}",
+      "organization_id": null
+    },
+    {
       "name": "Catherine Cortez Masto",
       "classification": "primary",
       "entity_type": "person",
@@ -283,7 +291,8 @@
       "M000133",
       "S000033",
       "D000563",
-      "G000574"
+      "G000574",
+      "S001194"
     ],
     "sponsor_bioguides": [
       "C001113"

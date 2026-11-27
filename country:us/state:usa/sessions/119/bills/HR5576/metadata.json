@@ -21,27 +21,51 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 674.",
-      "date": "2026-08-27T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-09-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Energy and Mineral Resources.",
+      "date": "2025-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-28T17:42:53Z"
+        "log_file_created": "2026-07-22T08:35:11Z"
       }
     },
     {
-      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-773.",
-      "date": "2026-08-27T04:00:00+00:00",
+      "description": "Subcommittee Hearings Held",
+      "date": "2025-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-28T17:42:53Z"
+        "log_file_created": "2026-07-22T08:35:11Z"
       }
     },
     {
-      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 21 - 16.",
+      "description": "Subcommittee on Energy and Mineral Resources Discharged",
       "date": "2026-03-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -61,7 +85,7 @@
       }
     },
     {
-      "description": "Subcommittee on Energy and Mineral Resources Discharged",
+      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 21 - 16.",
       "date": "2026-03-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -71,47 +95,23 @@
       }
     },
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2025-12-16T05:00:00+00:00",
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-773.",
+      "date": "2026-08-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
+        "log_file_created": "2026-08-28T17:42:53Z"
       }
     },
     {
-      "description": "Referred to the Subcommittee on Energy and Mineral Resources.",
-      "date": "2025-12-09T05:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 674.",
+      "date": "2026-08-27T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-09-26T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-09-26T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
+        "log_file_created": "2026-08-28T17:42:53Z"
       }
     }
   ],
@@ -182,7 +182,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-773",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt773/CRPT-119hrpt773.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

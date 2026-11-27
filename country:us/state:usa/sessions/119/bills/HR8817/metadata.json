@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Facilitating Operational Readiness Through Inter-Baltics Flexibility Act"
+      "title": "To permit the transfer of United States defense articles and defense services among the Baltic states."
     },
     {
       "note": "",
-      "title": "To permit the transfer of United States defense articles and defense services among the Baltic states."
+      "title": "Facilitating Operational Readiness Through Inter-Baltics Flexibility Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Introduced in House",
       "date": "2026-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2026-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -131,6 +131,38 @@
       "organization_id": null
     },
     {
+      "name": "Jim Costa",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Costa\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Marcy Kaptur",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Marcy Kaptur\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Quigley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Quigley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
       "name": "Julie Johnson",
       "classification": "primary",
       "entity_type": "person",
@@ -180,7 +212,11 @@
       "S001224",
       "C001055",
       "B001324",
-      "E000301"
+      "E000301",
+      "C001059",
+      "K000009",
+      "Q000023",
+      "M001241"
     ],
     "sponsor_bioguides": [
       "J000310"

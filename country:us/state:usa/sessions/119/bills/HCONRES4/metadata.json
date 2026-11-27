@@ -16,6 +16,16 @@
   ],
   "actions": [
     {
+      "description": "Submitted in House",
+      "date": "2025-01-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:10Z"
+      }
+    },
+    {
       "description": "Referred to the House Committee on Ways and Means.",
       "date": "2025-01-28T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -25,16 +35,6 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2025-01-28T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:10Z"
       }
     }
   ],
@@ -1008,6 +1008,14 @@
       "organization_id": null
     },
     {
+      "name": "Tim Walberg",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tim Walberg\"}",
+      "organization_id": null
+    },
+    {
       "name": "Darin LaHood",
       "classification": "primary",
       "entity_type": "person",
@@ -1020,6 +1028,16 @@
     {
       "identifier": "SCONRES 6",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SCONRES 10",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HCONRES 65",
+      "legislative_session": "117",
       "relation_type": "companion"
     }
   ],
@@ -1174,7 +1192,8 @@
       "G000601",
       "S001226",
       "E000071",
-      "M001230"
+      "M001230",
+      "W000798"
     ],
     "sponsor_bioguides": [
       "L000585"

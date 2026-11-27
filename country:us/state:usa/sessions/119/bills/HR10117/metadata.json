@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
-      "date": "2026-09-10T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-08-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-11T09:37:23Z"
+        "log_file_created": "2026-08-19T06:47:13Z"
       }
     },
     {
@@ -47,15 +49,23 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-08-17T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
+      "date": "2026-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-19T06:47:13Z"
+        "log_file_created": "2026-09-11T09:37:23Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:11Z"
       }
     }
   ],
@@ -112,7 +122,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T09:37:23Z",
+    "logs_latest_update": "2026-11-27T21:22:11Z",
     "text_extraction_latest_update": "2026-09-11T09:39:37.053514Z"
   }
 }

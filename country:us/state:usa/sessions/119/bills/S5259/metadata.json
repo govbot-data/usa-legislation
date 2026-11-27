@@ -1,30 +1,25 @@
 {
   "legislative_session": "119",
   "identifier": "S 5259",
-  "title": "A bill to prohibit sanctuary jurisdictions from receiving community development block grants, and for other purposes.",
+  "title": "End Housing Welfare for Illegal Aliens Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to prohibit sanctuary jurisdictions from receiving community development block grants, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5259"
     }
   ],
   "actions": [
-    {
-      "description": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "date": "2026-08-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:10Z"
-      }
-    },
     {
       "description": "Introduced in Senate",
       "date": "2026-08-05T04:00:00+00:00",
@@ -36,9 +31,27 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:10Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "date": "2026-08-05T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:10Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Bernie Moreno",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bernie Moreno\"}",
+      "organization_id": null
+    },
     {
       "name": "Bill Hagerty",
       "classification": "primary",
@@ -49,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5259is/xml/BILLS-119s5259is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5259is/pdf/BILLS-119s5259is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-05",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -63,7 +92,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "M001242"
+    ],
     "sponsor_bioguides": [
       "H000601"
     ]

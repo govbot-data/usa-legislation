@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5317",
-  "title": "A bill to enable schools serving grades 6 through 12 that are located in rural areas or that serve Native American students to remodel or build new facilities to provide STEM classrooms and laboratories and support high-speed internet, to establish a program to support the modernization, renovation, or repair of career and technical education facilities, and for other purposes.",
+  "title": "INSPIRES Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to enable schools serving grades 6 through 12 that are located in rural areas or that serve Native American students to remodel or build new facilities to provide STEM classrooms and laboratories and support high-speed internet, to establish a program to support the modernization, renovation, or repair of career and technical education facilities, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Inspiring New STEM Professionals by Investing in Renovation of Education Spaces Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5317"
@@ -16,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-08-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-08-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:13Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-08-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:13Z"
@@ -56,8 +65,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "S 2167",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5317is/xml/BILLS-119s5317is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5317is/pdf/BILLS-119s5317is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-06",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

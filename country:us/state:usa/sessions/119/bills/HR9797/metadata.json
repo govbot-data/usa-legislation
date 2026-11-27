@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.",
-      "date": "2026-07-22T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-07-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-13T06:34:55Z"
+        "log_file_created": "2026-08-09T06:21:13Z"
       }
     },
     {
@@ -47,19 +49,25 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-21T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.",
+      "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:13Z"
+        "log_file_created": "2026-08-13T06:34:55Z"
       }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Ed Case",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ed Case\"}",
+      "organization_id": null
+    },
     {
       "name": "Lauren Underwood",
       "classification": "primary",
@@ -69,7 +77,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 9821",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -100,7 +114,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "C001055"
+    ],
     "sponsor_bioguides": [
       "U000040"
     ]

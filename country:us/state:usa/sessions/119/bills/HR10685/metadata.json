@@ -1,32 +1,25 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10685",
-  "title": "To authorize the adjustment to lawful permanent resident status for certain permanent residents of Hong Kong who were granted Deferred Enforced Departure.",
+  "title": "Hong Konger Promise of Refuge Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To authorize the adjustment to lawful permanent resident status for certain permanent residents of Hong Kong who were granted Deferred Enforced Departure."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10685"
     }
   ],
   "actions": [
-    {
-      "description": "Referred to the House Committee on the Judiciary.",
-      "date": "2026-10-01T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:14Z"
-      }
-    },
     {
       "description": "Introduced in House",
       "date": "2026-10-01T04:00:00+00:00",
@@ -38,9 +31,37 @@
       "_processing": {
         "log_file_created": "2026-10-03T05:02:14Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on the Judiciary.",
+      "date": "2026-10-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:14Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Ro Khanna",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ro Khanna\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gilbert Ray Cisneros",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gilbert Ray Cisneros\"}",
+      "organization_id": null
+    },
     {
       "name": "James P. McGovern",
       "classification": "primary",
@@ -50,8 +71,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "S 5606",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10685ih/xml/BILLS-119hr10685ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10685ih/pdf/BILLS-119hr10685ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-01",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -65,7 +108,10 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "K000389",
+      "C001123"
+    ],
     "sponsor_bioguides": [
       "M000312"
     ]

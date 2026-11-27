@@ -16,41 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Message received in Senate: Returned to the Senate pursuant to the provisions of H.Res. 212.",
-      "date": "2025-03-12T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-01-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Papers returned to Senate pursuant to H. Res. 212",
-      "date": "2025-03-11T18:15:55+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Held at the Desk",
-      "date": "2025-03-10T22:41:22+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Received in the House",
-      "date": "2025-03-10T22:30:47+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -58,8 +28,8 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-03-06T05:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2025-01-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -68,7 +38,37 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Yea-Nay Vote. 70 - 27. Record Vote Number: 102. (text: CR S1488)",
+      "description": "Senate Committee on Finance discharged, by petition, pursuant to 5 U.S.C. 802(c).",
+      "date": "2025-02-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 11.",
+      "date": "2025-02-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 70 - 28. Record Vote Number: 101. (CR S1470-1471)",
+      "date": "2025-03-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by motion. (consideration: CR S1471, S1477, S1485-1488)",
       "date": "2025-03-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -90,7 +90,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by motion. (consideration: CR S1471, S1477, S1485-1488)",
+      "description": "Passed Senate without amendment by Yea-Nay Vote. 70 - 27. Record Vote Number: 102. (text: CR S1488)",
       "date": "2025-03-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -100,8 +100,8 @@
       }
     },
     {
-      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 70 - 28. Record Vote Number: 101. (CR S1470-1471)",
-      "date": "2025-03-04T05:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-03-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -110,42 +110,42 @@
       }
     },
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 11.",
-      "date": "2025-02-12T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Senate Committee on Finance discharged, by petition, pursuant to 5 U.S.C. 802(c).",
-      "date": "2025-02-12T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-01-21T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-01-21T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House",
+      "date": "2025-03-10T22:30:47+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Held at the Desk",
+      "date": "2025-03-10T22:41:22+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Papers returned to Senate pursuant to H. Res. 212",
+      "date": "2025-03-11T18:15:55+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Message received in Senate: Returned to the Senate pursuant to the provisions of H.Res. 212.",
+      "date": "2025-03-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"

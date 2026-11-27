@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Highways and Transit.",
-      "date": "2026-03-03T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-02T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-02T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Highways and Transit.",
+      "date": "2026-03-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
@@ -129,6 +129,14 @@
       "organization_id": null
     },
     {
+      "name": "Sean Casten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sean Casten\"}",
+      "organization_id": null
+    },
+    {
       "name": "LaMonica McIver",
       "classification": "primary",
       "entity_type": "person",
@@ -177,7 +185,8 @@
       "S001231",
       "T000468",
       "M001226",
-      "J000288"
+      "J000288",
+      "C001117"
     ],
     "sponsor_bioguides": [
       "M001229"

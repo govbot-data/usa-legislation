@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Foreign Relations. (text: CR S3011-3012)",
+      "description": "Submitted in Senate",
       "date": "2025-05-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -26,7 +26,7 @@
       }
     },
     {
-      "description": "Submitted in Senate",
+      "description": "Referred to the Committee on Foreign Relations. (text: CR S3011-3012)",
       "date": "2025-05-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -318,6 +318,14 @@
       "organization_id": null
     },
     {
+      "name": "Alex Padilla",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alex Padilla\"}",
+      "organization_id": null
+    },
+    {
       "name": "Chuck Grassley",
       "classification": "primary",
       "entity_type": "person",
@@ -398,7 +406,8 @@
       "M001176",
       "M000133",
       "P000595",
-      "W000800"
+      "W000800",
+      "P000145"
     ],
     "sponsor_bioguides": [
       "G000386"

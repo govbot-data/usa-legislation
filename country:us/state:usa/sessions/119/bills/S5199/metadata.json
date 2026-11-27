@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Federal Power Act to clarify the jurisdiction of the Federal Energy Regulatory Commission over the interconnection of large loads to the transmission system, to provide for standards and procedures for the interconnection of large loads, and for other purposes."
+      "title": "Guarding Ratepayers from Increased Demand-costs Savings Act of 2026"
     },
     {
       "note": "",
-      "title": "Guarding Ratepayers from Increased Demand-costs Savings Act of 2026"
+      "title": "A bill to amend the Federal Power Act to clarify the jurisdiction of the Federal Energy Regulatory Commission over the interconnection of large loads to the transmission system, to provide for standards and procedures for the interconnection of large loads, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -24,16 +24,6 @@
     }
   ],
   "actions": [
-    {
-      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2026-07-30T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:14Z"
-      }
-    },
     {
       "description": "Introduced in Senate",
       "date": "2026-07-30T04:00:00+00:00",
@@ -45,9 +35,35 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:14Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "date": "2026-07-30T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:14Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Tammy Duckworth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tammy Duckworth\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Catherine Cortez Masto",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Catherine Cortez Masto\"}",
+      "organization_id": null
+    },
     {
       "name": "Martin Heinrich",
       "classification": "primary",
@@ -88,7 +104,10 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "D000622",
+      "C001113"
+    ],
     "sponsor_bioguides": [
       "H001046"
     ]

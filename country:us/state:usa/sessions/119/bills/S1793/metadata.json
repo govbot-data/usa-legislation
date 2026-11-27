@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to protect the United States and assets of the United States from incursions."
+      "title": "Comprehensive Operations for Unmanned-System Neutralization and Threat Elimination Response Act"
     },
     {
       "note": "",
-      "title": "Comprehensive Operations for Unmanned-System Neutralization and Threat Elimination Response Act"
+      "title": "A bill to protect the United States and assets of the United States from incursions."
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2025-05-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:14Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-05-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:14Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "date": "2025-05-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -353,6 +353,14 @@
       "organization_id": null
     },
     {
+      "name": "Tim Scott",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tim Scott\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tom Cotton",
       "classification": "primary",
       "entity_type": "person",
@@ -436,7 +444,8 @@
       "C001113",
       "H000273",
       "K000383",
-      "F000463"
+      "F000463",
+      "S001184"
     ],
     "sponsor_bioguides": [
       "C001095"

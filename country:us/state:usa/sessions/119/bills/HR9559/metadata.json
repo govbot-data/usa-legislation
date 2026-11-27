@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-07-17T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-06-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:12Z"
+        "log_file_created": "2026-07-22T08:35:16Z"
       }
     },
     {
@@ -47,15 +49,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-06-30T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-07-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
+        "log_file_created": "2026-08-09T06:21:12Z"
       }
     }
   ],
@@ -82,6 +82,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"J. Luis Correa\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Collins",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Collins\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sarah Elfreth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah Elfreth\"}",
       "organization_id": null
     },
     {
@@ -138,7 +154,9 @@
     "cosponsor_bioguides": [
       "M001157",
       "B001301",
-      "C001110"
+      "C001110",
+      "C001129",
+      "E000301"
     ],
     "sponsor_bioguides": [
       "L000603"

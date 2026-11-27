@@ -25,28 +25,32 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported by the Yeas and Nays: 25 - 0.",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-19T10:48:53Z"
+        "log_file_created": "2026-07-22T08:35:07Z"
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Referred to the House Committee on Energy and Commerce.",
+      "date": "2025-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-19T10:48:53Z"
+        "log_file_created": "2026-07-22T08:35:07Z"
       }
     },
     {
-      "description": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
-      "date": "2026-09-01T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+      "date": "2025-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -65,8 +69,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
-      "date": "2025-12-17T05:00:00+00:00",
+      "description": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
+      "date": "2026-09-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -75,27 +79,23 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
-      "date": "2025-12-17T05:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
+        "log_file_created": "2026-09-19T10:48:53Z"
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-17T05:00:00+00:00",
+      "description": "Ordered to be Reported by the Yeas and Nays: 25 - 0.",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
+        "log_file_created": "2026-09-19T10:48:53Z"
       }
     }
   ],
@@ -245,6 +245,14 @@
       "organization_id": null
     },
     {
+      "name": "John Joyce",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Joyce\"}",
+      "organization_id": null
+    },
+    {
       "name": "Randy K. Weber",
       "classification": "primary",
       "entity_type": "person",
@@ -302,7 +310,8 @@
       "G000576",
       "W000829",
       "F000446",
-      "B001306"
+      "B001306",
+      "J000302"
     ],
     "sponsor_bioguides": [
       "W000814"

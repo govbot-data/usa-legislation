@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Stopping Abuse, Fraud, and Exploitation by Governing Unaccredited Representatives Defrauding Veterans Act of 2026"
+      "title": "To reinstate criminal penalties for persons charging veterans unauthorized fees relating to claims for benefits under the laws administered by the Secretary of Veterans Affairs, and for other purposes."
     },
     {
       "note": "",
-      "title": "To reinstate criminal penalties for persons charging veterans unauthorized fees relating to claims for benefits under the laws administered by the Secretary of Veterans Affairs, and for other purposes."
+      "title": "Stopping Abuse, Fraud, and Exploitation by Governing Unaccredited Representatives Defrauding Veterans Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
-      "date": "2026-06-23T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-06-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:06Z"
+        "log_file_created": "2026-07-22T08:35:13Z"
       }
     },
     {
@@ -47,15 +49,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-06-02T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
+      "date": "2026-06-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
+        "log_file_created": "2026-08-09T06:21:06Z"
       }
     }
   ],
@@ -157,6 +157,38 @@
       "organization_id": null
     },
     {
+      "name": "Joe Courtney",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Courtney\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas H. Kean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas H. Kean\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ed Case",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ed Case\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sean Casten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sean Casten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Chris Pappas",
       "classification": "primary",
       "entity_type": "person",
@@ -224,7 +256,11 @@
       "P000613",
       "C001119",
       "G000592",
-      "V000136"
+      "V000136",
+      "C001069",
+      "K000398",
+      "C001055",
+      "C001117"
     ],
     "sponsor_bioguides": [
       "P000614"

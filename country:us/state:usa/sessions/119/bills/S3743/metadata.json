@@ -16,28 +16,20 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 653.",
-      "date": "2026-09-17T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-01-29T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-19T10:48:51Z"
+        "log_file_created": "2026-07-22T08:34:58Z"
       }
     },
     {
-      "description": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.",
-      "date": "2026-09-17T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-19T10:48:51Z"
-      }
-    },
-    {
-      "description": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-      "date": "2026-06-10T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "date": "2026-01-29T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -56,8 +48,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Energy and Natural Resources.",
-      "date": "2026-01-29T05:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "date": "2026-06-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -66,15 +58,23 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-01-29T05:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.",
+      "date": "2026-09-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
+        "log_file_created": "2026-09-19T10:48:51Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 653.",
+      "date": "2026-09-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-19T10:48:51Z"
       }
     }
   ],
@@ -104,6 +104,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Reported to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3743rs/xml/BILLS-119s3743rs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3743rs/pdf/BILLS-119s3743rs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-17",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [

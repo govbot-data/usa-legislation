@@ -16,10 +16,12 @@
   ],
   "actions": [
     {
-      "description": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S7735; text: CR S7733)",
+      "description": "Introduced in Senate",
       "date": "2025-10-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -38,12 +40,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
+      "description": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S7735; text: CR S7733)",
       "date": "2025-10-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -71,6 +71,11 @@
   "related_bills": [
     {
       "identifier": "HRES 942",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1599",
       "legislative_session": "119",
       "relation_type": "companion"
     }

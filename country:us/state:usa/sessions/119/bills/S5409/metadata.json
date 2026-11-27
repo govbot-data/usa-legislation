@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5409",
-  "title": "A bill to restore and strengthen the obligation of the Environmental Protection Agency to protect human health and the environment, to halt unlawful deregulatory actions, to require enforcement of the Clean Air Act, and for other purposes.",
+  "title": "Environmental Health Restoration Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to restore and strengthen the obligation of the Environmental Protection Agency to protect human health and the environment, to halt unlawful deregulatory actions, to require enforcement of the Clean Air Act, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5409"
@@ -16,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Environment and Public Works.",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-17T13:14:45Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-17T13:14:45Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Environment and Public Works.",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-17T13:14:45Z"
@@ -48,6 +53,14 @@
       "organization_id": null
     },
     {
+      "name": "Ron Wyden",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ron Wyden\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sheldon Whitehouse",
       "classification": "primary",
       "entity_type": "person",
@@ -56,8 +69,35 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10488",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10425",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5409is/xml/BILLS-119s5409is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5409is/pdf/BILLS-119s5409is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -72,7 +112,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "M001176"
+      "M001176",
+      "W000779"
     ],
     "sponsor_bioguides": [
       "W000802"

@@ -21,18 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2026-06-25T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-06-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
       }
     },
     {
-      "description": "Subcommittee Consideration and Mark-up Session Held",
-      "date": "2026-06-25T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-06-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -53,8 +55,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-06-23T04:00:00+00:00",
+      "description": "Subcommittee Consideration and Mark-up Session Held",
+      "date": "2026-06-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -63,12 +65,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-06-23T04:00:00+00:00",
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2026-06-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:04Z"
@@ -82,6 +82,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Nathaniel Moran\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Craig A. Goldman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Craig A. Goldman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Robert J. Wittman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert J. Wittman\"}",
       "organization_id": null
     },
     {
@@ -125,7 +141,9 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "M001224"
+      "M001224",
+      "G000601",
+      "W000804"
     ],
     "sponsor_bioguides": [
       "P000048"

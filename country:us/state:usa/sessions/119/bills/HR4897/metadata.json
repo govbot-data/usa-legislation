@@ -21,22 +21,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Highways and Transit.",
-      "date": "2025-08-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "description": "Sponsor introductory remarks on measure. (CR E752)",
       "date": "2025-08-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -55,9 +43,21 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR E752)",
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
       "date": "2025-08-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Highways and Transit.",
+      "date": "2025-08-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -66,6 +66,14 @@
     }
   ],
   "sponsorships": [
+    {
+      "name": "Val T. Hoyle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Val T. Hoyle\"}",
+      "organization_id": null
+    },
     {
       "name": "Eleanor Holmes Norton",
       "classification": "primary",
@@ -106,7 +114,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "H001094"
+    ],
     "sponsor_bioguides": [
       "N000147"
     ]

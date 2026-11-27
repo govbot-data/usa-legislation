@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources. Hearings held.",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-07-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-17T13:14:42Z"
+        "log_file_created": "2026-08-09T06:21:11Z"
       }
     },
     {
@@ -41,15 +43,13 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-07-29T04:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources. Hearings held.",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:11Z"
+        "log_file_created": "2026-09-17T13:14:42Z"
       }
     }
   ],
@@ -87,7 +87,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10581",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

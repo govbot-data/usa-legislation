@@ -21,8 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Rules Committee Resolution H. Res. 1189 Reported to House. Rule provides for consideration of H.R. 4690, H. Res. 1182, H.R. 1897 and H.R. 5587. The resolution provides for consideration of H.R. 4690, H. Res. 1182, H.R. 1897, and H.R. 5587 under a closed rule with one hour of general debate on each measure. The resolution provides for one motion to recommit on H.R. 4690, H.R. 1897, and H.R. 5587.",
-      "date": "2026-04-20T23:09:52+00:00",
+      "description": "Introduced in House",
+      "date": "2025-03-06T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-03-06T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
+      "date": "2025-03-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -31,8 +55,8 @@
       }
     },
     {
-      "description": "Placed on the Union Calendar, Calendar No. 489.",
-      "date": "2026-03-24T04:00:00+00:00",
+      "description": "Subcommittee Hearings Held",
+      "date": "2025-03-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -41,17 +65,7 @@
       }
     },
     {
-      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-568.",
-      "date": "2026-03-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 25 - 16.",
+      "description": "Subcommittee on Water, Wildlife and Fisheries Discharged",
       "date": "2025-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -71,7 +85,7 @@
       }
     },
     {
-      "description": "Subcommittee on Water, Wildlife and Fisheries Discharged",
+      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 25 - 16.",
       "date": "2025-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -81,8 +95,8 @@
       }
     },
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2025-03-25T04:00:00+00:00",
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-568.",
+      "date": "2026-03-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -91,8 +105,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
-      "date": "2025-03-18T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 489.",
+      "date": "2026-03-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -101,24 +115,10 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-03-06T05:00:00+00:00",
+      "description": "Rules Committee Resolution H. Res. 1189 Reported to House. Rule provides for consideration of H.R. 4690, H. Res. 1182, H.R. 1897 and H.R. 5587. The resolution provides for consideration of H.R. 4690, H. Res. 1182, H.R. 1897, and H.R. 5587 under a closed rule with one hour of general debate on each measure. The resolution provides for one motion to recommit on H.R. 4690, H.R. 1897, and H.R. 5587.",
+      "date": "2026-04-20T23:09:52+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-03-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -383,6 +383,105 @@
     }
   ],
   "documents": [
+    {
+      "note": "House Rules Committee Amendment 1 - Cloud (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/CLOUTX_082_xml (7)260416181641491.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Beyer (VA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BEYER_125_xml260417110726835.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 3 - Beyer (VA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BEYER_126_xml260417151812286.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 4 - Grijalva, Adelita (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/GRIJAZ_110_xml260417165742490.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 5 - Dingell (MI)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DINGMI_138_xml260417165842311.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 6 - Randall (WA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/RANDAL_070_xml260417165958058.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 7 - Huffman (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HUFFCA_064_xml260417173247190.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 8 - Dexter (OR)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DEXTER_090_xml260420095724435.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 9 - Min (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/MIN_067_xml260420120007916.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "H. Rept. 119-568",
       "links": [

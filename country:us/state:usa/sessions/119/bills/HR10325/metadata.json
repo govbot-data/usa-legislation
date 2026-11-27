@@ -16,23 +16,15 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported Unfavorably (Amended) by the Yeas and Nays: 21 - 28.",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-09-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-18T13:28:26Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-18T13:28:26Z"
+        "log_file_created": "2026-09-10T10:11:02Z"
       }
     },
     {
@@ -48,15 +40,23 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-09-08T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-10T10:11:02Z"
+        "log_file_created": "2026-09-18T13:28:26Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported Unfavorably (Amended) by the Yeas and Nays: 21 - 28.",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-18T13:28:26Z"
       }
     }
   ],

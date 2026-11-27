@@ -21,7 +21,41 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 52 - 12.",
+      "description": "Introduced in House",
+      "date": "2025-05-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "date": "2025-05-13T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+      "date": "2025-05-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Subcommittee on Coast Guard and Maritime Transportation Discharged",
       "date": "2025-06-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -41,7 +75,7 @@
       }
     },
     {
-      "description": "Subcommittee on Coast Guard and Maritime Transportation Discharged",
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 52 - 12.",
       "date": "2025-06-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -51,37 +85,23 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
-      "date": "2025-05-14T04:00:00+00:00",
+      "description": "Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-853.",
+      "date": "2026-10-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
+        "log_file_created": "2026-11-27T21:22:19Z"
       }
     },
     {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
-      "date": "2025-05-13T04:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 750.",
+      "date": "2026-10-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-05-13T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
+        "log_file_created": "2026-11-27T21:22:19Z"
       }
     }
   ],
@@ -120,6 +140,21 @@
   ],
   "versions": [
     {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3331rh/xml/BILLS-119hr3331rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3331rh/pdf/BILLS-119hr3331rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-29",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -142,6 +177,17 @@
         {
           "url": "https://www.cbo.gov/publication/61531",
           "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "H. Rept. 119-853",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt853/CRPT-119hrpt853.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",
@@ -175,7 +221,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:15Z",
+    "logs_latest_update": "2026-11-27T21:22:19Z",
     "text_extraction_latest_update": "2026-07-22T12:06:56.878572Z"
   }
 }

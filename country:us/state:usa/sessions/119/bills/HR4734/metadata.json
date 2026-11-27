@@ -21,12 +21,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ways and Means.",
+      "description": "Sponsor introductory remarks on measure. (CR H3567)",
       "date": "2025-07-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -45,10 +43,12 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR H3567)",
+      "description": "Referred to the House Committee on Ways and Means.",
       "date": "2025-07-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -353,6 +353,14 @@
       "organization_id": null
     },
     {
+      "name": "Donald Norcross",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald Norcross\"}",
+      "organization_id": null
+    },
+    {
       "name": "Melanie A. Stansbury",
       "classification": "primary",
       "entity_type": "person",
@@ -429,7 +437,8 @@
       "J000298",
       "M001227",
       "K000009",
-      "L000607"
+      "L000607",
+      "N000188"
     ],
     "sponsor_bioguides": [
       "S001218"

@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Foreign Affairs.",
+      "description": "Submitted in House",
       "date": "2026-03-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Foreign Affairs.",
       "date": "2026-03-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -106,6 +106,14 @@
       "organization_id": null
     },
     {
+      "name": "Emanuel Cleaver",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emanuel Cleaver\"}",
+      "organization_id": null
+    },
+    {
       "name": "Andrew R. Garbarino",
       "classification": "primary",
       "entity_type": "person",
@@ -153,7 +161,8 @@
       "V000129",
       "H000874",
       "P000613",
-      "C001110"
+      "C001110",
+      "C001061"
     ],
     "sponsor_bioguides": [
       "G000597"

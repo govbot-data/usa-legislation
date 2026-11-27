@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Marijuana Opportunity Reinvestment and Expungement Act"
+      "title": "To decriminalize and deschedule cannabis, to provide for reinvestment in certain persons adversely impacted by the War on Drugs, to provide for expungement of certain cannabis offenses, and for other purposes."
     },
     {
       "note": "",
-      "title": "To decriminalize and deschedule cannabis, to provide for reinvestment in certain persons adversely impacted by the War on Drugs, to provide for expungement of certain cannabis offenses, and for other purposes."
+      "title": "Marijuana Opportunity Reinvestment and Expungement Act"
     }
   ],
   "other_identifiers": [
@@ -25,20 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
-      "date": "2026-01-13T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-08-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
-      "date": "2026-01-13T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -57,12 +49,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-08-29T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "date": "2026-01-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+      "date": "2026-01-13T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -663,6 +663,22 @@
       "organization_id": null
     },
     {
+      "name": "Yassamin Ansari",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yassamin Ansari\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Valerie P. Foushee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Valerie P. Foushee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jerrold Nadler",
       "classification": "primary",
       "entity_type": "person",
@@ -671,7 +687,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 5601",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3617",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -776,7 +803,9 @@
       "M001188",
       "H001094",
       "S001218",
-      "S001159"
+      "S001159",
+      "A000381",
+      "F000477"
     ],
     "sponsor_bioguides": [
       "N000002"

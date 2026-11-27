@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "340B Pharmaceutical Access To Invest in Essential, Needed Treatments & Support Act of 2025"
+      "title": "To ensure the accessibility of drugs furnished through the drug discount program under section 340B of the Public Health Service Act."
     },
     {
       "note": "",
-      "title": "To ensure the accessibility of drugs furnished through the drug discount program under section 340B of the Public Health Service Act."
+      "title": "340B Pharmaceutical Access To Invest in Essential, Needed Treatments & Support Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -203,6 +203,22 @@
       "organization_id": null
     },
     {
+      "name": "Mark DeSaulnier",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark DeSaulnier\"}",
+      "organization_id": null
+    },
+    {
+      "name": "William R. Keating",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"William R. Keating\"}",
+      "organization_id": null
+    },
+    {
       "name": "Doris O. Matsui",
       "classification": "primary",
       "entity_type": "person",
@@ -267,7 +283,9 @@
       "C001061",
       "M001160",
       "T000486",
-      "V000138"
+      "V000138",
+      "D000623",
+      "K000375"
     ],
     "sponsor_bioguides": [
       "M001163"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to prohibit covered digital advertising platforms from displaying targeted advertisements directed to a minor that promote sports gambling platforms."
+      "title": "Gaming Advertisement to Minors Enforcement Act of 2026"
     },
     {
       "note": "",
-      "title": "Gaming Advertisement to Minors Enforcement Act of 2026"
+      "title": "A bill to prohibit covered digital advertising platforms from displaying targeted advertisements directed to a minor that promote sports gambling platforms."
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "date": "2026-05-18T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:54Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-05-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:54Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "date": "2026-05-18T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:54Z"
@@ -97,6 +97,30 @@
       "organization_id": null
     },
     {
+      "name": "James Lankford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Lankford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John W. Hickenlooper",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John W. Hickenlooper\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ben R. Luj\u00e1n",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ben R. Luj\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
       "name": "Katie Britt",
       "classification": "primary",
       "entity_type": "person",
@@ -142,7 +166,10 @@
       "C001114",
       "G000555",
       "R000618",
-      "C001088"
+      "C001088",
+      "L000575",
+      "H000273",
+      "L000570"
     ],
     "sponsor_bioguides": [
       "B001319"

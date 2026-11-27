@@ -11,39 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Community Access, Resources, and Empowerment for Moms Act"
-    },
-    {
-      "note": "",
-      "title": "CARE for Moms Act"
-    },
-    {
-      "note": "",
       "title": "Access to Birth Control Act"
-    },
-    {
-      "note": "",
-      "title": "Senior Hunger Prevention Act"
-    },
-    {
-      "note": "",
-      "title": "Correcting Hurtful and Alienating Names in Government Expression Act"
-    },
-    {
-      "note": "",
-      "title": "CHANGE Act"
-    },
-    {
-      "note": "",
-      "title": "Health Equity and Rare Disease Act"
-    },
-    {
-      "note": "",
-      "title": "Advancing Culturally Competent and Equitable Supportive Services in Mental Health Act"
-    },
-    {
-      "note": "",
-      "title": "Menstrual Equity For All Act"
     },
     {
       "note": "",
@@ -51,11 +19,39 @@
     },
     {
       "note": "",
-      "title": "HEARD Act"
+      "title": "To improve the health of minority individuals, and for other purposes."
     },
     {
       "note": "",
-      "title": "To improve the health of minority individuals, and for other purposes."
+      "title": "Advancing Culturally Competent and Equitable Supportive Services in Mental Health Act"
+    },
+    {
+      "note": "",
+      "title": "Health Equity and Rare Disease Act"
+    },
+    {
+      "note": "",
+      "title": "Community Access, Resources, and Empowerment for Moms Act"
+    },
+    {
+      "note": "",
+      "title": "Correcting Hurtful and Alienating Names in Government Expression Act"
+    },
+    {
+      "note": "",
+      "title": "Universal School Meals Program Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "CARE for Moms Act"
+    },
+    {
+      "note": "",
+      "title": "Menstrual Equity For All Act"
+    },
+    {
+      "note": "",
+      "title": "Senior Hunger Prevention Act"
     },
     {
       "note": "",
@@ -63,7 +59,11 @@
     },
     {
       "note": "",
-      "title": "Universal School Meals Program Act of 2026"
+      "title": "HEARD Act"
+    },
+    {
+      "note": "",
+      "title": "CHANGE Act"
     },
     {
       "note": "",
@@ -77,13 +77,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-09-29T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-07-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-27T11:21:02Z"
+        "log_file_created": "2026-08-09T06:21:06Z"
       }
     },
     {
@@ -99,15 +101,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-07-22T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-09-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:06Z"
+        "log_file_created": "2026-10-27T11:21:02Z"
       }
     }
   ],
@@ -318,6 +318,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Jahana Hayes\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sylvia R. Garcia",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sylvia R. Garcia\"}",
       "organization_id": null
     },
     {
@@ -602,7 +610,8 @@
       "T000487",
       "R000621",
       "A000371",
-      "H001081"
+      "H001081",
+      "G000587"
     ],
     "sponsor_bioguides": [
       "R000599"

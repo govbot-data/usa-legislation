@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Secretary of Homeland Security to provide candidates with a justification for candidate protection determinations, to require Senate confirmation of the Director of the United States Secret Service, and for other purposes."
+      "title": "Countering Subversion and Negligence in Protecting Election Runners Act"
     },
     {
       "note": "",
-      "title": "Countering Subversion and Negligence in Protecting Election Runners Act"
+      "title": "To require the Secretary of Homeland Security to provide candidates with a justification for candidate protection determinations, to require Senate confirmation of the Director of the United States Secret Service, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2025-01-31T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2025-01-31T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -83,7 +83,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 9282",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

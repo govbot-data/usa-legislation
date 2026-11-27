@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend title 38, United States Code, to include adaptive prostheses and terminal devices for sports and other recreational activities in the medical services furnished to eligible veterans by the Secretary of Veterans Affairs."
+      "title": "Veterans Supporting Prosthetics Opportunities and Recreational Therapy Act"
     },
     {
       "note": "",
-      "title": "Veterans Supporting Prosthetics Opportunities and Recreational Therapy Act"
+      "title": "A bill to amend title 38, United States Code, to include adaptive prostheses and terminal devices for sports and other recreational activities in the medical services furnished to eligible veterans by the Secretary of Veterans Affairs."
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Veterans' Affairs. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-      "date": "2026-03-18T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-11-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -45,12 +47,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-11-06T05:00:00+00:00",
+      "description": "Committee on Veterans' Affairs. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "date": "2026-03-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -99,6 +99,14 @@
       "organization_id": null
     },
     {
+      "name": "Mike Rounds",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Rounds\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jim Banks",
       "classification": "primary",
       "entity_type": "person",
@@ -111,6 +119,11 @@
     {
       "identifier": "HR 1971",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9478",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -161,7 +174,8 @@
       "B001277",
       "T000278",
       "H001076",
-      "S001208"
+      "S001208",
+      "R000605"
     ],
     "sponsor_bioguides": [
       "B001299"

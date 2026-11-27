@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Veterans Infrastructure and Transformation Act of 2026"
+      "title": "A bill to amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
     },
     {
       "note": "",
@@ -19,7 +19,7 @@
     },
     {
       "note": "",
-      "title": "A bill to amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
+      "title": "Veterans Infrastructure and Transformation Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -29,11 +29,11 @@
   ],
   "actions": [
     {
-      "description": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 433.",
-      "date": "2026-06-11T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-06-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "reading-2"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -51,11 +51,11 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-06-10T04:00:00+00:00",
+      "description": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 433.",
+      "date": "2026-06-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "introduction"
+        "reading-2"
       ],
       "related_entities": [],
       "_processing": {
@@ -105,6 +105,22 @@
       "organization_id": null
     },
     {
+      "name": "Bill Cassidy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill Cassidy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cindy Hyde-Smith",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cindy Hyde-Smith\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jerry Moran",
       "classification": "primary",
       "entity_type": "person",
@@ -114,6 +130,16 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "S 4400",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7083",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
     {
       "identifier": "HR 9237",
       "legislative_session": "119",
@@ -283,6 +309,11 @@
       "identifier": "HR 6038",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5581",
+      "legislative_session": "119",
+      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -320,7 +351,9 @@
       "C001096",
       "B001243",
       "S001232",
-      "T000476"
+      "T000476",
+      "C001075",
+      "H001079"
     ],
     "sponsor_bioguides": [
       "M000934"

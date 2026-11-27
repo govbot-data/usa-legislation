@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
-      "date": "2026-06-30T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-06-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-26T07:28:02Z"
+        "log_file_created": "2026-07-22T08:35:08Z"
       }
     },
     {
@@ -43,15 +45,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-06-09T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+      "date": "2026-06-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
+        "log_file_created": "2026-08-26T07:28:02Z"
       }
     }
   ],
@@ -70,6 +70,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Sharice Davids\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Lawler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Lawler\"}",
       "organization_id": null
     },
     {
@@ -120,7 +128,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "H001085",
-      "D000629"
+      "D000629",
+      "L000599"
     ],
     "sponsor_bioguides": [
       "G000597"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Attorney General to report to Congress on Federal, State, and local efforts to combat access device fraud, and for other purposes."
+      "title": "Stopping Klepto-card and Identity Misuse Act"
     },
     {
       "note": "",
-      "title": "Stopping Klepto-card and Identity Misuse Act"
+      "title": "To require the Attorney General to report to Congress on Federal, State, and local efforts to combat access device fraud, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on the Judiciary.",
+      "description": "Introduced in House",
       "date": "2025-06-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on the Judiciary.",
       "date": "2025-06-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -155,6 +155,38 @@
       "organization_id": null
     },
     {
+      "name": "James Gallagher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Gallagher\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Derek Schmidt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Derek Schmidt\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jefferson Van Drew",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jefferson Van Drew\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brad Knott",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brad Knott\"}",
+      "organization_id": null
+    },
+    {
       "name": "Vince Fong",
       "classification": "primary",
       "entity_type": "person",
@@ -207,7 +239,11 @@
       "S000250",
       "G000576",
       "A000372",
-      "F000478"
+      "F000478",
+      "G000607",
+      "S001228",
+      "V000133",
+      "K000405"
     ],
     "sponsor_bioguides": [
       "F000480"

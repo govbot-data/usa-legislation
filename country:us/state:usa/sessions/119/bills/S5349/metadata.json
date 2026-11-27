@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5349",
-  "title": "A bill to authorize the Secretary of Defense to eliminate any internal Department of Defense depreciated costs or cancel any internal Department debts associated with depots and arsenal from accounts of a military department or the Department that are associated with certain capital expenditures that no longer generate revenue due to mission changes.",
+  "title": "DEPOTS Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Defense Expenditure Planning for Optimizing Throughput and Sustainment Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "A bill to authorize the Secretary of Defense to eliminate any internal Department of Defense depreciated costs or cancel any internal Department debts associated with depots and arsenal from accounts of a military department or the Department that are associated with certain capital expenditures that no longer generate revenue due to mission changes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5349"
@@ -16,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Armed Services.",
-      "date": "2026-08-06T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:08Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-08-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:08Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Armed Services.",
+      "date": "2026-08-06T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:08Z"
@@ -48,8 +57,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10046",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5349is/xml/BILLS-119s5349is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5349is/pdf/BILLS-119s5349is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-06",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

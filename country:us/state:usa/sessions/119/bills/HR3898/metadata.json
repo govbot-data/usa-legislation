@@ -25,18 +25,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
-      "date": "2025-12-15T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-06-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-12-11T19:55:44+00:00",
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "date": "2025-06-11T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Water Resources and Environment.",
+      "date": "2025-06-13T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -45,8 +59,268 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 221 - 205 (Roll no. 330).",
-      "date": "2025-12-11T19:55:42+00:00",
+      "description": "Subcommittee on Water Resources and Environment Discharged",
+      "date": "2025-06-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-06-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 34 - 30.",
+      "date": "2025-06-25T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-180.",
+      "date": "2025-07-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 145.",
+      "date": "2025-07-02T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 936 Reported to House. Rule provides for consideration of H.R. 3898, H.R. 3383, H.R. 3638, H.R. 3628, H.R. 3668 and S. 1071. The resolution provides for consideration of H.R. 3898, H.R. 3383, H.R. 3638, and H.R. 3628 under a structured rule; and H.R. 3668 and S. 1071 under a closed rule. The resolution provides for one motion to recommit on H.R. 3898, H.R. 3383, H.R. 3638, H.R. 3628, and H.R. 3668; and one motion to commit on S. 1071.",
+      "date": "2025-12-10T00:52:18+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 936. (consideration: CR H5768-5787; text of amendment in the nature of a substitute: CR H5775-5779)",
+      "date": "2025-12-11T16:24:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of H.R. 3898, H.R. 3383, H.R. 3638, H.R. 3628, H.R. 3668 and S. 1071. The resolution provides for consideration of H.R. 3898, H.R. 3383, H.R. 3638, and H.R. 3628 under a structured rule; and H.R. 3668 and S. 1071 under a closed rule. The resolution provides for one motion to recommit on H.R. 3898, H.R. 3383, H.R. 3638, H.R. 3628, and H.R. 3668; and one motion to commit on S. 1071.",
+      "date": "2025-12-11T16:24:16+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "House resolved itself into the Committee of the Whole House on the state of the Union pursuant to H. Res. 936 and Rule XVIII.",
+      "date": "2025-12-11T16:24:38+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "The Speaker designated the Honorable Addison P. McDowell to act as Chairman of the Committee.",
+      "date": "2025-12-11T16:24:39+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "GENERAL DEBATE - The Committee of the Whole proceeded with one hour of general debate on H.R. 3898.",
+      "date": "2025-12-11T16:25:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Bean (FL) amendment No. 1.",
+      "date": "2025-12-11T17:22:37+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Babin amendment No. 2.",
+      "date": "2025-12-11T17:31:33+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Biggs (AZ) amendment No. 3.",
+      "date": "2025-12-11T17:43:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Biggs (AZ) amendment No. 4.",
+      "date": "2025-12-11T17:49:50+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Crawford amendment No. 6.",
+      "date": "2025-12-11T17:55:53+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Nunn (IA) amendment No. 7.",
+      "date": "2025-12-11T18:05:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Peters amendment No. 8.",
+      "date": "2025-12-11T18:13:51+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "The House rose from the Committee of the Whole House on the state of the Union to report H.R. 3898.",
+      "date": "2025-12-11T18:18:43+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-12-11T18:19:16+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "The House adopted the amendments en gros as agreed to by the Committee of the Whole House on the state of the Union.",
+      "date": "2025-12-11T18:19:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced further proceedings on H.R. 3898 would be postponed.",
+      "date": "2025-12-11T18:20:02+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Pursuant to clause 1(c) of rule XIX, the House resumed consideration on HR 3898.",
+      "date": "2025-12-11T19:42:33+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H5793-5794)",
+      "date": "2025-12-11T19:42:35+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Ms. McDonald Rivet moved to recommit to the Committee on Transportation and Infrastructure. (text: CR H5793)",
+      "date": "2025-12-11T19:43:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
+      "date": "2025-12-11T19:43:22+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "On motion to recommit Failed by the Yeas and Nays: 210 - 216 (Roll no. 329).",
+      "date": "2025-12-11T19:49:40+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -67,8 +341,8 @@
       }
     },
     {
-      "description": "On motion to recommit Failed by the Yeas and Nays: 210 - 216 (Roll no. 329).",
-      "date": "2025-12-11T19:49:40+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 221 - 205 (Roll no. 330).",
+      "date": "2025-12-11T19:55:42+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -77,8 +351,8 @@
       }
     },
     {
-      "description": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
-      "date": "2025-12-11T19:43:22+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-12-11T19:55:44+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -87,284 +361,10 @@
       }
     },
     {
-      "description": "Ms. McDonald Rivet moved to recommit to the Committee on Transportation and Infrastructure. (text: CR H5793)",
-      "date": "2025-12-11T19:43:11+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "date": "2025-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Considered as unfinished business. (consideration: CR H5793-5794)",
-      "date": "2025-12-11T19:42:35+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Pursuant to clause 1(c) of rule XIX, the House resumed consideration on HR 3898.",
-      "date": "2025-12-11T19:42:33+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced further proceedings on H.R. 3898 would be postponed.",
-      "date": "2025-12-11T18:20:02+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "The House adopted the amendments en gros as agreed to by the Committee of the Whole House on the state of the Union.",
-      "date": "2025-12-11T18:19:30+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-12-11T18:19:16+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "The House rose from the Committee of the Whole House on the state of the Union to report H.R. 3898.",
-      "date": "2025-12-11T18:18:43+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Peters amendment No. 8.",
-      "date": "2025-12-11T18:13:51+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Nunn (IA) amendment No. 7.",
-      "date": "2025-12-11T18:05:28+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Crawford amendment No. 6.",
-      "date": "2025-12-11T17:55:53+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Biggs (AZ) amendment No. 4.",
-      "date": "2025-12-11T17:49:50+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Biggs (AZ) amendment No. 3.",
-      "date": "2025-12-11T17:43:14+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Babin amendment No. 2.",
-      "date": "2025-12-11T17:31:33+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "DEBATE - Pursuant to the provisions of H. Res. 936, the Committee of the Whole proceeded with 10 minutes of debate on the Bean (FL) amendment No. 1.",
-      "date": "2025-12-11T17:22:37+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "GENERAL DEBATE - The Committee of the Whole proceeded with one hour of general debate on H.R. 3898.",
-      "date": "2025-12-11T16:25:05+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "The Speaker designated the Honorable Addison P. McDowell to act as Chairman of the Committee.",
-      "date": "2025-12-11T16:24:39+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "House resolved itself into the Committee of the Whole House on the state of the Union pursuant to H. Res. 936 and Rule XVIII.",
-      "date": "2025-12-11T16:24:38+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of H.R. 3898, H.R. 3383, H.R. 3638, H.R. 3628, H.R. 3668 and S. 1071. The resolution provides for consideration of H.R. 3898, H.R. 3383, H.R. 3638, and H.R. 3628 under a structured rule; and H.R. 3668 and S. 1071 under a closed rule. The resolution provides for one motion to recommit on H.R. 3898, H.R. 3383, H.R. 3638, H.R. 3628, and H.R. 3668; and one motion to commit on S. 1071.",
-      "date": "2025-12-11T16:24:16+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 936. (consideration: CR H5768-5787; text of amendment in the nature of a substitute: CR H5775-5779)",
-      "date": "2025-12-11T16:24:11+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 936 Reported to House. Rule provides for consideration of H.R. 3898, H.R. 3383, H.R. 3638, H.R. 3628, H.R. 3668 and S. 1071. The resolution provides for consideration of H.R. 3898, H.R. 3383, H.R. 3638, and H.R. 3628 under a structured rule; and H.R. 3668 and S. 1071 under a closed rule. The resolution provides for one motion to recommit on H.R. 3898, H.R. 3383, H.R. 3638, H.R. 3628, and H.R. 3668; and one motion to commit on S. 1071.",
-      "date": "2025-12-10T00:52:18+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 145.",
-      "date": "2025-07-02T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-180.",
-      "date": "2025-07-02T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 34 - 30.",
-      "date": "2025-06-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-06-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Subcommittee on Water Resources and Environment Discharged",
-      "date": "2025-06-25T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Referred to the Subcommittee on Water Resources and Environment.",
-      "date": "2025-06-13T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
-      "date": "2025-06-11T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-06-11T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -592,6 +592,611 @@
         {
           "url": "https://www.congress.gov/amendment/119th-congress/house-amendment/128",
           "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 1 - Pou (NJ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/POU_008 Stormwater Flooding Sewer250703120723521.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Sykes (OH)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/SYKES_048_xml250703135747568.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 3 - Sykes (OH)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/SYKES_049_xml250703140010541.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 4 - Crawford (AR)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Crawford - Compensatory Mitigation Amendment Language250717185437526.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 5 - Friedman (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/FRIEDM_021_xml250718115917010.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 6 - Jayapal (WA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Jayapal Amendment to H.R. 3898250718133730155.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 7 - McClain Delaney (MD)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/MCCLMD_032_xml250718135454284.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 8 - Ryan (NY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/RYANNY_059_xml PERMIT Act floor consideration250718154411081.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 9 - Larsen (WA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Larsen_01_xml_anonymous250718164242406.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 10 - Stanton (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/STANAZ_031_xml250721095517463.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 11 - Whitesides (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/WHITES_010_xml250721163041841.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 12 - Titus (NV)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/TITUS_195_xml250721110400449.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 13 - Huffman (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HUFFCA_027_xml 7-21-25250721111610355.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 14 - Huffman (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HUFFCA_028_xml 7-21-25250721113026905.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 15 - Stansbury (NM)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Stansbury Amdt. to RCP 119-180 - Clean Water Act of 2023250721114220403.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 16 - Bean (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BEANFL_029_xml[70]250721121411587.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 17 - Pappas (NH)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/PAPPNH_030_xml250721122053008.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 18 - Scott (VA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/SCOTVA_036_xml250721145217047.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 19 - Vargas (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/VARGAS_021_xml (1)250721150355344.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 20 - Adams (NC)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/ADAMNC_526_xml250721154624019.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 21 - Vargas (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/VARGAS_020_xml250721154644409.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 22 - Wilson (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/WILSFL_040_xml250721155323338.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 23 - Conaway (NJ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/CONANJ_015_xml250721160706784.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 24 - DeSaulnier (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DESAUL_018_xml250721162807819.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 25 - Gray (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/GRAY_007_xml250721181111768.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 26 - Gray (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/GRAY_009_xml250721181712675.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 27 - Crawford (AR)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/CRAWFO_042_xml[45]251203133904648.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 28 - Wasserman Schultz (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/WASSER_052_xml251202161208052.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 29 - Johnson (SD)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/JOHNSD_062_xml251203142521725.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 30 - Cohen (TN)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/COHEN_063_xml (amdt. 1)251203155554041.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 31 - Cohen (TN)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/COHEN_064_xml (amdt. 2)251203155946012.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 32 - Cohen (TN)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/COHEN_066_xml (amdt. 3)251203160223987.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 33 - Peters (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/PETECA_088_xml (IBWC language for PERMIT Act)251203161538625.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 34 - Scholten (MI)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/SCHOLT_027_xml251203164204380.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 35 - Levin (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/LEVICA_026_xml251203164302866.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 36 - Biggs (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BIGGS_089_xml251204090908583.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 37 - Biggs (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BIGGS_090_xml251209101534870.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 38 - Biggs (AZ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BIGGS_091_xml251209101704598.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 39 - Wasserman Schultz (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/WASSER_054_xml251204112252226.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 40 - Simon (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/2025.12.03 Simon PERMIT Amendment Draft FINAL251204115409426.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 41 - Barr (KY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BARR_114_xml251204115412083.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 42 - Min (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/MIN_048_xml251204115517022.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 43 - Menendez (NJ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/MENENJ_028_xml251204115514209.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 44 - Menendez (NJ)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/MENENJ_028_xml251204115556807.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 45 - Min (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/MIN_047_xml251204115618806.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 46 - Nunn (IA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/NUNN_123_Final Rules Version_xml251209130755089.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 47 - Hageman (WY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HAGEMA_104_xml251205164838000.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 48 - Barr (KY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BARR_116_xml251204115832305.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 49 - Gray (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/GRAY_018_xml251204172822388.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 50 - Garamendi (CA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/GARAME_067_xml251208103331346.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 51 - Bell (MO)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/Amendment to H251208151337531.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 52 - Bean (FL)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BEANFL_029_xml[70]250721121411587251208152826931.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 53 - Babin (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/BABIN_029_xml251208164918579.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 54 - Dean (PA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DEAN_026_xml251209130210925.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 55 - Gonzalez (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/GONZTX_029_xml[92]251209144300688.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",

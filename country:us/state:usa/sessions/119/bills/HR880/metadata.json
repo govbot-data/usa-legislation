@@ -21,22 +21,10 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Highways and Transit.",
-      "date": "2025-02-01T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Transportation and Infrastructure.",
+      "description": "Sponsor introductory remarks on measure. (CR E80-81)",
       "date": "2025-01-31T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -55,9 +43,21 @@
       }
     },
     {
-      "description": "Sponsor introductory remarks on measure. (CR E80-81)",
+      "description": "Referred to the House Committee on Transportation and Infrastructure.",
       "date": "2025-01-31T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:13Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Highways and Transit.",
+      "date": "2025-02-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -267,6 +267,14 @@
       "organization_id": null
     },
     {
+      "name": "Joe Neguse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Neguse\"}",
+      "organization_id": null
+    },
+    {
       "name": "Eleanor Holmes Norton",
       "classification": "primary",
       "entity_type": "person",
@@ -342,7 +350,8 @@
       "S001200",
       "P000614",
       "W000829",
-      "H001091"
+      "H001091",
+      "N000191"
     ],
     "sponsor_bioguides": [
       "N000147"

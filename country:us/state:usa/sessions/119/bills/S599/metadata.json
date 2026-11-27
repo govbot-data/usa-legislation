@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Veterans' Affairs. Hearings held. Hearings printed: S.Hrg. 119-86.",
-      "date": "2025-05-21T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-02-13T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:08Z"
@@ -45,12 +47,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-02-13T05:00:00+00:00",
+      "description": "Committee on Veterans' Affairs. Hearings held. Hearings printed: S.Hrg. 119-86.",
+      "date": "2025-05-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:08Z"
@@ -203,6 +203,14 @@
       "organization_id": null
     },
     {
+      "name": "Lisa Blunt Rochester",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Blunt Rochester\"}",
+      "organization_id": null
+    },
+    {
       "name": "Peter Welch",
       "classification": "primary",
       "entity_type": "person",
@@ -266,7 +274,8 @@
       "F000479",
       "B001230",
       "W000790",
-      "A000382"
+      "A000382",
+      "B001303"
     ],
     "sponsor_bioguides": [
       "W000800"

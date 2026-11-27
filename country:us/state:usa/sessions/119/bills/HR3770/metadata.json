@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To provide firearm licensees an opportunity to correct statutory and regulatory violations, and for other purposes."
+      "title": "Fighting Irrational Regulatory Enforcement to Avert Retailers\u2019 Misfortune Act"
     },
     {
       "note": "",
-      "title": "Fighting Irrational Regulatory Enforcement to Avert Retailers\u2019 Misfortune Act"
+      "title": "To provide firearm licensees an opportunity to correct statutory and regulatory violations, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,20 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 15 - 8.",
-      "date": "2025-09-10T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-06-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2025-09-10T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -57,12 +49,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-06-05T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2025-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 15 - 8.",
+      "date": "2025-09-10T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -391,6 +391,14 @@
       "organization_id": null
     },
     {
+      "name": "Michelle Fischbach",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michelle Fischbach\"}",
+      "organization_id": null
+    },
+    {
       "name": "Darrell Issa",
       "classification": "primary",
       "entity_type": "person",
@@ -488,7 +496,8 @@
       "W000816",
       "G000601",
       "M001233",
-      "H001052"
+      "H001052",
+      "F000470"
     ],
     "sponsor_bioguides": [
       "I000056"

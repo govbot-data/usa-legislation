@@ -25,21 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2026-03-16T19:05:55+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:10Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2026-03-16T19:00:31+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-01-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -47,8 +37,8 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-03-16T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2025-01-30T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -57,7 +47,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S953; text: CR S953)",
+      "description": "Senate Committee on Finance discharged by Unanimous Consent.",
       "date": "2026-03-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -79,7 +69,7 @@
       }
     },
     {
-      "description": "Senate Committee on Finance discharged by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S953; text: CR S953)",
       "date": "2026-03-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -89,8 +79,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-01-30T05:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-03-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -99,12 +89,22 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-01-30T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2026-03-16T19:00:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:10Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-03-16T19:05:55+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"
@@ -129,7 +129,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 9764",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Engrossed in Senate",

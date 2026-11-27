@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 5172",
-  "title": "Kidd\u2019s Stuttering Act",
+  "title": "A bill to amend titles XI, XIX, and XXI of the Social Security Act with respect to screening for childhood-onset fluency disorders, and to require coverage of certain speech therapy services under Medicaid and CHIP.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend titles XI, XIX, and XXI of the Social Security Act with respect to screening for childhood-onset fluency disorders, and to require coverage of certain speech therapy services under Medicaid and CHIP."
+      "title": "Kidd\u2019s Stuttering Act"
     }
   ],
   "other_identifiers": [
@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2026-07-29T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-09T06:21:06Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-07-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-09T06:21:06Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2026-07-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:06Z"
@@ -58,6 +58,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"John K. Fetterman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cory Booker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cory Booker\"}",
       "organization_id": null
     },
     {
@@ -102,7 +110,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "K000394",
-      "F000479"
+      "F000479",
+      "B001288"
     ],
     "sponsor_bioguides": [
       "B001299"

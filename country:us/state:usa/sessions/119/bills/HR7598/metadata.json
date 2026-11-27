@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to refund the amount of fees for a housing loans guaranteed by the Secretary of Veterans Affairs for certain veterans with pending disability claims, and for other purposes."
+      "title": "Veterans Assistance for Loan Origination Relief Act"
     },
     {
       "note": "",
-      "title": "Veterans Assistance for Loan Origination Relief Act"
+      "title": "To amend title 38, United States Code, to refund the amount of fees for a housing loans guaranteed by the Secretary of Veterans Affairs for certain veterans with pending disability claims, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Economic Opportunity.",
-      "date": "2026-03-10T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-02-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-02-17T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Economic Opportunity.",
+      "date": "2026-03-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -82,6 +82,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Abraham J. Hamadeh\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Pete Sessions",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pete Sessions\"}",
       "organization_id": null
     },
     {
@@ -127,7 +135,8 @@
     "cosponsor_bioguides": [
       "M001219",
       "C001110",
-      "H001098"
+      "H001098",
+      "S000250"
     ],
     "sponsor_bioguides": [
       "L000593"

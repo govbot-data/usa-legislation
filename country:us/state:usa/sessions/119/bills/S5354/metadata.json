@@ -21,23 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Committee on Indian Affairs. Ordered to be reported with an amendment favorably.",
-      "date": "2026-09-23T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-08-06T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-25T11:01:25Z"
-      }
-    },
-    {
-      "description": "Committee on Indian Affairs. Hearings held.",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-17T13:14:40Z"
+        "log_file_created": "2026-08-09T06:21:06Z"
       }
     },
     {
@@ -51,15 +43,23 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-08-06T04:00:00+00:00",
+      "description": "Committee on Indian Affairs. Hearings held.",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-09T06:21:06Z"
+        "log_file_created": "2026-09-17T13:14:40Z"
+      }
+    },
+    {
+      "description": "Committee on Indian Affairs. Ordered to be reported with an amendment favorably.",
+      "date": "2026-09-23T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-25T11:01:25Z"
       }
     }
   ],
@@ -129,6 +129,14 @@
       "organization_id": null
     },
     {
+      "name": "Martin Heinrich",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Martin Heinrich\"}",
+      "organization_id": null
+    },
+    {
       "name": "Lisa Murkowski",
       "classification": "primary",
       "entity_type": "person",
@@ -176,7 +184,8 @@
       "H001042",
       "C000880",
       "C001113",
-      "S001203"
+      "S001203",
+      "H001046"
     ],
     "sponsor_bioguides": [
       "M001153"

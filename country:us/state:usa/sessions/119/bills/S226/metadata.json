@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 226",
-  "title": "A bill to require a strategy to oppose financial or material support by foreign countries and nongovernmental organizations to the Taliban, and for other purposes.",
+  "title": "No Tax Dollars for Terrorists Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "No Tax Dollars for Terrorists Act"
+      "title": "A bill to require a strategy to oppose financial or material support by foreign countries and nongovernmental organizations to the Taliban, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Foreign Relations.",
-      "date": "2025-01-23T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-01-23T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Foreign Relations.",
+      "date": "2025-01-23T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
@@ -82,6 +82,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Joni Ernst\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
       "organization_id": null
     },
     {
@@ -135,7 +143,8 @@
       "T000278",
       "D000618",
       "H001089",
-      "E000295"
+      "E000295",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "S001232"

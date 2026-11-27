@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 611",
-  "title": "Caring for Survivors Act of 2025",
+  "title": "A bill to amend title 38, United States Code, to improve and to expand eligibility for dependency and indemnity compensation paid to certain survivors of certain veterans, and for other purposes.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend title 38, United States Code, to improve and to expand eligibility for dependency and indemnity compensation paid to certain survivors of certain veterans, and for other purposes."
+      "title": "Caring for Survivors Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Veterans' Affairs. Hearings held. Hearings printed: S.Hrg. 119-35.",
-      "date": "2025-03-11T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-02-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-02-18T05:00:00+00:00",
+      "description": "Committee on Veterans' Affairs. Hearings held. Hearings printed: S.Hrg. 119-35.",
+      "date": "2025-03-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
@@ -111,6 +111,14 @@
       "organization_id": null
     },
     {
+      "name": "Jeanne Shaheen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeanne Shaheen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Richard Blumenthal",
       "classification": "primary",
       "entity_type": "person",
@@ -128,6 +136,26 @@
     {
       "identifier": "HR 2055",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 976",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3402",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 414",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1083",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -168,7 +196,8 @@
       "M001111",
       "D000622",
       "W000817",
-      "K000394"
+      "K000394",
+      "S001181"
     ],
     "sponsor_bioguides": [
       "B001277"

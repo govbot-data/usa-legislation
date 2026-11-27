@@ -16,35 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Became Public Law No: 119-50.",
-      "date": "2025-12-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "became-law"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Signed by President.",
-      "date": "2025-12-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
-      "classification": [
-        "executive-signature"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Presented to President.",
-      "date": "2025-12-01T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-07-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "executive-receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -52,8 +28,132 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-10-10T04:00:00+00:00",
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-07-14T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 672 Reported to House. Rule provides for consideration of H.R. 4553, H.J. Res. 104, H.J. Res. 105 and H.J. Res. 106. The resolution provides for consideration of H.R. 4553 under a structured rule, and H.J. Res. 104, H.J. Res. 105, and H.J. Res. 106 under a closed rule. The resolution provides for one hour of general debate and a motion to recommit on each measure. The resolution further provides that H. Res. 668 and H. Res. 605 are adopted, and H. Res. 598 is laid on the table.",
+      "date": "2025-09-03T13:57:13+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Rule H. Res. 672 passed House.",
+      "date": "2025-09-03T18:06:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 672. (consideration: CR H3787-3791)",
+      "date": "2025-09-03T19:10:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of H.R. 4553, H.J. Res. 104, H.J. Res. 105 and H.J. Res. 106. The resolution provides for consideration of H.R. 4553 under a structured rule, and H.J. Res. 104, H.J. Res. 105, and H.J. Res. 106 under a closed rule. The resolution provides for one hour of general debate and a motion to recommit on each measure. The resolution further provides that H. Res. 668 and H. Res. 605 are adopted, and H. Res. 598 is laid on the table.",
+      "date": "2025-09-03T19:10:19+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H.J. Res. 106.",
+      "date": "2025-09-03T19:11:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-09-03T19:42:49+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.J. Res. 106, the Chair put the question on passage of the joint resolution and by voice vote, announced that the ayes had prevailed. Mr. Neguse demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "date": "2025-09-03T19:43:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H3819-3820)",
+      "date": "2025-09-04T01:27:19+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 215 - 210 (Roll no. 225). (text: CR H3787: 1)",
+      "date": "2025-09-04T01:33:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "On passage Passed by the Yeas and Nays: 215 - 210 (Roll no. 225). (text: CR H3787)",
+      "date": "2025-09-04T01:33:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-09-04T01:33:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2025-09-04T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -62,7 +162,17 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Yea-Nay Vote. 50 - 46. Record Vote Number: 560.",
+      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 50 - 47. Record Vote Number: 559. (CR S7052)",
+      "date": "2025-10-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:11Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by motion. (consideration: CR S7052, S7061)",
       "date": "2025-10-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -84,7 +194,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by motion. (consideration: CR S7052, S7061)",
+      "description": "Passed Senate without amendment by Yea-Nay Vote. 50 - 46. Record Vote Number: 560.",
       "date": "2025-10-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -94,8 +204,8 @@
       }
     },
     {
-      "description": "Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay Vote. 50 - 47. Record Vote Number: 559. (CR S7052)",
-      "date": "2025-10-09T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-10-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -104,41 +214,11 @@
       }
     },
     {
-      "description": "Received in the Senate.",
-      "date": "2025-09-04T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-09-04T01:33:31+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "On passage Passed by the Yeas and Nays: 215 - 210 (Roll no. 225). (text: CR H3787)",
-      "date": "2025-09-04T01:33:30+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 215 - 210 (Roll no. 225). (text: CR H3787: 1)",
-      "date": "2025-09-04T01:33:30+00:00",
+      "description": "Presented to President.",
+      "date": "2025-12-01T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "executive-receipt"
       ],
       "related_entities": [],
       "_processing": {
@@ -146,91 +226,11 @@
       }
     },
     {
-      "description": "Considered as unfinished business. (consideration: CR H3819-3820)",
-      "date": "2025-09-04T01:27:19+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.J. Res. 106, the Chair put the question on passage of the joint resolution and by voice vote, announced that the ayes had prevailed. Mr. Neguse demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
-      "date": "2025-09-03T19:43:11+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-09-03T19:42:49+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.J. Res. 106.",
-      "date": "2025-09-03T19:11:09+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Rule provides for consideration of H.R. 4553, H.J. Res. 104, H.J. Res. 105 and H.J. Res. 106. The resolution provides for consideration of H.R. 4553 under a structured rule, and H.J. Res. 104, H.J. Res. 105, and H.J. Res. 106 under a closed rule. The resolution provides for one hour of general debate and a motion to recommit on each measure. The resolution further provides that H. Res. 668 and H. Res. 605 are adopted, and H. Res. 598 is laid on the table.",
-      "date": "2025-09-03T19:10:19+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Considered under the provisions of rule H. Res. 672. (consideration: CR H3787-3791)",
-      "date": "2025-09-03T19:10:14+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Rule H. Res. 672 passed House.",
-      "date": "2025-09-03T18:06:11+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Rules Committee Resolution H. Res. 672 Reported to House. Rule provides for consideration of H.R. 4553, H.J. Res. 104, H.J. Res. 105 and H.J. Res. 106. The resolution provides for consideration of H.R. 4553 under a structured rule, and H.J. Res. 104, H.J. Res. 105, and H.J. Res. 106 under a closed rule. The resolution provides for one hour of general debate and a motion to recommit on each measure. The resolution further provides that H. Res. 668 and H. Res. 605 are adopted, and H. Res. 598 is laid on the table.",
-      "date": "2025-09-03T13:57:13+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:11Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-07-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Signed by President.",
+      "date": "2025-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "referral-committee"
+        "executive-signature"
       ],
       "related_entities": [],
       "_processing": {
@@ -238,11 +238,11 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-07-14T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Became Public Law No: 119-50.",
+      "date": "2025-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "introduction"
+        "became-law"
       ],
       "related_entities": [],
       "_processing": {

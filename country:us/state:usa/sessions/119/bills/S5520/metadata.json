@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Public Health Service Act to require the National Coordinator for Health Information Technology to establish a national computable-guideline framework for cancer screening recommendations, and for other purposes."
+      "title": "Standardizing Cancer Recommendations for Earlier Evaluation and Navigation of Screenings Act"
     },
     {
       "note": "",
-      "title": "Standardizing Cancer Recommendations for Earlier Evaluation and Navigation of Screenings Act"
+      "title": "A bill to amend the Public Health Service Act to require the National Coordinator for Health Information Technology to establish a national computable-guideline framework for cancer screening recommendations, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-09-24T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-03T05:02:14Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-09-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:14Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-10-03T05:02:14Z"
@@ -65,7 +65,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10850",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

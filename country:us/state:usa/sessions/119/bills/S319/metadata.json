@@ -21,16 +21,6 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-      "date": "2025-01-29T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-01-29T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -41,15 +31,25 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
       }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "date": "2025-01-29T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:07Z"
+      }
     }
   ],
   "sponsorships": [
     {
-      "name": "Ben R. Lujan",
+      "name": "Ben R. Luj\u00e1n",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ben R. Lujan\"}",
+      "person_id": "~{\"name\": \"Ben R. Luj\\u00e1n\"}",
       "organization_id": null
     },
     {
@@ -61,7 +61,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 1836",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

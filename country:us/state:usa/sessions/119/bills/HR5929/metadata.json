@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Critical Minerals Supply Chain Resiliency Act"
+      "title": "To adjust the treatment of certain actions under Presidential Determination 2022-11 for Federal permitting improvement, and for other purposes."
     },
     {
       "note": "",
-      "title": "To adjust the treatment of certain actions under Presidential Determination 2022-11 for Federal permitting improvement, and for other purposes."
+      "title": "Critical Minerals Supply Chain Resiliency Act"
     }
   ],
   "other_identifiers": [
@@ -25,8 +25,32 @@
   ],
   "actions": [
     {
-      "description": "Placed on the Union Calendar, Calendar No. 602.",
-      "date": "2026-06-09T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-11-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:06Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2025-11-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:06Z"
+      }
+    },
+    {
+      "description": "Referred to the Subcommittee on Energy and Mineral Resources.",
+      "date": "2026-02-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -35,8 +59,8 @@
       }
     },
     {
-      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-692.",
-      "date": "2026-06-09T04:00:00+00:00",
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-02-24T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -45,7 +69,7 @@
       }
     },
     {
-      "description": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
+      "description": "Subcommittee on Energy and Mineral Resources Discharged",
       "date": "2026-04-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -65,7 +89,7 @@
       }
     },
     {
-      "description": "Subcommittee on Energy and Mineral Resources Discharged",
+      "description": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
       "date": "2026-04-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -75,8 +99,8 @@
       }
     },
     {
-      "description": "Subcommittee Hearings Held",
-      "date": "2026-02-24T05:00:00+00:00",
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-692.",
+      "date": "2026-06-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -85,34 +109,10 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Energy and Mineral Resources.",
-      "date": "2026-02-17T05:00:00+00:00",
+      "description": "Placed on the Union Calendar, Calendar No. 602.",
+      "date": "2026-06-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:06Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2025-11-07T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:06Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-11-07T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -145,7 +145,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 9078",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Reported in House",

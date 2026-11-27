@@ -21,18 +21,20 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 239.",
-      "date": "2025-10-30T04:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-07-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
       }
     },
     {
-      "description": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
-      "date": "2025-10-30T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Foreign Relations.",
+      "date": "2025-07-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -51,8 +53,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Foreign Relations.",
-      "date": "2025-07-30T04:00:00+00:00",
+      "description": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
+      "date": "2025-10-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -61,12 +63,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-07-30T04:00:00+00:00",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 239.",
+      "date": "2025-10-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"

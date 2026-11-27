@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-09-19T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -33,11 +33,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-09-19T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -119,6 +119,14 @@
       "organization_id": null
     },
     {
+      "name": "Robert J. Wittman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert J. Wittman\"}",
+      "organization_id": null
+    },
+    {
       "name": "August Pfluger",
       "classification": "primary",
       "entity_type": "person",
@@ -129,7 +137,7 @@
   ],
   "related_bills": [
     {
-      "identifier": "S 1954",
+      "identifier": "HR 10857",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -173,7 +181,8 @@
       "F000484",
       "M001213",
       "S001225",
-      "G000601"
+      "G000601",
+      "W000804"
     ],
     "sponsor_bioguides": [
       "P000048"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Promoting Access and Revenue Integrity Through Institutional Transparency Act"
+      "title": "A bill to repeal the 90/10 rule as it pertains to proprietary schools under title IV of the Higher Education Act of 1965."
     },
     {
       "note": "",
-      "title": "A bill to repeal the 90/10 rule as it pertains to proprietary schools under title IV of the Higher Education Act of 1965."
+      "title": "Promoting Access and Revenue Integrity Through Institutional Transparency Act"
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-04-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-04-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:58Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-04-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:58Z"
@@ -54,6 +54,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Rick Scott\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tim Sheehy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tim Sheehy\"}",
       "organization_id": null
     },
     {
@@ -103,7 +111,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "S001217"
+      "S001217",
+      "S001232"
     ],
     "sponsor_bioguides": [
       "B001299"

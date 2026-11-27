@@ -16,10 +16,22 @@
   ],
   "actions": [
     {
-      "description": "Placed on the House Calendar, Calendar No. 7.",
-      "date": "2025-03-05T05:00:00+00:00",
+      "description": "Submitted in House",
+      "date": "2025-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-02T12:50:51Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Homeland Security.",
+      "date": "2025-02-05T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:07Z"
@@ -36,25 +48,13 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Homeland Security.",
-      "date": "2025-02-05T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:07Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2025-02-05T05:00:00+00:00",
+      "description": "Placed on the House Calendar, Calendar No. 7.",
+      "date": "2025-03-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-02T12:50:51Z"
+        "log_file_created": "2026-07-22T08:35:07Z"
       }
     }
   ],

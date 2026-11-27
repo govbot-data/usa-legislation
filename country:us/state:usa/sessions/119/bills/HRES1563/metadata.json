@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Ethics.",
+      "description": "Submitted in House",
       "date": "2026-09-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Ethics.",
       "date": "2026-09-17T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -55,6 +55,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Brian K. Fitzpatrick\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Victoria Spartz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Victoria Spartz\"}",
       "organization_id": null
     },
     {
@@ -99,7 +107,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "G000592",
-      "F000466"
+      "F000466",
+      "S000929"
     ],
     "sponsor_bioguides": [
       "K000397"

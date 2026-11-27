@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5009)",
+      "description": "Submitted in Senate",
       "date": "2026-09-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -26,7 +26,7 @@
       }
     },
     {
-      "description": "Submitted in Senate",
+      "description": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5009)",
       "date": "2026-09-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -110,6 +110,14 @@
       "organization_id": null
     },
     {
+      "name": "Christopher A. Coons",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher A. Coons\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ron Wyden",
       "classification": "primary",
       "entity_type": "person",
@@ -120,17 +128,17 @@
   ],
   "related_bills": [
     {
+      "identifier": "HRES 1187",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "HRES 607",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
       "identifier": "SRES 334",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HRES 1187",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -174,7 +182,8 @@
       "L000570",
       "M000133",
       "B001303",
-      "K000367"
+      "K000367",
+      "C001088"
     ],
     "sponsor_bioguides": [
       "W000779"

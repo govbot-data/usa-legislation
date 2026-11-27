@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 2479",
-  "title": "Reserve Organization of America Charter Amendments Act of 2025",
+  "title": "Reserve Organization of America Charter Amendments Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -9,6 +9,10 @@
   "subject": [],
   "abstracts": [],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Reserve Organization of America Charter Amendments Act of 2025"
+    },
     {
       "note": "",
       "title": "A bill to amend the charter of the Reserve Organization of the United States, and for other purposes."
@@ -21,6 +25,18 @@
   ],
   "actions": [
     {
+      "description": "Introduced in Senate",
+      "date": "2025-07-28T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:17Z"
+      }
+    },
+    {
       "description": "Read twice and referred to the Committee on the Judiciary.",
       "date": "2025-07-28T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -31,15 +47,77 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-07-28T04:00:00+00:00",
+      "description": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+      "date": "2026-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:12Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent.",
+      "date": "2026-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:12Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-11-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:17Z"
+        "log_file_created": "2026-11-27T21:22:12Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-11-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:12Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:12Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-11-20T15:32:29+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:12Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-11-20T15:40:07+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:12Z"
       }
     }
   ],
@@ -61,8 +139,29 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 10179",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
+    {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2479es/xml/BILLS-119s2479es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2479es/pdf/BILLS-119s2479es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-19",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [
@@ -79,7 +178,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "SAMDT 7032",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7032",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -106,7 +217,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:17Z",
+    "logs_latest_update": "2026-11-27T21:22:12Z",
     "text_extraction_latest_update": "2026-07-22T17:42:22.197504Z"
   }
 }

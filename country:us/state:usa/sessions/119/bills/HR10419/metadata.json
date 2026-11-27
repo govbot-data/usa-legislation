@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Supporting Mobile and Integrated Local Examinations for Veterans Act"
+      "title": "To direct the Secretary of Veterans Affairs to establish a pilot program to improve access to and awareness of community-based dental services for veterans residing in rural areas, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of Veterans Affairs to establish a pilot program to improve access to and awareness of community-based dental services for veterans residing in rural areas, and for other purposes."
+      "title": "Supporting Mobile and Integrated Local Examinations for Veterans Act"
     }
   ],
   "other_identifiers": [
@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-09-29T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-27T11:21:11Z"
+        "log_file_created": "2026-09-17T13:14:42Z"
       }
     },
     {
@@ -47,15 +49,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-09-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-17T13:14:42Z"
+        "log_file_created": "2026-10-27T11:21:11Z"
       }
     }
   ],
@@ -98,6 +98,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Gregory F. Murphy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sarah McBride",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah McBride\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dan Crenshaw",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dan Crenshaw\"}",
       "organization_id": null
     },
     {
@@ -145,7 +161,9 @@
       "V000133",
       "G000592",
       "K000404",
-      "M001210"
+      "M001210",
+      "M001238",
+      "C001120"
     ],
     "sponsor_bioguides": [
       "B001301"

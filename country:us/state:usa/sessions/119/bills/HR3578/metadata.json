@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Oversight and Investigations.",
-      "date": "2025-12-19T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-05-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-05-23T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Oversight and Investigations.",
+      "date": "2025-12-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:14Z"
@@ -83,12 +83,12 @@
   ],
   "related_bills": [
     {
-      "identifier": "S 264",
+      "identifier": "S 423",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
-      "identifier": "S 423",
+      "identifier": "S 264",
       "legislative_session": "119",
       "relation_type": "companion"
     }

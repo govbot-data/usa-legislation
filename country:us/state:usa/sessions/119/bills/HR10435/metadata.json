@@ -1,32 +1,25 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10435",
-  "title": "To extend Federal recognition to the Lipan Apache Tribe of Texas.",
+  "title": "Lipan Apache Tribe of Texas Recognition Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To extend Federal recognition to the Lipan Apache Tribe of Texas."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10435"
     }
   ],
   "actions": [
-    {
-      "description": "Referred to the House Committee on Natural Resources.",
-      "date": "2026-09-16T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-17T13:14:43Z"
-      }
-    },
     {
       "description": "Introduced in House",
       "date": "2026-09-16T04:00:00+00:00",
@@ -38,9 +31,29 @@
       "_processing": {
         "log_file_created": "2026-09-17T13:14:43Z"
       }
+    },
+    {
+      "description": "Referred to the House Committee on Natural Resources.",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-17T13:14:43Z"
+      }
     }
   ],
   "sponsorships": [
+    {
+      "name": "Lloyd Doggett",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lloyd Doggett\"}",
+      "organization_id": null
+    },
     {
       "name": "Vicente Gonzalez",
       "classification": "primary",
@@ -51,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10435ih/xml/BILLS-119hr10435ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10435ih/pdf/BILLS-119hr10435ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -65,7 +94,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "D000399"
+    ],
     "sponsor_bioguides": [
       "G000581"
     ]

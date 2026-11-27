@@ -16,21 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2025-10-31T17:15:21+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2025-10-31T17:04:27+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-09-18T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -38,8 +28,8 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-10-30T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Finance.",
+      "date": "2025-09-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -48,7 +38,17 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Yea-Nay Vote. 52 - 48. Record Vote Number: 594. (text: CR S7778-7779)",
+      "description": "Senate Committee on Finance discharged pursuant to the order of 10/07/2025.",
+      "date": "2025-10-28T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S7766-7779)",
       "date": "2025-10-28T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -70,7 +70,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S7766-7779)",
+      "description": "Passed Senate without amendment by Yea-Nay Vote. 52 - 48. Record Vote Number: 594. (text: CR S7778-7779)",
       "date": "2025-10-28T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -80,8 +80,8 @@
       }
     },
     {
-      "description": "Senate Committee on Finance discharged pursuant to the order of 10/07/2025.",
-      "date": "2025-10-28T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-10-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -90,22 +90,22 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-09-18T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:12Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-09-18T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2025-10-31T17:04:27+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2025-10-31T17:15:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"

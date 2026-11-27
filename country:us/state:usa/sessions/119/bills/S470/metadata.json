@@ -21,22 +21,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "date": "2025-02-06T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2025-02-06T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:16Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "date": "2025-02-06T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -149,6 +149,14 @@
       "organization_id": null
     },
     {
+      "name": "Thomas Roland Tillis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas Roland Tillis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Cindy Hyde-Smith",
       "classification": "primary",
       "entity_type": "person",
@@ -158,6 +166,11 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "HR 802",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
     {
       "identifier": "HR 1078",
       "legislative_session": "119",
@@ -207,7 +220,8 @@
       "C001096",
       "M001243",
       "C001095",
-      "B001243"
+      "B001243",
+      "T000476"
     ],
     "sponsor_bioguides": [
       "H001079"

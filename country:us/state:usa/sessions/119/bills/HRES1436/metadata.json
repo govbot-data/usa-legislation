@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on House Administration.",
+      "description": "Submitted in House",
       "date": "2026-07-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on House Administration.",
       "date": "2026-07-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -242,6 +242,14 @@
       "organization_id": null
     },
     {
+      "name": "Richard McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Richard McCormick\"}",
+      "organization_id": null
+    },
+    {
       "name": "Beth Van Duyne",
       "classification": "primary",
       "entity_type": "person",
@@ -306,7 +314,8 @@
       "L000603",
       "F000484",
       "H001098",
-      "D000594"
+      "D000594",
+      "M001218"
     ],
     "sponsor_bioguides": [
       "V000134"

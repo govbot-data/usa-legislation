@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To increase access to higher education and center-based Head Start programs by providing public transit grants."
+      "title": "Promoting Advancement Through Transit Help to Education Act"
     },
     {
       "note": "",
-      "title": "Promoting Advancement Through Transit Help to Education Act"
+      "title": "To increase access to higher education and center-based Head Start programs by providing public transit grants."
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Highways and Transit.",
-      "date": "2026-01-16T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-01-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-01-15T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Highways and Transit.",
+      "date": "2026-01-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -133,6 +133,14 @@
       "organization_id": null
     },
     {
+      "name": "Seth Moulton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Moulton\"}",
+      "organization_id": null
+    },
+    {
       "name": "Maggie Goodlander",
       "classification": "primary",
       "entity_type": "person",
@@ -187,7 +195,8 @@
       "T000481",
       "C001119",
       "S001225",
-      "T000488"
+      "T000488",
+      "M001196"
     ],
     "sponsor_bioguides": [
       "G000604"

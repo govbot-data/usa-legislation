@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To establish the Mississippi River Restoration and Resilience Initiative to carry out projects for the protection and restoration of the Mississippi River Corridor, and for other purposes."
+      "title": "Mississippi River Restoration and Resilience Initiative Act"
     },
     {
       "note": "",
-      "title": "Mississippi River Restoration and Resilience Initiative Act"
+      "title": "To establish the Mississippi River Restoration and Resilience Initiative to carry out projects for the protection and restoration of the Mississippi River Corridor, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Water Resources and Environment.",
+      "description": "Introduced in House",
       "date": "2025-04-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the Subcommittee on Water Resources and Environment.",
       "date": "2025-04-21T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
@@ -69,7 +69,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5151",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

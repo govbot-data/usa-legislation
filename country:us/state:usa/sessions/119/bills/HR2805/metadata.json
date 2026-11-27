@@ -25,28 +25,32 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported by the Yeas and Nays: 34 - 0.",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-04-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-19T10:48:52Z"
+        "log_file_created": "2026-07-22T08:34:57Z"
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-09-16T04:00:00+00:00",
+      "description": "Referred to the House Committee on Energy and Commerce.",
+      "date": "2025-04-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-19T10:48:52Z"
+        "log_file_created": "2026-07-22T08:34:57Z"
       }
     },
     {
-      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "date": "2026-09-01T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Communications and Technology.",
+      "date": "2025-04-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -65,8 +69,8 @@
       }
     },
     {
-      "description": "Referred to the Subcommittee on Communications and Technology.",
-      "date": "2025-04-09T04:00:00+00:00",
+      "description": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "date": "2026-09-01T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -75,27 +79,23 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
-      "date": "2025-04-09T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
+        "log_file_created": "2026-09-19T10:48:52Z"
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-04-09T04:00:00+00:00",
+      "description": "Ordered to be Reported by the Yeas and Nays: 34 - 0.",
+      "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
+        "log_file_created": "2026-09-19T10:48:52Z"
       }
     }
   ],
@@ -151,7 +151,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "CBO: H.R. 2805, PLAN for Broadband Act",
+      "links": [
+        {
+          "url": "https://www.cbo.gov/publication/62863",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

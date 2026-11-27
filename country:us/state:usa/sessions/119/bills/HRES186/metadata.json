@@ -16,8 +16,30 @@
   ],
   "actions": [
     {
-      "description": "Placed on the House Calendar, Calendar No. 22.",
-      "date": "2025-04-09T04:00:00+00:00",
+      "description": "Submitted in House",
+      "date": "2025-03-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-23T10:44:38Z"
+      }
+    },
+    {
+      "description": "Referred to the House Committee on Oversight and Government Reform.",
+      "date": "2025-03-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:08Z"
+      }
+    },
+    {
+      "description": "Motion to Report Measure Defeated by the Yeas and Nays: 21 - 23.",
+      "date": "2025-03-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -26,7 +48,7 @@
       }
     },
     {
-      "description": "Reported adversely by the Committee on Oversight and Government Reform. H. Rept. 119-57.",
+      "description": "Committee Consideration and Mark-up Session Held",
       "date": "2025-04-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -46,7 +68,7 @@
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
+      "description": "Reported adversely by the Committee on Oversight and Government Reform. H. Rept. 119-57.",
       "date": "2025-04-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -56,35 +78,13 @@
       }
     },
     {
-      "description": "Motion to Report Measure Defeated by the Yeas and Nays: 21 - 23.",
-      "date": "2025-03-25T04:00:00+00:00",
+      "description": "Placed on the House Calendar, Calendar No. 22.",
+      "date": "2025-04-09T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Oversight and Government Reform.",
-      "date": "2025-03-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:08Z"
-      }
-    },
-    {
-      "description": "Submitted in House",
-      "date": "2025-03-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-23T10:44:38Z"
       }
     }
   ],

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "States Taking On Power For Redressing All Unlawful Deceits in Medicaid Act"
+      "title": "To amend title XIX of the Social Security Act to direct State Medicaid fraud control units to investigate and prosecute instances of beneficiary fraud."
     },
     {
       "note": "",
-      "title": "To amend title XIX of the Social Security Act to direct State Medicaid fraud control units to investigate and prosecute instances of beneficiary fraud."
+      "title": "States Taking On Power For Redressing All Unlawful Deceits in Medicaid Act"
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2025-09-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2025-09-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -123,6 +123,22 @@
       "organization_id": null
     },
     {
+      "name": "Mike Kennedy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Kennedy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Roger Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Roger Williams\"}",
+      "organization_id": null
+    },
+    {
       "name": "Derek Schmidt",
       "classification": "primary",
       "entity_type": "person",
@@ -131,7 +147,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 4176",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -171,7 +193,9 @@
       "H001099",
       "T000490",
       "M001236",
-      "R000603"
+      "R000603",
+      "K000403",
+      "W000816"
     ],
     "sponsor_bioguides": [
       "S001228"

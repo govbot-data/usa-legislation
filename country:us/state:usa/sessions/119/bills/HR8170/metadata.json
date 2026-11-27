@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Multilateral Alignment of Technology Controls on Hardware Act"
+      "title": "To provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes."
+      "title": "Multilateral Alignment of Technology Controls on Hardware Act"
     }
   ],
   "other_identifiers": [
@@ -25,20 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.",
-      "date": "2026-04-22T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-04-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:55Z"
-      }
-    },
-    {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-04-22T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -57,12 +49,20 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-04-02T04:00:00+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-04-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:55Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.",
+      "date": "2026-04-22T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -303,6 +303,22 @@
       "organization_id": null
     },
     {
+      "name": "Matt Van Epps",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Matt Van Epps\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ro Khanna",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ro Khanna\"}",
+      "organization_id": null
+    },
+    {
       "name": "Michael Baumgartner",
       "classification": "primary",
       "entity_type": "person",
@@ -371,7 +387,9 @@
       "J000307",
       "H001099",
       "H001101",
-      "F000475"
+      "F000475",
+      "V000139",
+      "K000389"
     ],
     "sponsor_bioguides": [
       "B001322"

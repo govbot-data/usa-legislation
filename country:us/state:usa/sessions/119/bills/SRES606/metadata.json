@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Committee on Foreign Relations. (text: CR S582)",
+      "description": "Submitted in Senate",
       "date": "2026-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -26,7 +26,7 @@
       }
     },
     {
-      "description": "Submitted in Senate",
+      "description": "Referred to the Committee on Foreign Relations. (text: CR S582)",
       "date": "2026-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -294,6 +294,14 @@
       "organization_id": null
     },
     {
+      "name": "Alex Padilla",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alex Padilla\"}",
+      "organization_id": null
+    },
+    {
       "name": "James Lankford",
       "classification": "primary",
       "entity_type": "person",
@@ -365,7 +373,8 @@
       "C001113",
       "W000802",
       "Y000064",
-      "S001150"
+      "S001150",
+      "P000145"
     ],
     "sponsor_bioguides": [
       "L000575"

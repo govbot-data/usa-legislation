@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act"
+      "title": "To amend the Commodity Exchange Act to prohibit the listing of contracts relating to war, death, and similar activities."
     },
     {
       "note": "",
-      "title": "To amend the Commodity Exchange Act to prohibit the listing of contracts relating to war, death, and similar activities."
+      "title": "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act"
     }
   ],
   "other_identifiers": [
@@ -25,13 +25,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
-      "date": "2026-04-03T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-20T06:04:18Z"
+        "log_file_created": "2026-07-22T08:34:58Z"
       }
     },
     {
@@ -47,15 +49,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-16T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+      "date": "2026-04-03T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:34:58Z"
+        "log_file_created": "2026-08-20T06:04:18Z"
       }
     }
   ],
@@ -66,6 +66,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Seth Moulton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blake D. Moore",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Blake D. Moore\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Zachary Nunn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zachary Nunn\"}",
       "organization_id": null
     },
     {
@@ -115,7 +131,9 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "M001196"
+      "M001196",
+      "M001213",
+      "N000193"
     ],
     "sponsor_bioguides": [
       "L000593"

@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.",
-      "date": "2025-12-09T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2025-03-24T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -41,12 +43,10 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-03-24T04:00:00+00:00",
+      "description": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held. With printed Hearing: S.Hrg. 119-238.",
+      "date": "2025-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
@@ -111,6 +111,22 @@
       "organization_id": null
     },
     {
+      "name": "Adam B. Schiff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam B. Schiff\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alex Padilla",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alex Padilla\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeanne Shaheen",
       "classification": "primary",
       "entity_type": "person",
@@ -163,7 +179,9 @@
       "S001217",
       "M001243",
       "J000312",
-      "B001267"
+      "B001267",
+      "S001150",
+      "P000145"
     ],
     "sponsor_bioguides": [
       "S001181"

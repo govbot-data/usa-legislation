@@ -16,11 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 374.",
-      "date": "2026-04-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Introduced in House",
+      "date": "2025-02-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "reading-2"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,28 +28,20 @@
       }
     },
     {
-      "description": "Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
-      "date": "2026-04-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Referred to the House Committee on the Judiciary.",
+      "date": "2025-02-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
       }
     },
     {
-      "description": "Received in the Senate.",
-      "date": "2026-04-17T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-04-16T18:22:04+00:00",
+      "description": "Considered under the provisions of rule H. Res. 965. (consideration: CR H2940-2947)",
+      "date": "2026-04-16T16:44:46+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -58,8 +50,28 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 224 - 204 (Roll no. 120). (text of amendment in the nature of a substitute: CR H2940)",
-      "date": "2026-04-16T18:22:01+00:00",
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 1689.",
+      "date": "2026-04-16T16:47:17+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House resumed debate on H.R. 1689.",
+      "date": "2026-04-16T17:11:51+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2026-04-16T17:43:47+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -80,8 +92,8 @@
       }
     },
     {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2026-04-16T17:43:47+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 224 - 204 (Roll no. 120). (text of amendment in the nature of a substitute: CR H2940)",
+      "date": "2026-04-16T18:22:01+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -90,8 +102,8 @@
       }
     },
     {
-      "description": "DEBATE - The House resumed debate on H.R. 1689.",
-      "date": "2026-04-16T17:11:51+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-04-16T18:22:04+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -100,9 +112,9 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 1689.",
-      "date": "2026-04-16T16:47:17+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate.",
+      "date": "2026-04-17T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -110,9 +122,9 @@
       }
     },
     {
-      "description": "Considered under the provisions of rule H. Res. 965. (consideration: CR H2940-2947)",
-      "date": "2026-04-16T16:44:46+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
+      "date": "2026-04-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -120,23 +132,11 @@
       }
     },
     {
-      "description": "Referred to the House Committee on the Judiciary.",
-      "date": "2025-02-27T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 374.",
+      "date": "2026-04-21T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:15Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-02-27T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
+        "reading-2"
       ],
       "related_entities": [],
       "_processing": {

@@ -16,7 +16,7 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Rules.",
+      "description": "Submitted in House",
       "date": "2026-01-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Submitted in House",
+      "description": "Referred to the House Committee on Rules.",
       "date": "2026-01-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -130,6 +130,14 @@
       "organization_id": null
     },
     {
+      "name": "Thomas R. Suozzi",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas R. Suozzi\"}",
+      "organization_id": null
+    },
+    {
       "name": "Seth Magaziner",
       "classification": "primary",
       "entity_type": "person",
@@ -180,7 +188,8 @@
       "K000399",
       "A000380",
       "M001238",
-      "P000597"
+      "P000597",
+      "S001201"
     ],
     "sponsor_bioguides": [
       "M001223"

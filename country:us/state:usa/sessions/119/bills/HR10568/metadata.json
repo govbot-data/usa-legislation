@@ -1,20 +1,37 @@
 {
   "legislative_session": "119",
   "identifier": "HR 10568",
-  "title": "To amend the Homeland Security Act of 2002 to require the Cybersecurity and Infrastructure Security Agency of the Department of Homeland Security to protect genetic and other sensitive biometric data, and for other purposes.",
+  "title": "Protecting Biological Data as Critical Infrastructure Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend the Homeland Security Act of 2002 to require the Cybersecurity and Infrastructure Security Agency of the Department of Homeland Security to protect genetic and other sensitive biometric data, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr10568"
     }
   ],
   "actions": [
+    {
+      "description": "Introduced in House",
+      "date": "2026-09-24T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-25T11:01:21Z"
+      }
+    },
     {
       "description": "Referred to the House Committee on Homeland Security.",
       "date": "2026-09-24T04:00:00+00:00",
@@ -28,15 +45,13 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-09-24T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.",
+      "date": "2026-09-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-25T11:01:21Z"
+        "log_file_created": "2026-11-27T21:22:16Z"
       }
     }
   ],
@@ -58,6 +73,14 @@
       "organization_id": null
     },
     {
+      "name": "April McClain Delaney",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"April McClain Delaney\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ro Khanna",
       "classification": "primary",
       "entity_type": "person",
@@ -66,8 +89,30 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
-  "versions": [],
+  "related_bills": [
+    {
+      "identifier": "S 5522",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10568ih/xml/BILLS-119hr10568ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10568ih/pdf/BILLS-119hr10568ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-24",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -83,7 +128,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "B000740",
-      "P000608"
+      "P000608",
+      "M001232"
     ],
     "sponsor_bioguides": [
       "K000389"
@@ -96,7 +142,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-25T11:01:21Z",
+    "logs_latest_update": "2026-11-27T21:22:16Z",
     "text_extraction_latest_update": "2026-11-18T12:36:08.967772Z"
   }
 }

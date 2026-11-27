@@ -21,18 +21,32 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate.",
-      "date": "2025-12-15T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "description": "Introduced in House",
+      "date": "2025-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-12-11T21:44:10+00:00",
+      "description": "Referred to the House Committee on Oversight and Government Reform.",
+      "date": "2025-04-01T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 432. (consideration: CR H5795-5802)",
+      "date": "2025-12-11T20:03:50+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -41,8 +55,18 @@
       }
     },
     {
-      "description": "On passage Passed by the Yeas and Nays: 231 - 195 (Roll no. 332). (text: CR H5795)",
-      "date": "2025-12-11T21:44:08+00:00",
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 2550.",
+      "date": "2025-12-11T20:04:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:57Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2025-12-11T20:59:29+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -63,8 +87,8 @@
       }
     },
     {
-      "description": "The previous question was ordered pursuant to the rule.",
-      "date": "2025-12-11T20:59:29+00:00",
+      "description": "On passage Passed by the Yeas and Nays: 231 - 195 (Roll no. 332). (text: CR H5795)",
+      "date": "2025-12-11T21:44:08+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -73,8 +97,8 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 2550.",
-      "date": "2025-12-11T20:04:26+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2025-12-11T21:44:10+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -83,34 +107,10 @@
       }
     },
     {
-      "description": "Considered under the provisions of rule H. Res. 432. (consideration: CR H5795-5802)",
-      "date": "2025-12-11T20:03:50+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Received in the Senate.",
+      "date": "2025-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Referred to the House Committee on Oversight and Government Reform.",
-      "date": "2025-04-01T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:57Z"
-      }
-    },
-    {
-      "description": "Introduced in House",
-      "date": "2025-04-01T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"

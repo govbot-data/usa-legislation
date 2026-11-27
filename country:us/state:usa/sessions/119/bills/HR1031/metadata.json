@@ -21,13 +21,15 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Federal Lands.",
-      "date": "2026-09-10T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-02-05T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-11T09:37:21Z"
+        "log_file_created": "2026-07-22T08:35:18Z"
       }
     },
     {
@@ -43,15 +45,53 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-02-05T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Federal Lands.",
+      "date": "2026-09-10T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:18Z"
+        "log_file_created": "2026-09-11T09:37:21Z"
+      }
+    },
+    {
+      "description": "Subcommittee Hearings Held",
+      "date": "2026-09-16T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:18Z"
+      }
+    },
+    {
+      "description": "Subcommittee on Federal Lands Discharged",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:18Z"
+      }
+    },
+    {
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:18Z"
+      }
+    },
+    {
+      "description": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
+      "date": "2026-11-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:18Z"
       }
     }
   ],
@@ -113,6 +153,14 @@
       "organization_id": null
     },
     {
+      "name": "Seth Magaziner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Magaziner\"}",
+      "organization_id": null
+    },
+    {
       "name": "Claudia Tenney",
       "classification": "primary",
       "entity_type": "person",
@@ -125,6 +173,11 @@
     {
       "identifier": "S 432",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2742",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -165,7 +218,8 @@
       "L000599",
       "B000825",
       "B001298",
-      "K000398"
+      "K000398",
+      "M001223"
     ],
     "sponsor_bioguides": [
       "T000478"
@@ -178,7 +232,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T09:37:21Z",
+    "logs_latest_update": "2026-11-27T21:22:18Z",
     "text_extraction_latest_update": "2026-09-11T09:39:39.598154Z"
   }
 }

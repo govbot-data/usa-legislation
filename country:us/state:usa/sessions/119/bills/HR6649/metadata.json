@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-01-15T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-12-11T05:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-01-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
@@ -105,6 +105,14 @@
       "organization_id": null
     },
     {
+      "name": "Vern Buchanan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Vern Buchanan\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jennifer A. Kiggans",
       "classification": "primary",
       "entity_type": "person",
@@ -150,7 +158,8 @@
       "B001298",
       "M001241",
       "M001238",
-      "G000602"
+      "G000602",
+      "B001260"
     ],
     "sponsor_bioguides": [
       "K000399"

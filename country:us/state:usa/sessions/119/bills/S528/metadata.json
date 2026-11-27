@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to reauthorize the Great Lakes Restoration Initiative, and for other purposes."
+      "title": "GLRI Act of 2025"
     },
     {
       "note": "",
-      "title": "Great Lakes Restoration Initiative Act of 2025"
+      "title": "A bill to reauthorize the Great Lakes Restoration Initiative, and for other purposes."
     },
     {
       "note": "",
@@ -23,7 +23,7 @@
     },
     {
       "note": "",
-      "title": "GLRI Act of 2025"
+      "title": "Great Lakes Restoration Initiative Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -33,39 +33,49 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2026-10-05T20:50:05+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-06T13:29:18Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2026-10-05T20:31:56+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-02-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-06T13:29:18Z"
+        "log_file_created": "2026-07-22T08:35:03Z"
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-10-05T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Environment and Public Works.",
+      "date": "2025-02-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-06T13:29:18Z"
+        "log_file_created": "2026-07-22T08:35:03Z"
       }
     },
     {
-      "description": "Passed Senate with an amendment by Unanimous Consent. (text: CR S5184)",
+      "description": "Committee on Environment and Public Works. Hearings held.",
+      "date": "2026-04-15T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:03Z"
+      }
+    },
+    {
+      "description": "Senate Committee on Environment and Public Works discharged by Unanimous Consent.",
+      "date": "2026-09-29T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-03T05:02:11Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S5184)",
       "date": "2026-09-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -87,7 +97,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S5184)",
+      "description": "Passed Senate with an amendment by Unanimous Consent. (text: CR S5184)",
       "date": "2026-09-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -97,45 +107,35 @@
       }
     },
     {
-      "description": "Senate Committee on Environment and Public Works discharged by Unanimous Consent.",
-      "date": "2026-09-29T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-10-05T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-10-03T05:02:11Z"
+        "log_file_created": "2026-10-06T13:29:18Z"
       }
     },
     {
-      "description": "Committee on Environment and Public Works. Hearings held.",
-      "date": "2026-04-15T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Read twice and referred to the Committee on Environment and Public Works.",
-      "date": "2025-02-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-02-11T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2026-10-05T20:31:56+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:03Z"
+        "log_file_created": "2026-10-06T13:29:18Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-10-05T20:50:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-10-06T13:29:18Z"
       }
     }
   ],

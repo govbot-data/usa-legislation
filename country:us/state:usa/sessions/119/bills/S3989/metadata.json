@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Community Training, Education, and Access for Medical Students Act of 2026"
+      "title": "A bill to amend the Public Health Service Act to provide community-based training opportunities for medical students in rural areas and medically underserved communities, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Public Health Service Act to provide community-based training opportunities for medical students in rural areas and medically underserved communities, and for other purposes."
+      "title": "Community Training, Education, and Access for Medical Students Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -25,22 +25,22 @@
   ],
   "actions": [
     {
-      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "date": "2026-03-04T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:34:59Z"
-      }
-    },
-    {
       "description": "Introduced in Senate",
       "date": "2026-03-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:34:59Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-03-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:59Z"
@@ -62,6 +62,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Cory Booker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Steve Daines",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steve Daines\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jeanne Shaheen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeanne Shaheen\"}",
       "organization_id": null
     },
     {
@@ -106,7 +122,9 @@
   "extras": {
     "cosponsor_bioguides": [
       "K000383",
-      "B001288"
+      "B001288",
+      "D000618",
+      "S001181"
     ],
     "sponsor_bioguides": [
       "C001114"

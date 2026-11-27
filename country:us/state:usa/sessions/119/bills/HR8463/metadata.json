@@ -21,31 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Received in the Senate.",
-      "date": "2026-06-09T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-06-08T18:39:13+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
-      }
-    },
-    {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3919-3922)",
-      "date": "2026-06-08T18:39:08+00:00",
+      "description": "Introduced in House",
+      "date": "2026-04-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -53,11 +33,11 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3919-3922)",
-      "date": "2026-06-08T18:39:08+00:00",
+      "description": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2026-04-23T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -65,8 +45,8 @@
       }
     },
     {
-      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8463.",
-      "date": "2026-06-08T18:33:12+00:00",
+      "description": "Committee Consideration and Mark-up Session Held",
+      "date": "2026-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -75,8 +55,8 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules. (consideration: CR H3919-3923)",
-      "date": "2026-06-08T18:33:11+00:00",
+      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 35 - 1.",
+      "date": "2026-04-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -85,17 +65,7 @@
       }
     },
     {
-      "description": "Mr. Gill (TX) moved to suspend the rules and pass the bill, as amended.",
-      "date": "2026-06-08T18:33:09+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
-      }
-    },
-    {
-      "description": "Placed on the Union Calendar, Calendar No. 600.",
+      "description": "Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-688, Part I.",
       "date": "2026-06-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -115,7 +85,7 @@
       }
     },
     {
-      "description": "Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-688, Part I.",
+      "description": "Placed on the Union Calendar, Calendar No. 600.",
       "date": "2026-06-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -125,8 +95,8 @@
       }
     },
     {
-      "description": "Ordered to be Reported (Amended) by the Yeas and Nays: 35 - 1.",
-      "date": "2026-04-29T04:00:00+00:00",
+      "description": "Mr. Gill (TX) moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-06-08T18:33:09+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -135,8 +105,8 @@
       }
     },
     {
-      "description": "Committee Consideration and Mark-up Session Held",
-      "date": "2026-04-29T04:00:00+00:00",
+      "description": "Considered under suspension of the rules. (consideration: CR H3919-3923)",
+      "date": "2026-06-08T18:33:11+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -145,11 +115,21 @@
       }
     },
     {
-      "description": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "date": "2026-04-23T04:00:00+00:00",
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8463.",
+      "date": "2026-06-08T18:33:12+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:13Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3919-3922)",
+      "date": "2026-06-08T18:39:08+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -157,12 +137,32 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-04-23T04:00:00+00:00",
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3919-3922)",
+      "date": "2026-06-08T18:39:08+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:13Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-06-08T18:39:13+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:13Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-06-09T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -221,6 +221,21 @@
       "classification": ""
     },
     {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8463rh/xml/BILLS-119hr8463rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8463rh/pdf/BILLS-119hr8463rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-08",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -236,7 +251,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-688",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt688/CRPT-119hrpt688.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

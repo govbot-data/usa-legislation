@@ -16,11 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Became Public Law No: 119-80.",
-      "date": "2026-03-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
+      "description": "Introduced in Senate",
+      "date": "2026-03-18T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "became-law"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +28,11 @@
       }
     },
     {
-      "description": "Signed by President.",
-      "date": "2026-03-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"executive\"}",
+      "description": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+      "date": "2026-03-18T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "executive-signature"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -40,20 +40,8 @@
       }
     },
     {
-      "description": "Presented to President.",
-      "date": "2026-03-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "executive-receipt"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:10Z"
-      }
-    },
-    {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-03-19T04:00:00+00:00",
+      "description": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S1202; text: CR S1202)",
+      "date": "2026-03-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -62,8 +50,20 @@
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-03-19T14:42:23+00:00",
+      "description": "Received in the House.",
+      "date": "2026-03-19T14:41:20+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:10Z"
+      }
+    },
+    {
+      "description": "Mr. Rogers (AL) asked unanimous consent to take from the Speaker's table and consider.",
+      "date": "2026-03-19T14:41:38+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -72,8 +72,8 @@
       }
     },
     {
-      "description": "On passage Passed without objection. (text: CR H2607)",
-      "date": "2026-03-19T14:42:18+00:00",
+      "description": "Considered by unanimous consent. (consideration: CR H2606-2607)",
+      "date": "2026-03-19T14:42:06+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -94,8 +94,8 @@
       }
     },
     {
-      "description": "Considered by unanimous consent. (consideration: CR H2606-2607)",
-      "date": "2026-03-19T14:42:06+00:00",
+      "description": "On passage Passed without objection. (text: CR H2607)",
+      "date": "2026-03-19T14:42:18+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -104,8 +104,8 @@
       }
     },
     {
-      "description": "Mr. Rogers (AL) asked unanimous consent to take from the Speaker's table and consider.",
-      "date": "2026-03-19T14:41:38+00:00",
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-03-19T14:42:23+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -114,11 +114,21 @@
       }
     },
     {
-      "description": "Received in the House.",
-      "date": "2026-03-19T14:41:20+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-03-19T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:10Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-03-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "receipt"
+        "executive-receipt"
       ],
       "related_entities": [],
       "_processing": {
@@ -126,21 +136,11 @@
       }
     },
     {
-      "description": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S1202; text: CR S1202)",
-      "date": "2026-03-18T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:10Z"
-      }
-    },
-    {
-      "description": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "date": "2026-03-18T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Signed by President.",
+      "date": "2026-03-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "passage"
+        "executive-signature"
       ],
       "related_entities": [],
       "_processing": {
@@ -148,11 +148,11 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-03-18T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Became Public Law No: 119-80.",
+      "date": "2026-03-20T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "introduction"
+        "became-law"
       ],
       "related_entities": [],
       "_processing": {

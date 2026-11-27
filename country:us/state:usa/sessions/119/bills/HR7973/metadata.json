@@ -21,10 +21,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Health.",
-      "date": "2026-04-20T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-03-18T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -43,12 +45,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-03-18T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Health.",
+      "date": "2026-04-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:55Z"
@@ -1753,6 +1753,22 @@
       "organization_id": null
     },
     {
+      "name": "Scott H. Peters",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott H. Peters\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Everton Blair",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Everton Blair\"}",
+      "organization_id": null
+    },
+    {
       "name": "Lauren Underwood",
       "classification": "primary",
       "entity_type": "person",
@@ -1854,6 +1870,21 @@
     },
     {
       "identifier": "HR 8807",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5283",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9817",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5702",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -2100,7 +2131,9 @@
       "W000830",
       "D000230",
       "D000399",
-      "V000136"
+      "V000136",
+      "P000608",
+      "B001328"
     ],
     "sponsor_bioguides": [
       "U000040"

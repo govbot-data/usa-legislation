@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 3301",
-  "title": "Chip EQUIP Act",
+  "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,11 +11,15 @@
   "other_titles": [
     {
       "note": "",
+      "title": "A bill to prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or subsidiaries of foreign entities of concern, and for other purposes."
+    },
+    {
+      "note": "",
       "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025"
     },
     {
       "note": "",
-      "title": "A bill to prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or subsidiaries of foreign entities of concern, and for other purposes."
+      "title": "Chip EQUIP Act"
     }
   ],
   "other_identifiers": [
@@ -24,6 +28,18 @@
     }
   ],
   "actions": [
+    {
+      "description": "Introduced in Senate",
+      "date": "2025-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:16Z"
+      }
+    },
     {
       "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "date": "2025-12-02T05:00:00+00:00",
@@ -35,15 +51,33 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-12-02T05:00:00+00:00",
+      "description": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "date": "2026-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
+        "log_file_created": "2026-11-27T21:22:28Z"
+      }
+    },
+    {
+      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute and an amendment to the title. Without written report.",
+      "date": "2026-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:28Z"
+      }
+    },
+    {
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 727.",
+      "date": "2026-11-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:22:28Z"
       }
     }
   ],
@@ -65,6 +99,14 @@
       "organization_id": null
     },
     {
+      "name": "Ben R. Luj\u00e1n",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ben R. Luj\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark Kelly",
       "classification": "primary",
       "entity_type": "person",
@@ -81,6 +123,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Reported to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3301rs/xml/BILLS-119s3301rs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3301rs/pdf/BILLS-119s3301rs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-20",
+      "classification": ""
+    },
     {
       "note": "Introduced in Senate",
       "links": [
@@ -112,7 +169,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "B001243",
-      "S001232"
+      "S001232",
+      "L000570"
     ],
     "sponsor_bioguides": [
       "K000377"
@@ -125,7 +183,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:16Z",
+    "logs_latest_update": "2026-11-27T21:22:28Z",
     "text_extraction_latest_update": "2026-07-22T15:40:11.409299Z"
   }
 }

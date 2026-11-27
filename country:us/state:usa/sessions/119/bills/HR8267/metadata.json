@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 49, United States Code, to combat freight fraud and theft, and for other purposes."
+      "title": "Securing American Freight, Enforcement, and Reliability in Transport Act"
     },
     {
       "note": "",
-      "title": "Securing American Freight, Enforcement, and Reliability in Transport Act"
+      "title": "To amend title 49, United States Code, to combat freight fraud and theft, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "date": "2026-04-15T04:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2026-04-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2026-04-14T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "date": "2026-04-15T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
@@ -74,6 +74,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Henry Cuellar\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tracey Mann",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tracey Mann\"}",
       "organization_id": null
     },
     {
@@ -124,7 +132,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "B001321",
-      "C001063"
+      "C001063",
+      "M000871"
     ],
     "sponsor_bioguides": [
       "K000405"

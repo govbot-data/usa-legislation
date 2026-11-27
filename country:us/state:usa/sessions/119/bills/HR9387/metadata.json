@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Federal Food, Drug, and Cosmetic Act to ensure consumer choice by requiring truthful labeling of lab-created butter, and for other purposes."
+      "title": "Recognizing Engineered Alternatives as Lab-Created Butter Act"
     },
     {
       "note": "",
-      "title": "Recognizing Engineered Alternatives as Lab-Created Butter Act"
+      "title": "To amend the Federal Food, Drug, and Cosmetic Act to ensure consumer choice by requiring truthful labeling of lab-created butter, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -25,11 +25,11 @@
   ],
   "actions": [
     {
-      "description": "Referred to the House Committee on Energy and Commerce.",
+      "description": "Introduced in House",
       "date": "2026-06-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "referral-committee"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -37,11 +37,11 @@
       }
     },
     {
-      "description": "Introduced in House",
+      "description": "Referred to the House Committee on Energy and Commerce.",
       "date": "2026-06-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -131,6 +131,14 @@
       "organization_id": null
     },
     {
+      "name": "Scott Fitzgerald",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott Fitzgerald\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tony Wied",
       "classification": "primary",
       "entity_type": "person",
@@ -180,7 +188,8 @@
       "H001101",
       "S001213",
       "B001295",
-      "T000490"
+      "T000490",
+      "F000471"
     ],
     "sponsor_bioguides": [
       "W000829"

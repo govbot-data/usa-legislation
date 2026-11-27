@@ -25,7 +25,29 @@
   ],
   "actions": [
     {
-      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 224.",
+      "description": "Introduced in Senate",
+      "date": "2025-06-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:00Z"
+      }
+    },
+    {
+      "description": "Read twice and referred to the Committee on Environment and Public Works.",
+      "date": "2025-06-12T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:00Z"
+      }
+    },
+    {
+      "description": "Committee on Environment and Public Works. Ordered to be reported without amendment favorably.",
       "date": "2025-10-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -45,32 +67,10 @@
       }
     },
     {
-      "description": "Committee on Environment and Public Works. Ordered to be reported without amendment favorably.",
+      "description": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 224.",
       "date": "2025-10-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:00Z"
-      }
-    },
-    {
-      "description": "Read twice and referred to the Committee on Environment and Public Works.",
-      "date": "2025-06-12T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:00Z"
-      }
-    },
-    {
-      "description": "Introduced in Senate",
-      "date": "2025-06-12T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
@@ -96,6 +96,11 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "HR 10321",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
     {
       "identifier": "HR 3978",
       "legislative_session": "119",

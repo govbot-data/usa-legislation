@@ -16,21 +16,11 @@
   ],
   "actions": [
     {
-      "description": "Held at the desk.",
-      "date": "2025-08-08T15:44:57+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:10Z"
-      }
-    },
-    {
-      "description": "Received in the House.",
-      "date": "2025-08-08T15:33:34+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "description": "Introduced in Senate",
+      "date": "2025-03-26T04:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "receipt"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -38,8 +28,8 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-08-08T04:00:00+00:00",
+      "description": "Read twice and referred to the Committee on Foreign Relations.",
+      "date": "2025-03-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -48,7 +38,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (text: CR S5521; consideration: CR S5521)",
+      "description": "Senate Committee on Foreign Relations discharged by Unanimous Consent.",
       "date": "2025-08-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -70,7 +60,7 @@
       }
     },
     {
-      "description": "Senate Committee on Foreign Relations discharged by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (text: CR S5521; consideration: CR S5521)",
       "date": "2025-08-02T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -80,8 +70,8 @@
       }
     },
     {
-      "description": "Read twice and referred to the Committee on Foreign Relations.",
-      "date": "2025-03-26T04:00:00+00:00",
+      "description": "Message on Senate action sent to the House.",
+      "date": "2025-08-08T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
@@ -90,12 +80,22 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2025-03-26T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "description": "Received in the House.",
+      "date": "2025-08-08T15:33:34+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "receipt"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-22T08:35:10Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2025-08-08T15:44:57+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"

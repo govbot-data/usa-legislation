@@ -21,11 +21,11 @@
   ],
   "actions": [
     {
-      "description": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 318.",
-      "date": "2026-02-10T05:00:00+00:00",
+      "description": "Introduced in Senate",
+      "date": "2026-02-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "reading-2"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {
@@ -43,11 +43,11 @@
       }
     },
     {
-      "description": "Introduced in Senate",
-      "date": "2026-02-09T05:00:00+00:00",
+      "description": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 318.",
+      "date": "2026-02-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "introduction"
+        "reading-2"
       ],
       "related_entities": [],
       "_processing": {
@@ -70,6 +70,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"John Kennedy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Darline Graham",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Darline Graham\"}",
       "organization_id": null
     },
     {
@@ -120,7 +128,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "C001056",
-      "K000393"
+      "K000393",
+      "G000608"
     ],
     "sponsor_bioguides": [
       "G000359"

@@ -25,10 +25,12 @@
   ],
   "actions": [
     {
-      "description": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
-      "date": "2025-12-02T05:00:00+00:00",
+      "description": "Introduced in House",
+      "date": "2025-09-11T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -47,12 +49,10 @@
       }
     },
     {
-      "description": "Introduced in House",
-      "date": "2025-09-11T04:00:00+00:00",
+      "description": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
+      "date": "2025-12-02T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
@@ -109,6 +109,14 @@
       "organization_id": null
     },
     {
+      "name": "Mike Kennedy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Kennedy\"}",
+      "organization_id": null
+    },
+    {
       "name": "Eugene Simon Vindman",
       "classification": "primary",
       "entity_type": "person",
@@ -160,7 +168,8 @@
       "B000825",
       "S001230",
       "B001318",
-      "S001218"
+      "S001218",
+      "K000403"
     ],
     "sponsor_bioguides": [
       "V000138"
