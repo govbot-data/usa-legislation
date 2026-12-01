@@ -45,6 +45,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Jon Ossoff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jon Ossoff\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jim Banks",
       "classification": "primary",
       "entity_type": "person",
@@ -84,7 +92,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "O000174"
+    ],
     "sponsor_bioguides": [
       "B001299"
     ]

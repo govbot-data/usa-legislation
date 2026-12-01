@@ -109,6 +109,14 @@
       "organization_id": null
     },
     {
+      "name": "Lisa Blunt Rochester",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Blunt Rochester\"}",
+      "organization_id": null
+    },
+    {
       "name": "Timothy M. Kaine",
       "classification": "primary",
       "entity_type": "person",
@@ -121,6 +129,16 @@
     {
       "identifier": "HR 8540",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1298",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2344",
+      "legislative_session": "117",
       "relation_type": "companion"
     }
   ],
@@ -162,7 +180,8 @@
       "W000779",
       "H001076",
       "R000122",
-      "W000800"
+      "W000800",
+      "B001303"
     ],
     "sponsor_bioguides": [
       "K000384"
