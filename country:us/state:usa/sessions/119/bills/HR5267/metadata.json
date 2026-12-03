@@ -93,6 +93,16 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:22:19Z"
       }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+      "date": "2026-12-01T15:15:06+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:17:19Z"
+      }
     }
   ],
   "sponsorships": [
@@ -1379,6 +1389,11 @@
       "identifier": "HRES 1665",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1679",
+      "legislative_session": "119",
+      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -1642,7 +1657,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:19Z",
+    "logs_latest_update": "2026-12-03T04:17:19Z",
     "text_extraction_latest_update": "2026-11-27T21:36:53.496315Z"
   }
 }

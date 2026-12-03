@@ -51,6 +51,16 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:13Z"
       }
+    },
+    {
+      "description": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:17:17Z"
+      }
     }
   ],
   "sponsorships": [
@@ -76,6 +86,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Christopher A. Coons\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Raphael Warnock",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Raphael Warnock\"}",
       "organization_id": null
     },
     {
@@ -132,7 +150,8 @@
     "cosponsor_bioguides": [
       "B001303",
       "C000127",
-      "C001088"
+      "C001088",
+      "W000790"
     ],
     "sponsor_bioguides": [
       "S001184"
@@ -145,7 +164,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:13Z",
+    "logs_latest_update": "2026-12-03T04:17:17Z",
     "text_extraction_latest_update": "2026-08-09T06:35:34.642335Z"
   }
 }

@@ -43,6 +43,16 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:22:22Z"
       }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+      "date": "2026-12-01T15:15:06+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:17:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -65,6 +75,11 @@
       "identifier": "S 4134",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1679",
+      "legislative_session": "119",
+      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -84,7 +99,107 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Rules Committee Amendment 1 - Roy (TX)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/ROYTX_291_xml261125161850446.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 2 - Magaziner (RI)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/11.30.2026_H.R.11142, MAGAZI_095_xml261130095831734.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 3 - Titus (NV)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/TITUS_353_xml261130131713215.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 4 - Morelle (NY)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HR11142ANS_xml261130132835755.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 5 - Goodlander (NH)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/PSAA Amendment to SITA.docx261130151452309.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 6 - Hoyle (OR)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HOYLE_099_xml261130154118050.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 7 - Hoyle (OR)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HOYLE_098_xml261130154330111.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 8 - Davidson (OH)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/DAVIOH_175_xml261130155218207.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Rules Committee Amendment 9 - Higgins (LA)",
+      "links": [
+        {
+          "url": "https://amendments-rules.house.gov/amendments/HIGGLA_161_xml261130170815746.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -109,7 +224,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:22Z",
+    "logs_latest_update": "2026-12-03T04:17:26Z",
     "text_extraction_latest_update": "2026-11-27T21:49:01.218321Z"
   }
 }
