@@ -16,12 +16,10 @@
   ],
   "actions": [
     {
-      "description": "Introduced in Senate",
+      "description": "Submitted in Senate",
       "date": "2025-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:57Z"
@@ -88,6 +86,14 @@
       "organization_id": null
     },
     {
+      "name": "Alex Padilla",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alex Padilla\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jacky Rosen",
       "classification": "primary",
       "entity_type": "person",
@@ -133,7 +139,8 @@
       "D000563",
       "A000382",
       "R000122",
-      "W000779"
+      "W000779",
+      "P000145"
     ],
     "sponsor_bioguides": [
       "R000608"
@@ -146,7 +153,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:34:57Z",
+    "logs_latest_update": "2026-12-04T05:51:55Z",
     "text_extraction_latest_update": "2026-07-22T11:06:45.473315Z"
   }
 }

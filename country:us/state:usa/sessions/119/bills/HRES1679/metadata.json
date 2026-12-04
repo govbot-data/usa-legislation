@@ -74,6 +74,58 @@
       "_processing": {
         "log_file_created": "2026-12-03T04:17:19Z"
       }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H6505-6506)",
+      "date": "2026-12-02T19:45:27+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T05:51:49Z"
+      }
+    },
+    {
+      "description": "On ordering the previous question Agreed to by the Yeas and Nays: 210 - 207 (Roll no. 335).",
+      "date": "2026-12-02T19:53:53+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T05:51:49Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to by recorded vote: 212 - 206 (Roll no. 336).",
+      "date": "2026-12-02T20:02:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T05:51:49Z"
+      }
+    },
+    {
+      "description": "On agreeing to the resolution Agreed to by recorded vote: 212 - 206 (Roll no. 336).",
+      "date": "2026-12-02T20:02:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T05:51:49Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-02T20:02:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T05:51:49Z"
+      }
     }
   ],
   "sponsorships": [
@@ -99,6 +151,11 @@
     },
     {
       "identifier": "HR 5267",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1665",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -157,7 +214,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T04:17:19Z",
+    "logs_latest_update": "2026-12-04T05:51:49Z",
     "text_extraction_latest_update": "2026-12-03T04:18:38.460483Z"
   }
 }

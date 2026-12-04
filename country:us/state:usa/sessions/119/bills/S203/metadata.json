@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 203",
-  "title": "Defund Planned Parenthood Act",
+  "title": "A bill to prohibit Federal funding of Planned Parenthood Federation of America.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to prohibit Federal funding of Planned Parenthood Federation of America."
+      "title": "Defund Planned Parenthood Act"
     }
   ],
   "other_identifiers": [
@@ -133,6 +133,14 @@
       "organization_id": null
     },
     {
+      "name": "Joni Ernst",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joni Ernst\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rand Paul",
       "classification": "primary",
       "entity_type": "person",
@@ -183,7 +191,8 @@
       "B001299",
       "B001243",
       "S001184",
-      "L000577"
+      "L000577",
+      "E000295"
     ],
     "sponsor_bioguides": [
       "P000603"

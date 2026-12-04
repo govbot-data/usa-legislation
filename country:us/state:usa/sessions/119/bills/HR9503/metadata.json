@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HR 9503",
-  "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
+  "title": "Officer Leslie Coffelt U.S. Secret Service Police Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -9,6 +9,10 @@
   "subject": [],
   "abstracts": [],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026"
+    },
     {
       "note": "",
       "title": "To change the name of the United States Secret Service Uniformed Division to the United States Secret Service Police."
@@ -95,7 +99,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6449)",
       "date": "2026-12-01T21:38:25+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -126,6 +130,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T04:17:20Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T05:51:55Z"
       }
     }
   ],
@@ -165,6 +179,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9503eh/xml/BILLS-119hr9503eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9503eh/pdf/BILLS-119hr9503eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-01",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -210,7 +239,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T04:17:20Z",
+    "logs_latest_update": "2026-12-04T05:51:55Z",
     "text_extraction_latest_update": "2026-12-03T04:19:03.673797Z"
   }
 }

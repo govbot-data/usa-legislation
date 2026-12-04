@@ -143,6 +143,14 @@
       "organization_id": null
     },
     {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pramila Jayapal",
       "classification": "primary",
       "entity_type": "person",
@@ -155,6 +163,16 @@
     {
       "identifier": "S 4579",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3152",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 6086",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],
@@ -200,7 +218,8 @@
       "S001145",
       "C001080",
       "T000487",
-      "M001143"
+      "M001143",
+      "M001241"
     ],
     "sponsor_bioguides": [
       "J000298"
