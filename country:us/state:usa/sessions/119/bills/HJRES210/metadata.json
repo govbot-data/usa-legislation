@@ -142,13 +142,35 @@
       }
     },
     {
-      "description": "Received in the Senate.",
+      "description": "Received in the Senate, read twice.",
       "date": "2026-09-16T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-18T13:28:41Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:58Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288. (consideration: CR S5939)",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:58Z"
       }
     }
   ],
@@ -295,7 +317,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-18T13:28:41Z",
+    "logs_latest_update": "2026-12-05T13:58:58Z",
     "text_extraction_latest_update": "2026-09-18T13:30:37.960578Z"
   }
 }

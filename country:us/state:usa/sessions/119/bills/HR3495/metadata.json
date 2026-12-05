@@ -113,6 +113,88 @@
       "_processing": {
         "log_file_created": "2026-12-03T04:17:22Z"
       }
+    },
+    {
+      "description": "Considered under the provisions of rule H. Res. 1679. (consideration: CR H6523-6525)",
+      "date": "2026-12-03T14:18:50+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
+    },
+    {
+      "description": "Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+      "date": "2026-12-03T14:18:55+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H.R. 3495.",
+      "date": "2026-12-03T14:19:40+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered pursuant to the rule.",
+      "date": "2026-12-03T14:34:32+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)",
+      "date": "2026-12-03T15:11:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
+    },
+    {
+      "description": "On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)",
+      "date": "2026-12-03T15:11:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-03T15:11:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
     }
   ],
   "sponsorships": [
@@ -392,6 +474,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3495eh/xml/BILLS-119hr3495eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3495eh/pdf/BILLS-119hr3495eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-03",
+      "classification": ""
+    },
+    {
       "note": "Reported in House",
       "links": [
         {
@@ -423,6 +520,17 @@
     }
   ],
   "documents": [
+    {
+      "note": "HAMDT 276",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/house-amendment/276",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "House Rules Committee Amendment 1 - Omar (MN)",
       "links": [
@@ -513,7 +621,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T04:17:22Z",
+    "logs_latest_update": "2026-12-05T13:59:06Z",
     "text_extraction_latest_update": "2026-12-03T04:18:47.311996Z"
   }
 }

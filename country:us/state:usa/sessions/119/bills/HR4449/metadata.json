@@ -115,7 +115,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6503)",
       "date": "2026-12-02T18:47:57+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -147,6 +147,16 @@
       "_processing": {
         "log_file_created": "2026-12-04T05:51:46Z"
       }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:55Z"
+      }
     }
   ],
   "sponsorships": [
@@ -177,6 +187,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4449eh/xml/BILLS-119hr4449eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4449eh/pdf/BILLS-119hr4449eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-02",
+      "classification": ""
+    },
     {
       "note": "Reported in House",
       "links": [
@@ -248,7 +273,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T05:51:46Z",
+    "logs_latest_update": "2026-12-05T13:58:55Z",
     "text_extraction_latest_update": "2026-12-04T05:53:58.749827Z"
   }
 }

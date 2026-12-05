@@ -115,7 +115,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1351)",
       "date": "2025-03-31T21:22:45+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -199,6 +199,18 @@
       "_processing": {
         "log_file_created": "2026-12-04T05:51:51Z"
       }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:00Z"
+      }
     }
   ],
   "sponsorships": [
@@ -243,6 +255,29 @@
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1155enr/uslm/BILLS-119hr1155enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1155enr/uslm/BILLS-119hr1155enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1155enr/xml/BILLS-119hr1155enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1155enr/pdf/BILLS-119hr1155enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Referred in Senate",
       "links": [
@@ -356,7 +391,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T05:51:51Z",
+    "logs_latest_update": "2026-12-05T13:59:00Z",
     "text_extraction_latest_update": "2026-12-04T05:53:16.855894Z"
   }
 }

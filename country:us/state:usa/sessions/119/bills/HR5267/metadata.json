@@ -175,7 +175,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).",
+      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)",
       "date": "2026-12-02T21:08:50+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -204,6 +204,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-04T05:51:57Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:52Z"
       }
     }
   ],
@@ -1500,6 +1510,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5267eh/xml/BILLS-119hr5267eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5267eh/pdf/BILLS-119hr5267eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-02",
+      "classification": ""
+    },
+    {
       "note": "Reported in House",
       "links": [
         {
@@ -1770,7 +1795,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T05:51:57Z",
+    "logs_latest_update": "2026-12-05T13:58:52Z",
     "text_extraction_latest_update": "2026-12-04T05:53:23.918109Z"
   }
 }

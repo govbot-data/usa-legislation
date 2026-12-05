@@ -95,7 +95,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 (Roll no. 338).",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 (Roll no. 338). (text: CR H6495-6497)",
       "date": "2026-12-02T21:17:43+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -126,6 +126,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-04T05:51:51Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:05Z"
       }
     }
   ],
@@ -2652,6 +2662,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4382eh/xml/BILLS-119hr4382eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4382eh/pdf/BILLS-119hr4382eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-02",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -3006,7 +3031,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T05:51:51Z",
+    "logs_latest_update": "2026-12-05T13:59:05Z",
     "text_extraction_latest_update": "2026-12-04T05:54:02.683336Z"
   }
 }

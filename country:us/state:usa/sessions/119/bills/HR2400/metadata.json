@@ -327,6 +327,18 @@
       "_processing": {
         "log_file_created": "2026-12-04T05:51:51Z"
       }
+    },
+    {
+      "description": "Became Public Law No: 119-151.",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:59:06Z"
+      }
     }
   ],
   "sponsorships": [
@@ -490,7 +502,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "US Public Law",
+      "citation": "119-151",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.congress.gov/119/plaws/publ151/PLAW-119publ151.pdf"
+    }
+  ],
   "sources": [
     {
       "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2400.xml",
@@ -514,7 +535,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T05:51:51Z",
+    "logs_latest_update": "2026-12-05T13:59:06Z",
     "text_extraction_latest_update": "2026-12-04T05:53:27.902166Z"
   }
 }

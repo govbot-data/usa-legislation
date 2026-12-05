@@ -11,15 +11,15 @@
   "other_titles": [
     {
       "note": "",
+      "title": "To advance responsible policies."
+    },
+    {
+      "note": "",
       "title": "Responsible Legislating Act"
     },
     {
       "note": "",
       "title": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "To advance responsible policies."
     }
   ],
   "other_identifiers": [
@@ -197,6 +197,28 @@
       "_processing": {
         "log_file_created": "2026-12-04T05:51:46Z"
       }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:58Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:58Z"
+      }
     }
   ],
   "sponsorships": [
@@ -238,6 +260,29 @@
   ],
   "versions": [
     {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/uslm/BILLS-119hr185enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/uslm/BILLS-119hr185enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/xml/BILLS-119hr185enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/pdf/BILLS-119hr185enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Engrossed in House",
       "links": [
         {
@@ -246,6 +291,21 @@
         },
         {
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185eh/pdf/BILLS-119hr185eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-01",
+      "classification": ""
+    },
+    {
+      "note": "Received in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185rds/xml/BILLS-119hr185rds.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185rds/pdf/BILLS-119hr185rds.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -293,7 +353,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T05:51:46Z",
+    "logs_latest_update": "2026-12-05T13:58:58Z",
     "text_extraction_latest_update": "2026-12-04T05:53:30.023417Z"
   }
 }

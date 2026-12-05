@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "BAAJA"
+      "title": "Survivor Justice Tax Prevention Act"
     },
     {
       "note": "",
@@ -19,7 +19,7 @@
     },
     {
       "note": "",
-      "title": "Survivor Justice Tax Prevention Act"
+      "title": "BAAJA"
     }
   ],
   "other_identifiers": [
@@ -448,6 +448,42 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T04:17:18Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:54Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:54Z"
+      }
+    },
+    {
+      "description": "Became Public Law No: 119-155.",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T13:58:54Z"
       }
     }
   ],
@@ -3877,7 +3913,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "US Public Law",
+      "citation": "119-155",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.congress.gov/119/plaws/publ155/PLAW-119publ155.pdf"
+    }
+  ],
   "sources": [
     {
       "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml",
@@ -3905,7 +3950,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T05:51:52Z",
+    "logs_latest_update": "2026-12-05T13:58:54Z",
     "text_extraction_latest_update": "2026-12-04T05:54:09.354263Z"
   }
 }
