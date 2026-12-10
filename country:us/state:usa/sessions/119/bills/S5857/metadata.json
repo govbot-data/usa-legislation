@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5857",
-  "title": "A bill to amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act to establish parity for submission and decision timelines for appeals of assistance decisions under such Act, and for other purposes.",
+  "title": "Post-Disaster Protection Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act to establish parity for submission and decision timelines for appeals of assistance decisions under such Act, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5857"
@@ -56,6 +61,22 @@
       "organization_id": null
     },
     {
+      "name": "Ted Budd",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ted Budd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Raphael Warnock",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Raphael Warnock\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jon Ossoff",
       "classification": "primary",
       "entity_type": "person",
@@ -65,7 +86,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5857is/xml/BILLS-119s5857is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5857is/pdf/BILLS-119s5857is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-03",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -81,7 +118,9 @@
   "extras": {
     "cosponsor_bioguides": [
       "W000437",
-      "K000393"
+      "K000393",
+      "B001305",
+      "W000790"
     ],
     "sponsor_bioguides": [
       "O000174"

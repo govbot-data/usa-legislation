@@ -71,6 +71,80 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:22:17Z"
       }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S6012-6015)",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:16Z"
+      }
+    },
+    {
+      "description": "The committee substitute withdrawn by Unanimous Consent.",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:16Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:16Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6013-6015)",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:16Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:16Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-08T19:06:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:16Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-08T19:18:44+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:16Z"
+      }
     }
   ],
   "sponsorships": [
@@ -185,6 +259,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3885es/xml/BILLS-119s3885es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3885es/pdf/BILLS-119s3885es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-07",
+      "classification": ""
+    },
+    {
       "note": "Reported to Senate",
       "links": [
         {
@@ -216,6 +305,17 @@
     }
   ],
   "documents": [
+    {
+      "note": "SAMDT 7044",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7044",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "CBO: S. 3885, Aviation Innovation and Global Competitiveness Act",
       "links": [
@@ -275,7 +375,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:17Z",
+    "logs_latest_update": "2026-12-10T21:48:16Z",
     "text_extraction_latest_update": "2026-11-27T21:49:38.679418Z"
   }
 }

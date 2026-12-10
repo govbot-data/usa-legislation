@@ -125,6 +125,14 @@
       "organization_id": null
     },
     {
+      "name": "Christopher A. Coons",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher A. Coons\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sheldon Whitehouse",
       "classification": "primary",
       "entity_type": "person",
@@ -133,7 +141,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 3096",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",
@@ -174,7 +188,8 @@
       "S001194",
       "G000555",
       "M001111",
-      "S001150"
+      "S001150",
+      "C001088"
     ],
     "sponsor_bioguides": [
       "W000802"

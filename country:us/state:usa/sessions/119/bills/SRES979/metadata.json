@@ -114,6 +114,38 @@
       "_processing": {
         "log_file_created": "2026-12-05T13:58:56Z"
       }
+    },
+    {
+      "description": "Considered by Senate. (consideration: CR S6012)",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:29Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294.",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:29Z"
+      }
+    },
+    {
+      "description": "Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294.",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:48:29Z"
+      }
     }
   ],
   "sponsorships": [
@@ -128,6 +160,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Agreed to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres979ats/xml/BILLS-119sres979ats.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres979ats/pdf/BILLS-119sres979ats.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-07",
+      "classification": ""
+    },
     {
       "note": "Placed on Calendar Senate",
       "links": [
@@ -192,7 +239,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T13:58:56Z",
+    "logs_latest_update": "2026-12-10T21:48:29Z",
     "text_extraction_latest_update": "2026-12-05T14:03:27.893383Z"
   }
 }

@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5858",
-  "title": "A bill to amend the Public Health Service Act to temporarily limit the use of rebates under the 340B Program.",
+  "title": "340B Rebate Model Delay Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Public Health Service Act to temporarily limit the use of rebates under the 340B Program."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5858"
@@ -48,6 +53,22 @@
       "organization_id": null
     },
     {
+      "name": "Sheldon Whitehouse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sheldon Whitehouse\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tommy Tuberville",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tommy Tuberville\"}",
+      "organization_id": null
+    },
+    {
       "name": "Chris Van Hollen",
       "classification": "primary",
       "entity_type": "person",
@@ -57,7 +78,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5858is/xml/BILLS-119s5858is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5858is/pdf/BILLS-119s5858is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-03",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -72,7 +109,9 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "H001089"
+      "H001089",
+      "W000802",
+      "T000278"
     ],
     "sponsor_bioguides": [
       "V000128"
