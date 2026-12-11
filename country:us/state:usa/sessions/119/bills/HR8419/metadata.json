@@ -68,6 +68,80 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:15Z"
       }
+    },
+    {
+      "description": "Mr. Sessions moved to suspend the rules and pass the bill.",
+      "date": "2026-12-08T19:48:35+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:07Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H6563-6564)",
+      "date": "2026-12-08T19:48:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:07Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8419.",
+      "date": "2026-12-08T19:48:47+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:07Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6563)",
+      "date": "2026-12-08T19:54:06+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:07Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6563)",
+      "date": "2026-12-08T19:54:06+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:07Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-08T19:54:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:07Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-12-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -179,6 +253,21 @@
   "related_bills": [],
   "versions": [
     {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8419eh/xml/BILLS-119hr8419eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8419eh/pdf/BILLS-119hr8419eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-08",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -244,7 +333,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:15Z",
+    "logs_latest_update": "2026-12-11T22:40:07Z",
     "text_extraction_latest_update": "2026-08-09T06:26:36.971868Z"
   }
 }

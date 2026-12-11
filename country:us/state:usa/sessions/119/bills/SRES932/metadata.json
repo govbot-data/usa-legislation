@@ -34,6 +34,16 @@
       "_processing": {
         "log_file_created": "2026-10-03T05:02:10Z"
       }
+    },
+    {
+      "description": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 46 - 50. Record Vote Number: 302. (CR S6138)",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:02Z"
+      }
     }
   ],
   "sponsorships": [
@@ -59,6 +69,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Jeff Merkley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alex Padilla",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alex Padilla\"}",
       "organization_id": null
     },
     {
@@ -104,7 +122,8 @@
     "cosponsor_bioguides": [
       "K000384",
       "W000800",
-      "M001176"
+      "M001176",
+      "P000145"
     ],
     "sponsor_bioguides": [
       "S001150"
@@ -117,7 +136,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-03T05:02:10Z",
+    "logs_latest_update": "2026-12-11T22:40:02Z",
     "text_extraction_latest_update": "2026-11-27T21:25:49.983930Z"
   }
 }

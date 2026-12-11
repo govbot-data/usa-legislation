@@ -83,7 +83,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent.",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S6090-6092)",
       "date": "2026-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -115,13 +115,45 @@
       }
     },
     {
-      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "description": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6103-6104)",
       "date": "2026-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-10T21:48:29Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:02Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-10T21:07:18+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:02Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-10T21:16:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:02Z"
       }
     }
   ],
@@ -236,7 +268,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T21:48:29Z",
+    "logs_latest_update": "2026-12-11T22:40:02Z",
     "text_extraction_latest_update": "2026-12-10T21:51:57.731003Z"
   }
 }

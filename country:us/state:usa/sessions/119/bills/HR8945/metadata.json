@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 8945",
-  "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+  "title": "To designate the facility of the United States Postal Service located at 86\u2013014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\"."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr8945"
@@ -57,6 +62,80 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:14Z"
+      }
+    },
+    {
+      "description": "Mr. Sessions moved to suspend the rules and pass the bill.",
+      "date": "2026-12-08T19:41:16+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:09Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H6562-6563)",
+      "date": "2026-12-08T19:41:25+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:09Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8945.",
+      "date": "2026-12-08T19:41:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:09Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6562)",
+      "date": "2026-12-08T19:47:58+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:09Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6562)",
+      "date": "2026-12-08T19:47:58+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:09Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-08T19:47:59+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:09Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-12-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:09Z"
       }
     }
   ],
@@ -159,6 +238,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8945eh/xml/BILLS-119hr8945eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8945eh/pdf/BILLS-119hr8945eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-08",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -222,7 +316,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:14Z",
+    "logs_latest_update": "2026-12-11T22:40:09Z",
     "text_extraction_latest_update": "2026-08-09T06:26:20.041851Z"
   }
 }

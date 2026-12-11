@@ -75,16 +75,6 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2025-05-23T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
-      }
-    },
-    {
       "description": "Received in the House.",
       "date": "2025-05-26T13:02:38+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -167,6 +157,130 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:22:17Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-923.",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 811.",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-12-08T22:08:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H6585-6587)",
+      "date": "2026-12-08T22:08:37+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on S. 1051.",
+      "date": "2026-12-08T22:08:38+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6585-6586)",
+      "date": "2026-12-08T22:14:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6585-6586)",
+      "date": "2026-12-08T22:14:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-08T22:14:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
+      "date": "2026-12-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 1051 by Unanimous Consent.",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Senate agreed to the House amendment to S. 1051 by Unanimous Consent. (CR S6132)",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -195,6 +309,59 @@
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051enr/uslm/BILLS-119s1051enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051enr/uslm/BILLS-119s1051enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051enr/xml/BILLS-119s1051enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051enr/pdf/BILLS-119s1051enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051rh/xml/BILLS-119s1051rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051rh/pdf/BILLS-119s1051rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-08",
+      "classification": ""
+    },
+    {
+      "note": "Engrossed Amendment House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051eah/xml/BILLS-119s1051eah.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051eah/pdf/BILLS-119s1051eah.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-08",
+      "classification": ""
+    },
     {
       "note": "Referred in House",
       "links": [
@@ -268,7 +435,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:17Z",
+    "logs_latest_update": "2026-12-11T22:40:08Z",
     "text_extraction_latest_update": "2026-11-27T21:59:10.975963Z"
   }
 }

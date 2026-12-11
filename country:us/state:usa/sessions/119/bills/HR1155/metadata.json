@@ -211,6 +211,30 @@
       "_processing": {
         "log_file_created": "2026-12-05T13:59:00Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:13Z"
+      }
+    },
+    {
+      "description": "Became Public Law No: 119-157.",
+      "date": "2026-12-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:13Z"
+      }
     }
   ],
   "sponsorships": [
@@ -363,7 +387,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "US Public Law",
+      "citation": "119-157",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.congress.gov/119/plaws/publ157/PLAW-119publ157.pdf"
+    }
+  ],
   "sources": [
     {
       "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1155.xml",
@@ -391,7 +424,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T13:59:00Z",
+    "logs_latest_update": "2026-12-11T22:40:13Z",
     "text_extraction_latest_update": "2026-12-05T14:00:45.680062Z"
   }
 }

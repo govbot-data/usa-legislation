@@ -103,6 +103,26 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:22:15Z"
       }
+    },
+    {
+      "description": "Reported by the Committee on Natural Resources. H. Rept. 119-909.",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:04Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 797.",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:04Z"
+      }
     }
   ],
   "sponsorships": [
@@ -192,9 +212,29 @@
       "identifier": "S 1112",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1059",
+      "legislative_session": "118",
+      "relation_type": "companion"
     }
   ],
   "versions": [
+    {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2323rh/xml/BILLS-119hr2323rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2323rh/pdf/BILLS-119hr2323rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-08",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -246,7 +286,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:15Z",
+    "logs_latest_update": "2026-12-11T22:40:04Z",
     "text_extraction_latest_update": "2026-11-27T21:49:07.804591Z"
   }
 }

@@ -45,6 +45,14 @@
   ],
   "sponsorships": [
     {
+      "name": "John Curtis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Curtis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeff Merkley",
       "classification": "primary",
       "entity_type": "person",
@@ -90,7 +98,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "C001114"
+    ],
     "sponsor_bioguides": [
       "M001176"
     ]

@@ -71,6 +71,28 @@
       "_processing": {
         "log_file_created": "2026-12-01T23:23:48Z"
       }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:10Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151; text of amendment in the nature of a substitute: CR S6151)",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:10Z"
+      }
     }
   ],
   "sponsorships": [
@@ -123,6 +145,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4573es/xml/BILLS-119s4573es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4573es/pdf/BILLS-119s4573es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    },
     {
       "note": "Reported to Senate",
       "links": [
@@ -207,7 +244,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-01T23:23:48Z",
+    "logs_latest_update": "2026-12-11T22:40:10Z",
     "text_extraction_latest_update": "2026-12-01T23:25:36.725545Z"
   }
 }

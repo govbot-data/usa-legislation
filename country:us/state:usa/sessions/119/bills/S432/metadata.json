@@ -117,7 +117,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules.",
+      "description": "Considered under suspension of the rules. (consideration: CR H6705-6706)",
       "date": "2026-12-10T00:54:22+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -149,7 +149,7 @@
       }
     },
     {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6705-6706)",
       "date": "2026-12-10T00:57:48+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -168,6 +168,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-10T21:48:31Z"
+      }
+    },
+    {
+      "description": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T22:40:02Z"
       }
     }
   ],
@@ -202,6 +212,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Engrossed Amendment House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s432eah/xml/BILLS-119s432eah.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s432eah/pdf/BILLS-119s432eah.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-09",
+      "classification": ""
+    },
     {
       "note": "Engrossed in Senate",
       "links": [
@@ -260,7 +285,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T21:48:31Z",
+    "logs_latest_update": "2026-12-11T22:40:02Z",
     "text_extraction_latest_update": "2026-12-10T21:51:19.242894Z"
   }
 }
